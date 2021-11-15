@@ -1,5 +1,3 @@
-## TODO: translate
-
 Każda partycja źródłowa, rozpoznana przez Funkcjonariusza w trakcie ataku, pomiędzy jej zamontowaniem (`mount`), a rozpoczęciem właściwej operacji eksfiltracji danych (`rsync`), jest analizowana przez rozszerzenia zwane hookami.
 
 Hooki to mechanizm prostych rozszerzeń funkcjonalnych, z których każde jest klonowane do katalogu `/opt/drivebadger/hooks` i musi zawierać skrypt o nazwie `hook.sh`. Zadaniem hooków jest dostarczanie funkcjonalności bardziej zaawansowanych niż prosty rsync danych - np. wyszukiwanie konkretnych plików, wyciąganie z nich informacji i uruchamianie dzięki nim dodatkowych trybów eksfiltracji.
