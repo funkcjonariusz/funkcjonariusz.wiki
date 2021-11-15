@@ -1,4 +1,8 @@
-## TODO: translate
+## TODO: translat`
+
+Każda partycja źródłowa, rozpoznana przez Funkcjonariusza w trakcie ataku, pomiędzy jej zamontowaniem (`mount`), a rozpoczęciem właściwej operacji eksfiltracji danych (`rsync`), 
+
+
 
 Each partition recognized by Drive Badger during attack, between `mount` and `rsync`, is passed through series of hooks. Hooks are functional plugins, cloned into `/opt/drivebadger/hooks` directory, processing given filesystem in some more intelligent way, than just copying all data.
 
