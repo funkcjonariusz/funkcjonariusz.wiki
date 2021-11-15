@@ -8,34 +8,34 @@ Czasami, nawet jeśli operacja, którą akurat prowadzisz, jest w pełni legalna
 
 ## Co jeśli zostanę złapany na gorącym uczynku?
 
-1. Do whatever's possible to **either turn off the computer, or disconnect the USB drive with Drive Badger**.
+1. Przede wszystkim zrób wszystko, co tylko jesteś w stanie, aby **wyłączyć komputer albo odłączyć od niego dysk USB z Funkcjonariuszem**.
 
-Persistent partition is encrypted to protect exfiltrated data from being accessed by any third party person - but also to protect you from being proven guilty of data exfiltration, industrial espionage etc. **There is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration**, until:
+Partycja na eksfiltrowane dane na Twoim dysku jest zaszyfrowana, aby chronić te dane przed ewentualnym dostępem przez osoby trzecie - w tym m.in. przed możliwością udowodnienia eksfiltracji danych, szpiegostwa przemysłowego itp. **Bez znajomości hasła nie jest możliwe udowodnienie faktu eksfiltracji danych ani odróżnienie Funkcjonariusza od zwykłego Kali Linuxa.** Da się to udowodnić dopiero jeśli:
 
-- someone knows the proper LUKS password (remember about https://xkcd.com/538/)
-- it is caught in the act (including after the attack has finished, but the computer is still working)
-- you use the non-encrypted persistent partition (it is required for [some old platforms](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance#list-of-hardware-found-problematic))
+- ktoś zna właściwe hasło LUKS (pamiętaj o https://xkcd.com/538/)
+- dysk został przechwycony na gorącym uczynku (Funkcjonariusz mógł już zakończyć pracę, ale komputer pozostaje cały czas włączony)
+- używasz nieszyfrowanej partycji (jest to niezbędne na niektórych [starych komputerach](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance#list-of-hardware-found-problematic))
 
-2. You will still need to find a good explanation, why you tried to run [Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) Live on someone's computer without even asking for permission.
+2. Pamiętaj, że nadal będziesz musiał sensownie wytłumaczyć, dlaczego próbowałeś uruchamiać [Kali Linuxa](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) Live na czyimś komputerze bez jego wiedzy i zgody.
 
 ## Metody zapobiegania wyciekom haseł
 
-1. First of all, **use encrypted persistent partitions** where possible. Having some spare Drive Badger devices to handle old computers should be an exception - while in normal circumstances you should always encrypt everything.
+1. Przede wszystkim, **używaj szyfrowania** tam gdzie to tylko możliwe. Nieszyfrowane partycje do obsługi starych komputerów powinny być wyjątkami, zaś regułą powinno być szyfrowanie wszystkiego.
 
-2. Use different passwords:
+2. Używaj różnych haseł:
 
-- at least different for each human, that you want to give access - and different ones for any scripts, in which you plan to hardcode passwords
-- preferably different for each single drive (if too complicated, try to use a password scheme for each drive, eg. `P0lic3Dr1v3S@msungG0ld`, `P0lic3Dr1v3S@msungR3d`, `P0lic3Dr1v3S@nd1skPr0`)
-- remember that in LUKS you have 8 parallel password slots - so you can define different passwords for multiple operators working with the same drive
+- co najmniej dla każdej osoby, której dajesz dostęp do czegokolwiek - a także dla ewentualnych skryptów, w których te hasła zapisujesz na stałe - tak aby w razie czego być w stanie po użytym haśle zidentyfikować źródło wycieku
+- najlepiej różnych dla każdego fizycznego dysku (jeśli to zbyt skomplikowane, możesz użyć chociaż schematu, w którym konkretne hasło generowane jest na podstawie nazwy i pojemności dysku, numeru seryjnego itp. - np.: `P0lic3Dr1v3S@msungG0ld`, `P0lic3Dr1v3S@msungR3d`, `P0lic3Dr1v3S@nd1skPr0`)
+- pamiętaj, że metoda szyfrowania LUKS obsługuje do 8 równorzędnych slotów na hasła - dzięki temu każdy z operatorów używających tego samego dysku może mieć przypisane inne hasło
 
-3. Use **good** passwords: strong, but easy to remember by attack operators.
+3. Używaj **dobrych** haseł: mocnych, ale łatwych do zapamiętania przez człowieka.
 
-4. Give passwords to people that you trust enough (in both their intentions, and their carefulness).
+4. Dawaj dostęp tylko osobom, którym naprawdę ufasz (zarówno ich właściwym intencjom, jak i ich staranności i dbałości o szczegóły).
 
-5. Use a password manager (eg. KeePass) to store passwords. Avoid writing them on paper - and if you have to, write password and other detail on separate papers.
+5. Do zapisywania haseł używaj menedżera haseł (np. KeePass). Unikaj zapisywania ich na papierze - a jeśli to robisz, nigdy nie zapisuj hasła razem z innymi danymi dostępowymi (np. z loginem).
 
-6. Don't [make any labels](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack#think-about-personal-security-avoid-leaving-traces) on your drives. 
+6. Nie rób [żadnych napisów](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack#think-about-personal-security-avoid-leaving-traces) na dyskach używanych operacyjnie. Jeśli chcesz je łatwo odróżniać, kup różne modele.
 
-7. When entering the password, make sure that noone is watching your keyboard.
+7. Wpisując hasło na klawiaturze upewnij się, że nikt nie patrzy Ci przez ramię.
 
-8. Avoid USB hardware keyloggers: if possible, try to check the keyboard cable for any suspicious looking devices, eg. adapters, cable extensions that aren't justified by the distance between keyboard and computer. If you have doubts, disconnect the keyboard and use a different one.
+8. Uważaj na sprzętowe keyloggery USB: jeśli to możliwe, obejrzyj kabel od klawiatury szukając urządzeń wyglądających na nadmiarowe i niekoniecznie potrzebne, np. [udających przejściówki czy przedłużacze](https://niebezpiecznik.pl/post/zlosliwy-kabel-usb-ktory-zmienia-sie-w-klawiature-i-infekuje-twoj-komputer/). Jeśli masz co do nich wątpliwości, spróbuj wypiąć taką klawiaturę i użyć innej - albo przynajmniej podłączyć ją bezpośrednio. Unikaj też [klawiatur bezprzewodowych](https://zaufanatrzeciastrona.pl/post/dowod-na-to-ze-klawiatury-bezprzewodowe-nie-sa-najlepszym-pomyslem/).
