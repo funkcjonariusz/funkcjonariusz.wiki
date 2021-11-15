@@ -1,19 +1,17 @@
-## TODO: translat`
+## TODO: translate
 
-Każda partycja źródłowa, rozpoznana przez Funkcjonariusza w trakcie ataku, pomiędzy jej zamontowaniem (`mount`), a rozpoczęciem właściwej operacji eksfiltracji danych (`rsync`), 
+Każda partycja źródłowa, rozpoznana przez Funkcjonariusza w trakcie ataku, pomiędzy jej zamontowaniem (`mount`), a rozpoczęciem właściwej operacji eksfiltracji danych (`rsync`), jest analizowana przez rozszerzenia zwane hookami.
 
+Hooki to mechanizm prostych rozszerzeń funkcjonalnych, z których każde jest klonowane do katalogu `/opt/drivebadger/hooks` i musi zawierać skrypt o nazwie `hook.sh`. Zadaniem hooków jest dostarczanie funkcjonalności bardziej zaawansowanych niż prosty rsync danych - np. wyszukiwanie konkretnych plików, wyciąganie z nich informacji i uruchamianie dzięki nim dodatkowych trybów eksfiltracji.
 
+### Dostępne hooki
 
-Each partition recognized by Drive Badger during attack, between `mount` and `rsync`, is passed through series of hooks. Hooks are functional plugins, cloned into `/opt/drivebadger/hooks` directory, processing given filesystem in some more intelligent way, than just copying all data.
+- [`hook-fstab`](https://github.com/drivebadger/hook-fstab) - szuka plików `/etc/fstab`, po czym wyciąga z nich wpisy dla udziałów `smbfs`/`cifs` i `nfs`, a następnie próbuje takie udziały eksfiltrować
+- [`hook-wcxftp`](https://github.com/drivebadger/hook-wcxftp) - szuka plików `wcx_ftp.ini` tworzonych przez Total Commandera, dekoduje hasła FTP w nich zawarte, po czym eksfiltruje dane z kont FTP
 
-### Available hooks
+### Tworzenie nowych hooków
 
-- [`hook-fstab`](https://github.com/drivebadger/hook-fstab) - look for `/etc/fstab` files, extract all statically defined `smbfs`/`cifs` and `nfs` shares and exfiltrate them
-- [`hook-wcxftp`](https://github.com/drivebadger/hook-wcxftp) - look for Total Commander's `wcx_ftp.ini` files with saved FTP passwords, extract and decode passwords, and exfiltrate FTP accounts
+Tworzenie nowych hooków jest bardzo proste. Hook musi mieć postać repozytorium Git z pojedynczym skryptem `hook.sh`, przyjmującym 2 argumenty:
 
-### Writing new hooks
-
-You can implement your own hooks. Each hook repository must contain `hook.sh` script, accepting 2 arguments:
-
-- source path (where the partition is mounted)
-- target root directory (where the exfiltrated data should be written)
+- pełną ścieżkę do zamontowanej partycji, którą należy przetestować
+- katalog docelowy na eksfiltrowane dane
