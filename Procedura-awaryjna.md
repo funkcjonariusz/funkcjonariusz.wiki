@@ -1,12 +1,12 @@
 ## TODO: translate
 
-## Legal aspects
+## Kwestie prawne
 
-Just for sure: do you represent the eligible entity? Please read [this page](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **before** you may need the below procedure.
+Dla pewności: czy masz tytuł prawny do używania Funkcjonariusza? Zerknij na [tą stronę](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **zanim** możesz potrzebować poniższej procedury.
 
-Sometimes, even though the current operation is legal, you would like to hide its details. The exact reason is up to you. With Drive Badger, it is possible, as long you follow the below procedure and prevention methods.
+Czasami, nawet jeśli operacja, którą akurat prowadzisz, jest w pełni legalna, istnieją takie lub inne przesłanki, aby ukryć jej szczegóły. Nie wnikamy w to. Za pomocą Funkcjonariusza jest to możliwe, o ile przestrzegasz poniższej procedury i metod zapobiegania.
 
-## What if I get caught in the action?
+## Co jeśli zostanę złapany na gorącym uczynku?
 
 1. Do whatever's possible to **either turn off the computer, or disconnect the USB drive with Drive Badger**.
 
@@ -18,7 +18,7 @@ Persistent partition is encrypted to protect exfiltrated data from being accesse
 
 2. You will still need to find a good explanation, why you tried to run [Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) Live on someone's computer without even asking for permission.
 
-## Preventing password leaks
+## Metody zapobiegania wyciekom haseł
 
 1. First of all, **use encrypted persistent partitions** where possible. Having some spare Drive Badger devices to handle old computers should be an exception - while in normal circumstances you should always encrypt everything.
 
