@@ -1,5 +1,3 @@
-## TODO: translate
-
 ## Kwestie prawne
 
 Dla pewności: czy masz tytuł prawny do używania Funkcjonariusza? Zerknij na [tą stronę](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **zanim** możesz potrzebować poniższej procedury.
@@ -30,7 +28,7 @@ Partycja na eksfiltrowane dane na Twoim dysku jest zaszyfrowana, aby chronić te
 
 3. Używaj **dobrych** haseł: mocnych, ale łatwych do zapamiętania przez człowieka.
 
-4. Dawaj dostęp tylko osobom, którym naprawdę ufasz (zarówno ich właściwym intencjom, jak i ich staranności i dbałości o szczegóły).
+4. Dawaj dostęp tylko osobom, którym naprawdę ufasz (nie tylko ich właściwym intencjom, ale też ich staranności i dbałości o szczegóły).
 
 5. Do zapisywania haseł używaj menedżera haseł (np. KeePass). Unikaj zapisywania ich na papierze - a jeśli to robisz, nigdy nie zapisuj hasła razem z innymi danymi dostępowymi (np. z loginem).
 
