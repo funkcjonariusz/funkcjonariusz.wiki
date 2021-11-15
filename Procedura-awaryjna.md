@@ -14,7 +14,7 @@ Partycja na eksfiltrowane dane na Twoim dysku jest zaszyfrowana, aby chronić te
 - dysk został przechwycony na gorącym uczynku (Funkcjonariusz mógł już zakończyć pracę, ale komputer pozostaje cały czas włączony)
 - używasz nieszyfrowanej partycji (jest to niezbędne na niektórych [starych komputerach](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance#list-of-hardware-found-problematic))
 
-2. Pamiętaj, że nadal będziesz musiał sensownie wytłumaczyć, dlaczego próbowałeś uruchamiać [Kali Linuxa](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) Live na czyimś komputerze bez jego wiedzy i zgody.
+2. Pamiętaj, że nadal będziesz musiał sensownie wytłumaczyć, dlaczego próbowałeś uruchamiać [Kali Linuxa](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) na czyimś komputerze bez jego wiedzy i zgody.
 
 ## Metody zapobiegania wyciekom haseł
 
