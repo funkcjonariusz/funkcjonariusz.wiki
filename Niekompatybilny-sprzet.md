@@ -1,20 +1,20 @@
 # TODO: translate
 
-# 1. Too old hardware
+# 1. Zbyt stary sprzęt
 
-Hardware so old, that their BIOS doesn't support booting from USB Storage devices.
+Komputer tak stary, że jego BIOS jeszcze nie wspiera [rozruchu](https://github.com/drivebadger/drivebadger/wiki/Understanding-the-boot-process) z urządzeń USB.
 
-Example: Sony Vaio PCG-7V1M / VGN-FE48M (Core 2 T5500).
+Przykład: Sony Vaio PCG-7V1M / VGN-FE48M (Core 2 T5500).
 
-**Solution**: most probably, such hardware is so old and slow, that it doesn't run any centrally-managed protections. So you can almost certainly safely exfiltrate data manually from working Windows. Or pull out the internal drive and connect it to another computer, or to [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki).
+**Rozwiązanie**: z dużym prawdopodobieństwem możesz założyć, że na tak przestarzałym sprzęcie nie działa żadna centralnie zarządzana aplikacja ochronna typu SIEM, którą mógłbyś niechcący zaalarmować. Prawie na pewno możesz więc kopiować co chcesz bezpośrednio z poziomu Windows. Możesz też wymontować dysk twardy i podłączyć go do innego komputera, albo do [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki).
 
-# 2. Booting from USB devices locked at BIOS/UEFI level + BIOS/UEFI password
+# 2. Rozruch z urządzeń USB zablokowany na poziomie BIOS/UEFI + założone hasło BIOS/UEFI
 
-You can try to open the device and disconnect the internal battery. However in most new computer models, this will only reset the internal clock and some basic settings, while passwords are kept in flash memory (non-volatile).
+Możesz spróbować otworzyć taki komputer, po czym znaleźć na płycie głównej baterię i ją odłączyć. Niestety na dużej części nowszych komputerów, to zresetuje tylko zegar i niektóre ustawienia podczas, gdy hasła są trzymane w pamięci nieulotnej flash.
 
-Additionally, you won't be able to restore the previous settings, so rather don't try this, unless it's a last chance for you. Instead try to pull out the internal drive and connect it to another computer, or to [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki).
+Pamiętaj też, że po takim resecie prawdopodobnie nie będziesz w stanie przywrócić wszystkich ustawień do pierwotnej wartości, więc traktuj jego możliwość jako ostatnią szansę. Wcześniej spróbuj wymontować dysk twardy i podłączyć go do innego komputera, albo do [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki).
 
-# 3. Booting from USB devices locked at CPU level
+# 3. Rozruch z urządzeń USB zablokowany na poziomie procesora
 
 Newer models of Microsoft Surface, that support [secured-core PC](https://www.microsoft.com/en-us/secured-corepc) architecture (eg. model [Surface Pro X for Business](https://www.microsoft.com/en-us/surface/business/surface-pro-x)), are protected against booting anything except pre-installed Windows 10. This mechanism is called Trust Boot.
 
