@@ -5,7 +5,7 @@
 - regularne aktualizacje całego oprogramowania systemowego (w tym powyższych komponentów)
 - dodatkowo mechanizm obsługi stałych partycji zewnętrznych na dane w trybie Live (z ang. "persistent partitions") - tj. system w trybie Live, po ręcznym wybraniu tej opcji, automatycznie montuje dodatkową, trzecią partycję, jako tzw. overlay, na której zapisywane są nowe pliki, a także zmiany w plikach systemowych - zmiany te są widoczne pomiędzy restartami systemu, możliwe jest też [szyfrowanie LUKS](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) takiej partycji, dzięki czemu eksfiltrowane dane są bezpieczne na wypadek przechwycenia Twojego nośnika przez osoby trzecie
 
-# Wspierane architektury sprzętowe
+## Wspierane architektury sprzętowe
 
 Kali Linux [dostarcza gotowe obrazy ISO Live Boot](https://www.kali.org/downloads/) dla 3 wiodących architektur:
 
