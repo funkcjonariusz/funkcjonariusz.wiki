@@ -16,15 +16,15 @@ Pamiętaj też, że po takim resecie prawdopodobnie nie będziesz w stanie przyw
 
 # 3. Rozruch z urządzeń USB zablokowany na poziomie procesora
 
-Newer models of Microsoft Surface, that support [secured-core PC](https://www.microsoft.com/en-us/secured-corepc) architecture (eg. model [Surface Pro X for Business](https://www.microsoft.com/en-us/surface/business/surface-pro-x)), are protected against booting anything except pre-installed Windows 10. This mechanism is called Trust Boot.
+Nowsze modele Microsoft Surface (np. [Surface Pro X for Business](https://www.microsoft.com/en-us/surface/business/surface-pro-x)), czy niektóre [modele biznesowe Lenovo](https://lenovozone.pl/blog/lenovo-wprowadza-nowe-uslugi-zwiazane-z-rozszerzona-oferta-komputerow-secured-core-pc-z-windows/), obsługują konfigurację [secured-core PC](https://www.microsoft.com/en-us/secured-corepc), która chroni komputer przed rozruchem czegokolwiek poza preinstalowanym Windows 10. Mechanizm ten nazywa się Trust Boot.
 
-Another mechanism, called Kernel DMA Protection, protects Windows from connecting M.2 drives (including through USB), that doesn't support DMA Remapping. Such devices won't be started, when connected without logged in user.
+Kolejny mechanizm, zwany Kernel DMA Protection, chroni Windows przed podłączaniem dysków w standardzie M.2 (bezpośrednio lub przez USB), które nie obsługują funkcji DMA Remapping. Dyski takie zostaną uruchomione po podłączeniu dopiero gdy jakiś użytkownik się lokalnie zaloguje.
 
 <img src="https://niebezpiecznik.pl/wp-content/uploads/2021/06/surgace2.png" width="600">
 
-More technical details [here](https://niebezpiecznik.pl/post/bezpieczenstwo-danych-na-windows-10-urzadzenia-surface/) (in polish language).
+Więcej szczegółów technicznych [tutaj](https://niebezpiecznik.pl/post/bezpieczenstwo-danych-na-windows-10-urzadzenia-surface/).
 
-Currently we don't offer any solutions for this.
+Na tą chwilę nie ma na to żadnej metody obejścia.
 
 **If you want to donate a working (not necessarily new) Surface Pro X** to allow us to work on some solution or workaround, please [see this page](https://github.com/drivebadger/project/wiki/Sponsoring) for the details.
 
