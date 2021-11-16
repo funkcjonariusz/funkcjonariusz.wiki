@@ -1,4 +1,4 @@
-[Kali Linux](https://en.wikipedia.org/wiki/Kali_Linux) to dystrybucja systemu Linux skupiająca się na bezpieczeństwie IT, oparta na dystrybucji [Debian](https://en.wikipedia.org/wiki/Debian). Została wybrana jako system bazowy dla narzędzia Funkcjonariusz, ponieważ dostarcza:
+[Kali Linux](https://pl.wikipedia.org/wiki/Kali_Linux) to dystrybucja systemu Linux skupiająca się na bezpieczeństwie IT, oparta na dystrybucji [Debian](https://pl.wikipedia.org/wiki/Debian). Została wybrana jako system bazowy dla narzędzia Funkcjonariusz, ponieważ dostarcza:
 
 - bardzo wygodny [system rozruchu](https://github.com/drivebadger/drivebadger/wiki/Understanding-the-boot-process) z Debiana
 - cały podsystem `systemd`/`udevd` z Debiana (w tym reguły udevd) - dzięki temu system po starcie poprawnie rozpoznaje i automatycznie konfiguruje różne urządzenia (np. dyski twarde i inne nośniki, również zewnętrzne)
