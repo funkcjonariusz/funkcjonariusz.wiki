@@ -27,11 +27,11 @@ Więcej szczegółów technicznych [tutaj](https://niebezpiecznik.pl/post/bezpie
 Na tą chwilę nie ma na to żadnej metody obejścia. Jeśli chciałbyś przyczynić się do jej znalezienia, możesz **podarować lub wypożyczyć nam któryś z podanych wyżej modeli** (może być używany), abyśmy mogli go rozpracować. Szczegóły znajdziesz [na tej stronie](https://github.com/funkcjonariusz/projekt/wiki/Sponsoring).
 
 
-# 4. USB ports physically disabled or damaged
+# 4. Porty USB fizycznie uszkodzone lub zablokowane
 
-See [this page](Hardware-problems-(damaged-USB-ports)).
+Zobacz [tą stronę](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(damaged-USB-ports)).
 
 
-# 5. Windows 10 Home with TPM 2.0 and "drive encryption suspended", unable to obtain the recovery key
+# 5. Windows 10 edycja Home z TPM 2.0 i dyskiem twardym utkniętym w stanie "drive encryption suspended", brak możliwości pobrania klucza odzyskiwania
 
-See [this page](Hardware-problems-(HP)).
+Zobacz [tą stronę](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(HP)).
