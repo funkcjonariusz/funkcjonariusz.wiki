@@ -1,11 +1,11 @@
 ## TODO: translate
 
-**The whole Drive Badger solution is contained on a single USB Storage device**:
+**Funkcjonariusz jest instalowany na pojedynczym urządzeniu klasy USB Storage**:
 
-- pen drive
-- external SSD drive
-- external hard drive
-- standard SATA drive behind USB bridge
+- pen drivie
+- dysku zewnętrznym SSD
+- dysku zewnętrznym magnetycznym
+- zwykłym dysku SATA podłączonym przez mostek USB
 
 ## Pen drive vs external SSD drive
 
