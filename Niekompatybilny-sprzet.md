@@ -1,5 +1,3 @@
-# TODO: translate
-
 # 1. Zbyt stary sprzęt
 
 Komputer tak stary, że jego BIOS jeszcze nie wspiera [rozruchu](https://github.com/drivebadger/drivebadger/wiki/Understanding-the-boot-process) z urządzeń USB.
