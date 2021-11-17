@@ -24,9 +24,7 @@ Kolejny mechanizm, zwany Kernel DMA Protection, chroni Windows przed podłączan
 
 Więcej szczegółów technicznych [tutaj](https://niebezpiecznik.pl/post/bezpieczenstwo-danych-na-windows-10-urzadzenia-surface/).
 
-Na tą chwilę nie ma na to żadnej metody obejścia.
-
-**If you want to donate a working (not necessarily new) Surface Pro X** to allow us to work on some solution or workaround, please [see this page](https://github.com/drivebadger/project/wiki/Sponsoring) for the details.
+Na tą chwilę nie ma na to żadnej metody obejścia. Jeśli chciałbyś przyczynić się do jej znalezienia, możesz **podarować lub wypożyczyć nam któryś z podanych wyżej modeli** (może być używany), abyśmy mogli go rozpracować. Szczegóły znajdziesz [na tej stronie](https://github.com/funkcjonariusz/projekt/wiki/Sponsoring).
 
 
 # 4. USB ports physically disabled or damaged
