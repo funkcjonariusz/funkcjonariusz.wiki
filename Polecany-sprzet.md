@@ -123,7 +123,7 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 
 - dostępne pojemności do 2 TB
 - dostępny w różnych kolorach
-- podobny wygląd do T5, jednak modele T5, T7 i T7 Touch różnią się rozmiarami
+- podobny wygląd do T5, jednak modele T5, T7 i T7 Touch różnią się rozmiarami (nie pasują do futerałów dla T5 dostępnych na Aliexpress)
 - przykładowe linki do sklepu: [T7 2 TB szary](https://www.x-kom.pl/p/562884-dysk-zewnetrzny-ssd-samsung-portable-ssd-t7-2tb-usb-32-gen-2-szary.html), [T7 Touch 2 TB czarny](https://www.x-kom.pl/p/541048-dysk-zewnetrzny-ssd-samsung-portable-ssd-t7-touch-2tb-usb-32-gen-2-czarny.html), 
 
 <img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2020/1/pr_2020_1_22_8_17_18_459_02.jpg" width="250">
@@ -131,6 +131,8 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 2. SanDisk Extreme PRO Portable SSD V2:
 
 - dostępne pojemności do 4 TB
+- najwydajniejszy i zarazem najtrwalszy ze wszystkich dysków (z wyjątkiem modeli Thunderbolt), ale też najdroższy
+- obudowa odrobinę większa od modeli "nie-PRO" (nie pasuje do futerałów dostępnych na Aliexpress)
 - linki do sklepu: [1 TB](https://www.x-kom.pl/p/624979-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-1tb-usb-32-gen-2x2.html), [2 TB](https://www.x-kom.pl/p/624982-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-2tb-usb-32-gen-2x2.html), [4 TB](https://www.x-kom.pl/p/624984-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-4tb-usb-32-gen-2x2.html)
 
 <img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/2/pr_2021_2_8_13_54_33_269_01.jpg" width="250">
