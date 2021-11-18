@@ -43,7 +43,7 @@ Następnie uruchom `lsusb` i dopasuj numery `Port` i `Dev` z obu poleceń, aby o
 
 ### Dyski magnetyczne
 
-Magnetyczne (klasyczne) dyski twarde nie nadają się do "produkcyjnego" użycia z Funkcjonariuszem z wielu powodów: dużo większy rozmiar i waga, delikatność i podatność na upadki, oraz zbyt mała wydajność - a w przypadku Funkcjonariusza Mobilnego również zbyt duży pobór prądu.
+Magnetyczne (klasyczne) dyski twarde nie nadają się do "produkcyjnego" użycia z Funkcjonariuszem z wielu powodów: dużo większy rozmiar i waga, delikatność i podatność na upadki, oraz zbyt mała wydajność - a w przypadku [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki) również zbyt duży pobór prądu.
 
 Z drugiej strony, dyski magnetyczne mogą przyjąć dużo większą liczbę cykli zapisu, która w przypadku pen drive'ów i dysków USB prowadziłaby do degradacji nośnika. Dzięki temu dyski magnetyczne mogą być w pewnych sytuacjach dobrym wyborem na potrzeby testów czy rozwoju rozszerzeń funkcjonalnych - gdy chcesz dokładnie testować każdą pojedynczą zmianę w kodzie (niższa wydajność zapisu może wręcz pomagać w diagnozie różnych potencjalnych problemów).
 
