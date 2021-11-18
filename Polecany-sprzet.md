@@ -124,15 +124,17 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 - dostępne pojemności do 2 TB
 - similar look as T5, a bit bigger
 
-2. SanDisk Extreme PRO Portable SSD:
+2. SanDisk Extreme PRO Portable SSD V2:
 
 - dostępne pojemności do 4 TB
+- linki do sklepu: [1 TB](https://www.x-kom.pl/p/624979-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-1tb-usb-32-gen-2x2.html), [2 TB](https://www.x-kom.pl/p/624982-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-2tb-usb-32-gen-2x2.html), [4 TB](https://www.x-kom.pl/p/624984-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-4tb-usb-32-gen-2x2.html)
 
 <img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/2/pr_2021_2_8_13_54_33_269_01.jpg" width="250">
 
 3. SanDisk Extreme Portable SSD, Gen.2:
 
 - dostępne pojemności do 4 TB
+- linki do sklepu: [500 GB](https://www.x-kom.pl/p/618561-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-500gb-usb-32-gen2-granatowy.html), [1 TB](https://www.x-kom.pl/p/618564-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-1tb-usb-32-gen2-granatowy.html), [2 TB](https://www.x-kom.pl/p/618565-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-2tb-usb-32-gen2-granatowy.html), [4 TB](https://www.x-kom.pl/p/688530-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-4tb-usb-32-gen2-granatowy.html)
 
 <img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/1/pr_2021_1_4_13_0_56_363_03.jpg" width="250">
 
