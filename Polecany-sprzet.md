@@ -81,8 +81,9 @@ Z drugiej strony, dyski magnetyczne mogą przyjąć dużo większą liczbę cykl
 
 1. Samsung Portable SSD T5:
 
-- size up to 2 TB
-- supports UASP
+- dostępne pojemności do 2 TB
+- obsługa UASP
+- linki do sklepu: [500 GB](https://www.x-kom.pl/p/383634-dysk-zewnetrzny-ssd-samsung-portable-ssd-t5-500gb-usb-32-gen-2-niebieski.html), [1 TB](https://www.x-kom.pl/p/383637-dysk-zewnetrzny-ssd-samsung-portable-ssd-t5-1tb-usb-32-gen-2-czarny.html), [2 TB](https://www.x-kom.pl/p/383639-dysk-zewnetrzny-ssd-samsung-portable-ssd-t5-2tb-usb-32-gen-2-czarny.html)
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$" width="300">
 
