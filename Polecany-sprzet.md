@@ -23,20 +23,15 @@ Z drugiej strony, dyski SSD są droższe, oraz fizycznie nieco większe, a więc
 
 <img src="https://static2.multimarkt.pro/pol_pl_Mini-pendrive-USB-Sandisk-Cruzer-Fit-32GB-do-Radia-124897_3.jpg" width="80">
 
+### Obsługa protokołu UASP
 
+UASP (USB Attached SCSI Protocol) to protokół transmisji danych, pozwalający urządzeniom USB Storage na komunikację z komputerem w standardzie SCSI i osiąganie dużo szybszych transferów danych. Protokół ten został wprowadzony jako element standardu USB 3.0, może jednak działać również z urządzeniami podłączonymi do portu USB 2.0 pod warunkiem, że podłączone urządzenie USB go obsługuje, a komputer ma wgrane odpowiednie sterowniki (Windows 8 lub nowszy, dystrybucje Linuxa z jądrem z serii 3.15 lub nowszym).
 
+Więcej o protokole UASP przeczytasz na [Wikipedii](https://en.wikipedia.org/wiki/USB_Attached_SCSI) (po angielsku).
 
+#### Sprawdzenie, czy dysk obsługuje UASP
 
-
-### UASP support
-
-UASP (USB Attached SCSI Protocol) is a data transmission protocol, allowing USB Storage devices to communicate using SCSI standard and achieve faster data transfers. It was introduced a part of USB 3.0 standard, however it can also work with USB 2.0, assuming use of compatible hardware, firmware and drivers.
-
-You can read more about UASP on [Wikipedia](https://en.wikipedia.org/wiki/USB_Attached_SCSI).
-
-#### Checking, if the USB device supports UASP
-
-On Linux console, run `lsusb -t`, and look at the `Driver` field:
+Z konsoli Linuxa uruchom polecenie `lsusb -t` i rzuć okiem na pole "Driver":
 
 ```
 Port 3: Dev 9, If 0, Class=Mass Storage, Driver=uas, 5000M          # UASP on USB 3.0
@@ -44,9 +39,9 @@ Port 3: Dev 14, If 0, Class=Mass Storage, Driver=uas, 480M          # UASP on US
 Port 1: Dev 6, If 0, Class=Mass Storage, Driver=usb-storage, 5000M  # no UASP support
 ```
 
-Then run `lsusb` and match `Port` and `Dev` numbers, to read the device name.
+Następnie uruchom `lsusb` i dopasuj numery `Port` i `Dev` z obu poleceń, aby odczytać nazwę urządzenia USB.
 
-### Magnetic drives
+### Dyski magnetyczne
 
 Magnetic (classic) hard drives are not suitable for "production" use with Drive Badger because of several reasons: bigger weight and size, fragility and relatively low performance are the most important ones.
 
