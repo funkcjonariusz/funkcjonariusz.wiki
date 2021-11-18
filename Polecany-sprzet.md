@@ -19,7 +19,7 @@ Dzięki tym różnicom **dyski SSD są wielokrotnie wydajniejsze od pen drive'ó
 
 Z drugiej strony, dyski SSD są droższe, oraz fizycznie nieco większe, a więc trudniejsze do schowania, a w szczególności do podłączenia do komputera w sposób niewidoczny dla osób postronnnych - szczególnie w porównaniu z miniaturowymi pen drive'ami takimi jak SanDisk Ultra Fit lub Samsung Fit Plus, które są mniejsze od samej wtyczki adaptera USB-C, którą widzisz na poniższym zdjęciu.
 
-<img src="https://allegro.stati.pl/AllegroIMG/PRODUCENCI/SANDISK/ExtremePortableSSD/3-akcesoria.jpg" width="400">
+<img src="https://allegro.stati.pl/AllegroIMG/PRODUCENCI/SANDISK/ExtremePortableSSD/3-akcesoria.jpg" width="500">
 
 <img src="https://static2.multimarkt.pro/pol_pl_Mini-pendrive-USB-Sandisk-Cruzer-Fit-32GB-do-Radia-124897_3.jpg" width="80">
 
