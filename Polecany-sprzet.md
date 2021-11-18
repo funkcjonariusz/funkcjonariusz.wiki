@@ -19,7 +19,7 @@ Dzięki tym różnicom **dyski SSD są wielokrotnie wydajniejsze od pen drive'ó
 
 Z drugiej strony, dyski SSD są droższe, oraz fizycznie nieco większe, a więc trudniejsze do schowania, a w szczególności do podłączenia do komputera w sposób niewidoczny dla osób postronnnych - szczególnie w porównaniu z miniaturowymi pen drive'ami takimi jak SanDisk Ultra Fit lub Samsung Fit Plus, które są mniejsze od samej wtyczki adaptera USB-C, którą widzisz na poniższym zdjęciu.
 
-<img src="https://assetscdn1.paytm.com/images/catalog/product/S/ST/STOSANDISK-SDSSSUN-55339C0FEAD46/1586938186961_27.jpg" width="400">
+<img src="https://allegro.stati.pl/AllegroIMG/PRODUCENCI/SANDISK/ExtremePortableSSD/3-akcesoria.jpg" width="400">
 
 <img src="https://static2.multimarkt.pro/pol_pl_Mini-pendrive-USB-Sandisk-Cruzer-Fit-32GB-do-Radia-124897_3.jpg" width="80">
 
@@ -107,20 +107,20 @@ Dyski SSD są nieco większe i droższe od pen drive'ów, za to są wielokrotnie
 - dostępne pojemności do 2 TB
 - obsługa UASP
 - elektronika bardzo podobna do Samsung Portable SSD T5 (zobacz [szczegółowe porównanie](https://www.mbreviews.com/samsung-t5-vs-sandisk-extreme-ssd/))
+- linki do sklepu: 
 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh7Xh_s7U7jB_x2WRe4hxXnMhRICxLTszjug&usqp=CAU" width="300">
 
 
 ## Rekomendowane dyski zewnętrzne SSD - modele NVMe
 
+Poniższe modele dysków są w standardzie NVMe, nie SATA.
 
-These drives are NVMe models, not SATA.
+Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośnie dysków z mostkiem USB), natomiast wiele starszych płyt głównych (głównie sprzed lat 2014-15) może nie rozpoznawać takich dysków. Z tego powodu dyski NVMe są polecane jako uzupełnienie przy atakach na większe firmy, z wieloma komputerami do eksfiltracji, wśród których z pewnością znajdziesz wiele komputerów nowych, obsługujących NVMe.
 
-Theoretically NVMe standard is backwards compatible with SATA, but there are many older motherboards that don't work properly with NVMe, even when attached via USB - so using NVMe models is recommended only for bigger operations, where you have several computers to exfiltrate, several target drives, and an option to choose an alternative drive for any particular computer, that doesn't work with NVMe drive.
+1. Samsung Portable SSD T7 (oraz T7 Touch):
 
-1. Samsung Portable SSD T7 (and T7 Touch):
-
-- size up to 2 TB
+- dostępne pojemności do 2 TB
 - similar look as T5, a bit bigger
 
 2. SanDisk Extreme Pro Portable SSD:
