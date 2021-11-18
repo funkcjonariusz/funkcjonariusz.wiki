@@ -61,8 +61,6 @@ Wszystkie proponowane modele mają relatywnie niewielką trwałość - w zupełn
 
 <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRM8ptE9vwE--VHcx2vUSqwO0epPjJ5MHgRCGAaZ7qR3i9pFJ7u&usqp=CAE" width="200">
 
---
-
 2. SanDisk Ultra Fit, druga generacja:
 
 - dostępne pojemności do 512 GB
@@ -109,7 +107,8 @@ Dyski SSD są nieco większe i droższe od pen drive'ów, za to są wielokrotnie
 - dostępne pojemności do 2 TB
 - obsługa UASP
 - elektronika bardzo podobna do Samsung Portable SSD T5 (zobacz [szczegółowe porównanie](https://www.mbreviews.com/samsung-t5-vs-sandisk-extreme-ssd/))
-- linki do sklepu: 
+- obecnie trudny do zakupu (zastąpiony przez generację NVMe - patrz niżej)
+- [przykładowy model](https://www.x-kom.pl/p/417528-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-2tb-usb-32-gen1-granatowy.html) - można go odróżnić od modeli NVMe po deklarowanej maksymalnej prędkości odczytu 550 MB/s
 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh7Xh_s7U7jB_x2WRe4hxXnMhRICxLTszjug&usqp=CAU" width="300">
 
