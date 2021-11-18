@@ -143,7 +143,7 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 
 - dostępne pojemności do 4 TB
 - lekko wzmocniona obudowa (mocniejsza od dysków Samsung)
-- obudowa odrobinę większa od modeli Gen.1 (nie pasuje do starszych futerałów dostępnych na Aliexpress)
+- obudowa odrobinę większa od modeli Gen.1, ale mniejsza od PRO i PRO V2 (nie pasuje do starszych futerałów dostępnych na Aliexpress)
 - linki do sklepu: [500 GB](https://www.x-kom.pl/p/618561-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-500gb-usb-32-gen2-granatowy.html), [1 TB](https://www.x-kom.pl/p/618564-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-1tb-usb-32-gen2-granatowy.html), [2 TB](https://www.x-kom.pl/p/618565-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-2tb-usb-32-gen2-granatowy.html), [4 TB](https://www.x-kom.pl/p/688530-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-4tb-usb-32-gen2-granatowy.html)
 
 <img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/1/pr_2021_1_4_13_0_56_363_03.jpg" width="250">
@@ -157,6 +157,7 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 
 - dostępne pojemności do 2 TB
 - najwydajniejszy model dostępny w sprzedaży detalicznej
+- linki do sklepu: [500 GB](https://www.x-kom.pl/p/462276-dysk-zewnetrzny-ssd-samsung-portable-ssd-x5-500gb-thunderbolt3-czarno-czerwony.html), [1 TB](https://www.x-kom.pl/p/462277-dysk-zewnetrzny-ssd-samsung-portable-ssd-x5-1tb-thunderbolt3-czarno-czerwony.html), [2 TB](https://www.x-kom.pl/p/462278-dysk-zewnetrzny-ssd-samsung-portable-ssd-x5-2tb-thunderbolt3-czarno-czerwony.html)
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$" width="300">
 
