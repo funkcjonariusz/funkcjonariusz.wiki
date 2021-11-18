@@ -7,7 +7,9 @@
 - dysku zewnętrznym magnetycznym
 - zwykłym dysku SATA podłączonym przez mostek USB
 
-## Pen drive vs external SSD drive
+## Pen drive czy dysk zewnętrzny SSD?
+
+
 
 In theory, SSD drives and pen drives work in the same way: inside they have a flash memory, a controller to manage operations on this memory, and USB bridge. But at a closer look:
 
