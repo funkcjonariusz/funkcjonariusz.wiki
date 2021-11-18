@@ -61,7 +61,7 @@ Wszystkie proponowane modele mają relatywnie niewielką trwałość - w zupełn
 
 <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRM8ptE9vwE--VHcx2vUSqwO0epPjJ5MHgRCGAaZ7qR3i9pFJ7u&usqp=CAE" width="200">
 
-----
+---
 
 2. SanDisk Ultra Fit, druga generacja:
 
