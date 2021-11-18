@@ -122,7 +122,11 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 1. Samsung Portable SSD T7 (oraz T7 Touch):
 
 - dostępne pojemności do 2 TB
-- similar look as T5, a bit bigger
+- dostępny w różnych kolorach
+- podobny wygląd do T5, jednak modele T5, T7 i T7 Touch różnią się rozmiarami
+- przykładowe linki do sklepu: [T7 2 TB szary](https://www.x-kom.pl/p/562884-dysk-zewnetrzny-ssd-samsung-portable-ssd-t7-2tb-usb-32-gen-2-szary.html), [T7 Touch 2 TB czarny](https://www.x-kom.pl/p/541048-dysk-zewnetrzny-ssd-samsung-portable-ssd-t7-touch-2tb-usb-32-gen-2-czarny.html), 
+
+<img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2020/1/pr_2020_1_22_8_17_18_459_02.jpg" width="250">
 
 2. SanDisk Extreme PRO Portable SSD V2:
 
