@@ -132,7 +132,7 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 
 - dostępne pojemności do 4 TB
 - najwydajniejszy i zarazem najtrwalszy ze wszystkich dysków (z wyjątkiem modeli Thunderbolt), ale też najdroższy
-- obudowa odrobinę większa od modeli "nie-PRO" (nie pasuje do futerałów dostępnych na Aliexpress)
+- obudowa odrobinę większa od modeli "nie-PRO" (nie pasuje do starszych futerałów dostępnych na Aliexpress)
 - linki do sklepu: [1 TB](https://www.x-kom.pl/p/624979-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-1tb-usb-32-gen-2x2.html), [2 TB](https://www.x-kom.pl/p/624982-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-2tb-usb-32-gen-2x2.html), [4 TB](https://www.x-kom.pl/p/624984-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-4tb-usb-32-gen-2x2.html)
 
 <img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/2/pr_2021_2_8_13_54_33_269_01.jpg" width="250">
@@ -140,26 +140,26 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 3. SanDisk Extreme Portable SSD, Gen.2:
 
 - dostępne pojemności do 4 TB
+- obudowa odrobinę większa od modeli Gen.1 (nie pasuje do starszych futerałów dostępnych na Aliexpress)
 - linki do sklepu: [500 GB](https://www.x-kom.pl/p/618561-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-500gb-usb-32-gen2-granatowy.html), [1 TB](https://www.x-kom.pl/p/618564-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-1tb-usb-32-gen2-granatowy.html), [2 TB](https://www.x-kom.pl/p/618565-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-2tb-usb-32-gen2-granatowy.html), [4 TB](https://www.x-kom.pl/p/688530-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-4tb-usb-32-gen2-granatowy.html)
 
 <img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/1/pr_2021_1_4_13_0_56_363_03.jpg" width="250">
 
 
+## Rekomendowane dyski zewnętrzne SSD - modele Thunderbolt
 
-## Recommended external SSD drive Thunderbolt models
-
-**These are Thunderbolt 3 drives, not USB** - they work only with Apple computers.
+**Poniższe modele używają interfejsu Thunderbolt 3, nie USB** - współpracują tylko z komputerami Apple, oraz bardzo nielicznymi innymi.
 
 1. Samsung Portable SSD X5 Thunderbolt 3:
 
-- size up to 2 TB
-- the fastest possible model
+- dostępne pojemności do 2 TB
+- najwydajniejszy model dostępny w sprzedaży detalicznej
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$" width="300">
 
 
 
-## Additional materials
+## Materiały dodatkowe
 
 - [Recommended and not recommended SSD models (article in polish language)](https://payload.pl/pen-drive-czy-ssd/)
 - [SSD Buying Guide + lots of other related links](https://ssd.borecraft.com/)
