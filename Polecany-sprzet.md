@@ -102,7 +102,7 @@ Dyski SSD są nieco większe i droższe od pen drive'ów, za to są wielokrotnie
 
 <img src="https://www.storagereview.com/wp-content/uploads/2016/05/StroageReview-SanDisk-Extreme-510.jpg" width="300">
 
-3. SanDisk Extreme Portable SSD:
+3. SanDisk Extreme Portable SSD, Gen.1:
 
 - dostępne pojemności do 2 TB
 - obsługa UASP
@@ -124,11 +124,18 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 - dostępne pojemności do 2 TB
 - similar look as T5, a bit bigger
 
-2. SanDisk Extreme Pro Portable SSD:
+2. SanDisk Extreme PRO Portable SSD:
 
-- size up to 2 TB
+- dostępne pojemności do 4 TB
 
-<img src="https://images.mymemory.co.uk/resize/ZT0xMjA5NjAwJmg9NTAwJnE9NzUmdD1vdXRib3VuZCZ1cmw9aHR0cHMlM0ElMkYlMkZzdGF0aWMubXltZW1vcnkuY28udWslMkZtZWRpYSUyRmNhdGFsb2clMkZwcm9kdWN0JTJGRSUyRnglMkZFeHRyZW1lLVByby1TU0QtM18yLmpwZyZ3PTUwMA==/" width="250">
+<img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/2/pr_2021_2_8_13_54_33_269_01.jpg" width="250">
+
+3. SanDisk Extreme Portable SSD, Gen.2:
+
+- dostępne pojemności do 4 TB
+
+<img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/1/pr_2021_1_4_13_0_56_363_03.jpg" width="250">
+
 
 
 ## Recommended external SSD drive Thunderbolt models
