@@ -107,6 +107,7 @@ Dyski SSD są nieco większe i droższe od pen drive'ów, za to są wielokrotnie
 - dostępne pojemności do 2 TB
 - obsługa UASP
 - elektronika bardzo podobna do Samsung Portable SSD T5 (zobacz [szczegółowe porównanie](https://www.mbreviews.com/samsung-t5-vs-sandisk-extreme-ssd/))
+- lekko wzmocniona obudowa (słabsza od linii SanDisk Extreme 500 Portable SSD, ale mocniejsza od wszystkich modeli Samsung)
 - obecnie trudny do zakupu (zastąpiony przez generację NVMe - patrz niżej)
 - [przykładowy model](https://www.x-kom.pl/p/417528-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-2tb-usb-32-gen1-granatowy.html) - można go odróżnić od modeli NVMe po deklarowanej maksymalnej prędkości odczytu 550 MB/s
 
@@ -132,6 +133,7 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 
 - dostępne pojemności do 4 TB
 - najwydajniejszy i zarazem najtrwalszy ze wszystkich dysków (z wyjątkiem modeli Thunderbolt), ale też najdroższy
+- lekko wzmocniona obudowa (słabsza od linii SanDisk Extreme 500 Portable SSD, ale mocniejsza od wszystkich modeli Samsung)
 - obudowa odrobinę większa od modeli "nie-PRO" (nie pasuje do starszych futerałów dostępnych na Aliexpress)
 - linki do sklepu: [1 TB](https://www.x-kom.pl/p/624979-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-1tb-usb-32-gen-2x2.html), [2 TB](https://www.x-kom.pl/p/624982-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-2tb-usb-32-gen-2x2.html), [4 TB](https://www.x-kom.pl/p/624984-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-4tb-usb-32-gen-2x2.html)
 
@@ -140,6 +142,7 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 3. SanDisk Extreme Portable SSD, Gen.2:
 
 - dostępne pojemności do 4 TB
+- lekko wzmocniona obudowa (słabsza od linii SanDisk Extreme 500 Portable SSD, ale mocniejsza od wszystkich modeli Samsung)
 - obudowa odrobinę większa od modeli Gen.1 (nie pasuje do starszych futerałów dostępnych na Aliexpress)
 - linki do sklepu: [500 GB](https://www.x-kom.pl/p/618561-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-500gb-usb-32-gen2-granatowy.html), [1 TB](https://www.x-kom.pl/p/618564-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-1tb-usb-32-gen2-granatowy.html), [2 TB](https://www.x-kom.pl/p/618565-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-2tb-usb-32-gen2-granatowy.html), [4 TB](https://www.x-kom.pl/p/688530-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-4tb-usb-32-gen2-granatowy.html)
 
