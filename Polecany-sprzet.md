@@ -17,7 +17,7 @@ Teoretycznie pen drive'y i dyski SSD są zbudowane i działają w ten sam sposó
 
 Dzięki tym różnicom **dyski SSD są wielokrotnie wydajniejsze od pen drive'ów jeśli chodzi o wydajność operacji zapisu oraz trwałość nośnika**.
 
-Z drugiej strony, dyski SSD są droższe, oraz fizycznie nieco większe, a więc trudniejsze do schowania, a w szczególności do podłączenia do komputera w sposób niewidoczny dla osób postronnnych - w szczególności w porównaniu z miniaturowymi pen drive'ami takimi jak SanDisk Ultra Fit lub Samsung Fit Plus, które są mniejsze od samej wtyczki adaptera USB-C, którą widzisz na poniższym zdjęciu.
+Z drugiej strony, dyski SSD są droższe, oraz fizycznie nieco większe, a więc trudniejsze do schowania, a w szczególności do podłączenia do komputera w sposób niewidoczny dla osób postronnnych - szczególnie w porównaniu z miniaturowymi pen drive'ami takimi jak SanDisk Ultra Fit lub Samsung Fit Plus, które są mniejsze od samej wtyczki adaptera USB-C, którą widzisz na poniższym zdjęciu.
 
 <img src="https://assetscdn1.paytm.com/images/catalog/product/S/ST/STOSANDISK-SDSSSUN-55339C0FEAD46/1586938186961_27.jpg" width="400">
 
@@ -43,12 +43,11 @@ Następnie uruchom `lsusb` i dopasuj numery `Port` i `Dev` z obu poleceń, aby o
 
 ### Dyski magnetyczne
 
-Magnetic (classic) hard drives are not suitable for "production" use with Drive Badger because of several reasons: bigger weight and size, fragility and relatively low performance are the most important ones.
+Magnetyczne (klasyczne) dyski twarde nie nadają się do "produkcyjnego" użycia z Funkcjonariuszem z wielu powodów: dużo większy rozmiar i waga, delikatność i podatność na upadki, oraz zbyt mała wydajność - a w przypadku Funkcjonariusza Mobilnego również zbyt duży pobór prądu.
 
-On the other hand, magnetic drives can handle theoretically unlimited number of write operations, where both pen drives and SSD drives are degrading. This makes magnetic drives a good choice for development/testing use, if you eg. develop functional extensions for Drive Badger and want to test each code revision: they are cheaper, more durable for rewriting over and over again, and slower, which makes it easier to spot any problems.
+Z drugiej strony, dyski magnetyczne mogą przyjąć dużo większą liczbę cykli zapisu, która w przypadku pen drive'ów i dysków USB prowadziłaby do degradacji nośnika. Dzięki temu dyski magnetyczne mogą być w pewnych sytuacjach dobrym wyborem na potrzeby testów czy rozwoju rozszerzeń funkcjonalnych - gdy chcesz dokładnie testować każdą pojedynczą zmianę w kodzie (niższa wydajność zapisu może wręcz pomagać w diagnozie różnych potencjalnych problemów).
 
-
-## Recommended pen drive models
+## Rekomendowane modele pen drive'ów
 
 1. SanDisk Ultra Fit, first generation models:
 
