@@ -21,8 +21,6 @@ Z drugiej strony, dyski SSD są droższe, oraz fizycznie nieco większe, a więc
 
 <img src="https://assetscdn1.paytm.com/images/catalog/product/S/ST/STOSANDISK-SDSSSUN-55339C0FEAD46/1586938186961_27.jpg" width="400">
 
-&nbsp;
-
 <img src="https://static2.multimarkt.pro/pol_pl_Mini-pendrive-USB-Sandisk-Cruzer-Fit-32GB-do-Radia-124897_3.jpg" width="100">
 
 
