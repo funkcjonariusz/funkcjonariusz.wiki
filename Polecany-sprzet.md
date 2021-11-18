@@ -21,7 +21,7 @@ Z drugiej strony, dyski SSD są droższe, oraz fizycznie nieco większe, a więc
 
 <img src="https://allegro.stati.pl/AllegroIMG/PRODUCENCI/SANDISK/ExtremePortableSSD/3-akcesoria.jpg" width="500">
 
-<img src="https://static2.multimarkt.pro/pol_pl_Mini-pendrive-USB-Sandisk-Cruzer-Fit-32GB-do-Radia-124897_3.jpg" width="80">
+<img src="https://static2.multimarkt.pro/pol_pl_Mini-pendrive-USB-Sandisk-Cruzer-Fit-32GB-do-Radia-124897_3.jpg" width="70">
 
 ### Obsługa protokołu UASP
 
