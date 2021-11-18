@@ -49,6 +49,8 @@ Z drugiej strony, dyski magnetyczne mogą przyjąć dużo większą liczbę cykl
 
 ## Rekomendowane modele pen drive'ów
 
+Wszystkie proponowane modele mają relatywnie niewielką trwałość - w zupełności wystarczającą, jeśli będą używane tylko do ataków, natomiast nie nadają się one do częstego używania.
+
 1. SanDisk Ultra Fit, pierwsza generacja:
 
 - dostępne pojemności do 128 GB
@@ -77,7 +79,9 @@ Z drugiej strony, dyski magnetyczne mogą przyjąć dużo większą liczbę cykl
 
 <img src="https://images.samsung.com/is/image/samsung/pl-usb-3-1-flash-drive-fit-plus-muf-256ab-eu-rperspectiveblack-thumb-109059145" width="200">
 
-## Recommended external SSD drive universal models
+## Rekomendowane dyski zewnętrzne SSD - modele uniwersalne
+
+Dyski SSD są nieco większe i droższe od pen drive'ów, za to są wielokrotnie wydajniejsze od nich jeśli chodzi o wydajność operacji zapisu oraz trwałość nośnika - można ich używać w codziennej pracy bez obaw o jego degradację.
 
 1. Samsung Portable SSD T5:
 
