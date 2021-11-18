@@ -49,29 +49,31 @@ Z drugiej strony, dyski magnetyczne mogą przyjąć dużo większą liczbę cykl
 
 ## Rekomendowane modele pen drive'ów
 
-1. SanDisk Ultra Fit, first generation models:
+1. SanDisk Ultra Fit, pierwsza generacja:
 
-- size up to 128 GB
-- great write performance at the beginning, but quickly degrading with each write cycle
-- metal enclosure
-- discrete look, easy to confuse with Bluetooth dongle for wireless mouse etc.
-- hard to buy (replaced by second generation)
+- dostępne pojemności do 128 GB
+- świetna wydajność zapisu na początku (jak na miniaturowy pen drive), ale już po kilkudziesięciu zapisach spada z każdym kolejnym cyklem
+- metalowa obudowa
+- dyskretny wygląd, łatwy do pomylenia z odbiornikiem Bluetooth itp.
+- obecnie trudny do zakupu (zastąpiony przez drugą generację)
 
 <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRM8ptE9vwE--VHcx2vUSqwO0epPjJ5MHgRCGAaZ7qR3i9pFJ7u&usqp=CAE" width="200">
 
-2. SanDisk Ultra Fit, second generation models:
+2. SanDisk Ultra Fit, druga generacja:
 
-- size up to 256 GB
-- black plastic enclosure, less durable physically
-- a bit less discrete look
+- dostępne pojemności do 512 GB
+- plastikowa obudowa, dużo mniej trwała
+- nieco mniej dyskretny wygląd
+- [link do sklepu](https://www.x-kom.pl/p/431127-pendrive-pamiec-usb-sandisk-128gb-ultra-fit-usb-31-130mb-s.html)
 
 <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ5jNcjqWs18VgZuEq9MJ_c0Tt1Yl4zI-gKfqZtjFRqw0NjMS26665u8JFjRUTMeUFXUXdCOv4&usqp=CAE" width="200">
 
 3. Samsung Fit Plus:
 
-- size up to 256 GB
-- faster than SanDisk Ultra Fit, degrading slower
-- much more noticeable, when connected
+- dostępne pojemności do 256 GB
+- jeszcze szybszy od SanDisk Ultra Fit, wolniej się degraduje, ale ma skłonność do awarii po kilku miesiącach intensywnego używania
+- mniej dyskretny wygląd - pomimo niewielkiego rozmiaru, z bliska jest on stosunkowo łatwo rozpoznawalny jako pen drive
+- [link do sklepu](https://www.x-kom.pl/p/568816-pendrive-pamiec-usb-samsung-256gb-fit-plus-gray-400mb-s.html)
 
 <img src="https://images.samsung.com/is/image/samsung/pl-usb-3-1-flash-drive-fit-plus-muf-256ab-eu-rperspectiveblack-thumb-109059145" width="200">
 
