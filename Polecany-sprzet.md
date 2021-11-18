@@ -1,5 +1,3 @@
-## TODO: translate
-
 **Funkcjonariusz jest instalowany na pojedynczym urządzeniu klasy USB Storage**:
 
 - pen drivie
@@ -166,7 +164,7 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 
 ## Materiały dodatkowe
 
-- [Recommended and not recommended SSD models (article in polish language)](https://payload.pl/pen-drive-czy-ssd/)
-- [SSD Buying Guide + lots of other related links](https://ssd.borecraft.com/)
-- [Spreadsheet with SSD models and their technical parameters](https://docs.google.com/spreadsheets/d/1B27_j9NDPU3cNlj2HKcrfpJKHkOf-Oi1DbuuQva2gT4/edit#gid=0)
-- [How Reliable are SSDs? (by BackBlaze)](https://www.backblaze.com/blog/how-reliable-are-ssds/)
+- [Rekomendowane i odradzane modele SSD](https://payload.pl/pen-drive-czy-ssd/)
+- [Poradnik kupowania SSD + różne ciekawe linki](https://ssd.borecraft.com/)
+- [Lista wielu modeli dysków SSD wraz z parametrami technicznymi i opiniami](https://docs.google.com/spreadsheets/d/1B27_j9NDPU3cNlj2HKcrfpJKHkOf-Oi1DbuuQva2gT4/edit#gid=0)
+- [Na ile niezawodne są dyski SSD? (od BackBlaze)](https://www.backblaze.com/blog/how-reliable-are-ssds/)
