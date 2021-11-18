@@ -9,15 +9,15 @@
 
 ## Pen drive czy dysk zewnętrzny SSD?
 
+Teoretycznie pen drive'y i dyski SSD są zbudowane i działają w ten sam sposób: mają w środku pamięć flash, kontroler zarządzający operacjami na tej pamięci, oraz mostek USB. Gdy jednak przyjrzymy się bliżej:
+
+- dyski SSD używają kompletnie innych rodzajów pamięci, o dużo lepszych parametrach (fizycznie większych, o lepszej tolerancji cieplnej, pozwalających na dużo szybszy zapis, degradujących się o wiele wolniej, zoptymalizowanych do pracy równoległej) - podczas gdy pamięci do pen drive'ów projektowane są pod kątem miniaturyzacji za wszelką cenę
+- dyski SSD najczęściej mają kilka osobnych układów pamięci, aby móc zrównoleglać operacje zapisu i spowalniać proces degradacji komórek NAND
+- kontroler w dyskach SSD jest również innego rodzaju, dużo silniejszy obliczeniowo, stosujący bardziej złożone algorytmy mapowania fizycznych obszarów pamięci na logiczne, często posiadający dedykowaną pamięć RAM do buforowania operacji zapisu
+
+Dzięki tym różnicom **dyski SSD są dużo wydajniejsze od pen drive'ów jeśli chodzi o wydajność operacji zapisu oraz trwałość nośnika**. Z drugiej strony, dyski SSD są droższe, oraz fizycznie nieco większe, a więc trudniejsze do schowania, a w szczególności do podłączenia do komputera w sposób niewidoczny dla osób postronnnych - w szczególności w porównaniu z pen drive'ami takimi jak SanDisk Ultra Fit lub Samsung Fit Plus, które wyglądają jak odbiornik do myszki bezprzewodowej.
 
 
-In theory, SSD drives and pen drives work in the same way: inside they have a flash memory, a controller to manage operations on this memory, and USB bridge. But at a closer look:
-
-- SSD drives have completely different types of memory, with different (much better) parameters (allowing faster writes, degrading much slower, because of bigger size, better heat management and optimizations to work parallel) - while memory chips for pen drives are designed mainly for miniaturization at all cost
-- SSD drives mostly have a few separate memory chips, to allow parallel writes and slow down the degradation process
-- SSD controller itself is also different, more powerful, often with dedicated RAM memory for buffering write operations
-
-These differences make **SSD drives much more powerful in means of write performance and durability, than pen drives**. On the other hand, SSD drives are more expensive, and bigger, harder to hide and operate, especially comparing to models like SanDisk Ultra Fit or Samsung Fit Plus.
 
 ### UASP support
 
