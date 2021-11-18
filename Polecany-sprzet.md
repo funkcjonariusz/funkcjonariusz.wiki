@@ -157,7 +157,7 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 
 - dostępne pojemności do 2 TB
 - najwydajniejszy model dostępny w sprzedaży detalicznej
-- wzmocniona obudowa ze stopu magnezu, odporna na wibracje i upadki (ale nie jest wodoszczelna ani pyłoszczelna)
+- wzmocniona obudowa ze stopu magnezu, odporna na silne wibracje i upadki (ale nie jest wodoszczelna ani pyłoszczelna)
 - linki do sklepu: [500 GB](https://www.x-kom.pl/p/462276-dysk-zewnetrzny-ssd-samsung-portable-ssd-x5-500gb-thunderbolt3-czarno-czerwony.html), [1 TB](https://www.x-kom.pl/p/462277-dysk-zewnetrzny-ssd-samsung-portable-ssd-x5-1tb-thunderbolt3-czarno-czerwony.html), [2 TB](https://www.x-kom.pl/p/462278-dysk-zewnetrzny-ssd-samsung-portable-ssd-x5-2tb-thunderbolt3-czarno-czerwony.html)
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$" width="300">
