@@ -15,11 +15,13 @@ Teoretycznie pen drive'y i dyski SSD są zbudowane i działają w ten sam sposó
 - dyski SSD najczęściej mają kilka osobnych układów pamięci, aby móc zrównoleglać operacje zapisu i spowalniać proces degradacji komórek NAND
 - kontroler w dyskach SSD jest również innego rodzaju, dużo silniejszy obliczeniowo, stosujący bardziej złożone algorytmy mapowania fizycznych obszarów pamięci na logiczne, często posiadający dedykowaną pamięć RAM do buforowania operacji zapisu
 
-Dzięki tym różnicom **dyski SSD są dużo wydajniejsze od pen drive'ów jeśli chodzi o wydajność operacji zapisu oraz trwałość nośnika**.
+Dzięki tym różnicom **dyski SSD są wielokrotnie wydajniejsze od pen drive'ów jeśli chodzi o wydajność operacji zapisu oraz trwałość nośnika**.
 
 Z drugiej strony, dyski SSD są droższe, oraz fizycznie nieco większe, a więc trudniejsze do schowania, a w szczególności do podłączenia do komputera w sposób niewidoczny dla osób postronnnych - w szczególności w porównaniu z pen drive'ami takimi jak SanDisk Ultra Fit lub Samsung Fit Plus, które są mniejsze od samej wtyczki adaptera USB-C, którą widzisz na poniższym zdjęciu.
 
 <img src="https://assetscdn1.paytm.com/images/catalog/product/S/ST/STOSANDISK-SDSSSUN-55339C0FEAD46/1586938186961_27.jpg" width="400">
+
+<img src="https://static2.multimarkt.pro/pol_pl_Mini-pendrive-USB-Sandisk-Cruzer-Fit-32GB-do-Radia-124897_3.jpg" width="200">
 
 
 
