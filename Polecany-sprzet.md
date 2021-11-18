@@ -66,7 +66,7 @@ Wszystkie proponowane modele mają relatywnie niewielką trwałość - w zupełn
 - dostępne pojemności do 512 GB
 - plastikowa obudowa, dużo mniej trwała
 - nieco mniej dyskretny wygląd
-- [link do sklepu](https://www.x-kom.pl/p/431127-pendrive-pamiec-usb-sandisk-128gb-ultra-fit-usb-31-130mb-s.html)
+- linki do sklepu: [128 GB](https://www.x-kom.pl/p/431127-pendrive-pamiec-usb-sandisk-128gb-ultra-fit-usb-31-130mb-s.html), [256 GB](https://www.x-kom.pl/p/431129-pendrive-pamiec-usb-sandisk-256gb-ultra-fit-usb-31-130mb-s.html), [512 GB](https://www.x-kom.pl/p/592983-pendrive-pamiec-usb-sandisk-512gb-ultra-fit-usb-31-130mb-s.html)
 
 <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ5jNcjqWs18VgZuEq9MJ_c0Tt1Yl4zI-gKfqZtjFRqw0NjMS26665u8JFjRUTMeUFXUXdCOv4&usqp=CAE" width="200">
 
@@ -75,7 +75,7 @@ Wszystkie proponowane modele mają relatywnie niewielką trwałość - w zupełn
 - dostępne pojemności do 256 GB
 - jeszcze szybszy od SanDisk Ultra Fit, wolniej się degraduje, ale ma skłonność do awarii po kilku miesiącach intensywnego używania
 - mniej dyskretny wygląd - pomimo niewielkiego rozmiaru, z bliska jest on stosunkowo łatwo rozpoznawalny jako pen drive
-- [link do sklepu](https://www.x-kom.pl/p/568816-pendrive-pamiec-usb-samsung-256gb-fit-plus-gray-400mb-s.html)
+- linki do sklepu: [128 GB](https://www.x-kom.pl/p/568815-pendrive-pamiec-usb-samsung-128gb-fit-plus-gray-400mb-s.html), [256 GB](https://www.x-kom.pl/p/568816-pendrive-pamiec-usb-samsung-256gb-fit-plus-gray-400mb-s.html)
 
 <img src="https://images.samsung.com/is/image/samsung/pl-usb-3-1-flash-drive-fit-plus-muf-256ab-eu-rperspectiveblack-thumb-109059145" width="200">
 
@@ -93,22 +93,23 @@ Dyski SSD są nieco większe i droższe od pen drive'ów, za to są wielokrotnie
 
 2. SanDisk Extreme 500 Portable SSD:
 
-- size up to 1 TB
-- most resistant to negative external conditions (waterproof, dustproof etc.)
-- hard to buy, replaced by the newer generation below
+- dostępne pojemności do 1 TB
+- najbardziej odporny ze wszystkich modeli na trudne warunki atmosferyczne (wodoodporny, kurzuodporny, wzmocniona obudowa)
+- obecnie trudny do zakupu (zastąpiony przez poniższą, kolejną generację)
 
 <img src="https://www.storagereview.com/wp-content/uploads/2016/05/StroageReview-SanDisk-Extreme-510.jpg" width="300">
 
 3. SanDisk Extreme Portable SSD:
 
-- size up to 2 TB
-- supports UASP
-- very similar hardware to Samsung Portable SSD T5 (see [detailed comparison](https://www.mbreviews.com/samsung-t5-vs-sandisk-extreme-ssd/))
+- dostępne pojemności do 2 TB
+- obsługa UASP
+- elektronika bardzo podobna do Samsung Portable SSD T5 (zobacz [szczegółowe porównanie](https://www.mbreviews.com/samsung-t5-vs-sandisk-extreme-ssd/))
 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh7Xh_s7U7jB_x2WRe4hxXnMhRICxLTszjug&usqp=CAU" width="300">
 
 
-## Recommended external SSD drive NVMe models
+## Rekomendowane dyski zewnętrzne SSD - modele NVMe
+
 
 These drives are NVMe models, not SATA.
 
