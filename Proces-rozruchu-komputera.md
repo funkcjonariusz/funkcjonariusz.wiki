@@ -10,20 +10,21 @@ Poniższy artykuł wyjaśnia, jak wygląda proces rozruchu (boot) komputera, ora
 
 Jak można zdroworozsądkowo przypuszczać, **wydajność procesu eksfiltracji zależy głównie od wydajności procesora w atakowanym komputerze, oraz od wydajności zapisu użytego dysku SSD**. Ale do czasu właściwej eksfiltracji danych należy jeszcze dodać sumaryczny czas różnych opóźnień, wynikających z bardzo różnych przyczyn - w dużej części wynikających z celowych działań producentów komputerów, mających na celu utrudnienie działania narzędzi takich jak Funkcjonariusz. A czas ten zależy w dużej części od sprawności reakcji operatora (zwłaszcza kiedy zajmuje się on kilkoma komputerami jednocześnie).
 
+## Niestandardowe działania poprzedzające rozruch
 
-## Pre-boot non-standard behaviors
+Dla większości użytkowników komputerów, [proces rozruchu](https://neosmart.net/wiki/mbr-boot-process/) wydaje się bardzo prosty i jednolity pomiędzy komputerami. Dzieje się tak dlatego, że używają oni komputerów od jednej do trzech marek i często nie są świadomi różnych drobnych, ale utrudniających automatyzację różnic w procesie rozruchu pomiędzy poszczególnymi markami.
 
-For most computer users, [the boot process](https://neosmart.net/wiki/mbr-boot-process/) is a simple thing. This is mostly because most users are using from 1 to 3 computer brands and simply aren't aware of all small but annoying differences in the boot process between brands.
+Kiedy pracujesz na jednym komputerze, przyzwyczajasz się do jego dziwnych zachowań i **przestajesz je postrzegać jako dziwne** - np.:
 
-When you work on a single computer, you are used to its strange behaviors, and **you no longer find them strange** - eg.:
-- if you use [Lenovo laptop with "Novo Button"](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(Lenovo)#i-cant-get-into-bios-setup-or-boot-menu-on-lenovo-laptop), you probably know, that going go UEFI setup requires just pushing it instead of Power button
-- if you use [MSI gaming laptop](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(MSI)#drive-badger-works-very-slow-or-doesnt-start-at-all-being-stuck-at), you probably know, that some USB ports can be used to boot other OS, while others not
+- pracując na laptopach [Lenovo z przyciskiem "Novo Button"](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(Lenovo)#i-cant-get-into-bios-setup-or-boot-menu-on-lenovo-laptop), przypuszczalnie uważasz za standard to, że aby wejść do konfiguracji UEFI, należy włączyć laptopa tym właśnie przyciskiem, zamiast Power
+- pracując na laptopach [gamingowych MSI](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(MSI)#drive-badger-works-very-slow-or-doesnt-start-at-all-being-stuck-at), przypuszczalnie uważasz za standard to, że można je uruchomić z dysku USB, ale tylko z niektórych portów USB (najczęściej tych po prawej stronie obudowy)
+- pracując tylko na laptopach HP, przypuszczalnie spędzisz kilka minut, zanim samodzielnie znajdziesz sposób wejścia do menu rozruchowego (boot menu) na laptopach Lenovo Ideapad
 
-All such behaviors are at least "non-standard". In fact, almost all hardware vendors have their own non-standard behaviors. And someone who always used only HP laptops, will have to spend some time, until he finds out, how to enter boot menu on Lenovo Ideapad laptop.
+Wszystkie te drobne różnice nie mają zbyt wiele wspólnego ze standardami. Niektóre z tego typu różnic są wynikiem jakichś zaszłości, jednak większość jest działaniem jak najbardziej celowym, aby chronić komputery (i użytkowników) przed złośliwymi działaniami osób trzecich (np. w miejscach publicznych, gdzie teoretycznie komputer pozostaje pod nadzorem, ale często łatwo jest uzyskać do niego wyłączny dostęp na raptem kilka-kilkanaście sekund).
 
-That unfortunately affects also Drive Badger - so **the below table explains the whole boot process, with possible non-standard behaviors - so attack operator no longer needs to be an expert in computer hardware**.
+To niestety wpływa również na działanie Funkcjonariusza - **poniższa tabelka wyjaśnia po kolei proces rozruchu wraz z różnymi drobnymi różnicami, na które operator powinien być przygotowany**, dzięki czemu nie musi on mieć wykształcenia ani doświadczenia IT.
 
-## Phases of the boot process
+## Fazy rozruchu komputera
 
 Id | Phase | Waits for
 :--- | :--- | ---
