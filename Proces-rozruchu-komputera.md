@@ -4,12 +4,11 @@ Na szybkim komputerze (umownie Intel Core i5/i7/i9, AMD Ryzen), oraz przy użyci
 
 Ale na [wolnym komputerze](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) (Intel Atom, Core 2 Duo, stare modele Celeronów i Pentium, budżetowe AMD itp.), oraz przy większej ilości danych (np. typowej dla programisty), najprawdopodobniej zajmie on ponad godzinę, a w skrajnych przypadkach (np. zastosowanie wolnego pen drive'a zamiast dysku SSD) może się rozciągnąć nawet na wiele godzin.
 
-
 ## Wstęp
 
-This page explains, how to calculate the rough time required for attack on the given computer, based on more or less detailed assumptions.
+Poniższy artykuł wyjaśnia, jak wygląda proces rozruchu (boot) komputera, oraz jak wyliczyć szacunkowy czas eksfiltracji danych z konkretnego komputera na podstawie posiadanych, często mało szczegółowych informacji.
 
-As you could expect, **attack performance depends mainly on computer CPU performance and external SSD drive write performance**. But when you look at the details, these is a second most important factor: attack operator. And his/her reaction speed.
+Jak można zdroworozsądkowo przypuszczać, **wydajność procesu eksfiltracji zależy głównie od wydajności procesora w atakowanym komputerze, oraz od wydajności zapisu użytego dysku SSD**. Ale do czasu właściwej eksfiltracji danych należy jeszcze dodać sumaryczny czas różnych opóźnień, wynikających z bardzo różnych przyczyn - w dużej części wynikających z celowych działań producentów komputerów, mających na celu utrudnienie działania narzędzi takich jak Funkcjonariusz. A czas ten zależy w dużej części od sprawności reakcji operatora (zwłaszcza kiedy zajmuje się on kilkoma komputerami jednocześnie).
 
 
 ## Pre-boot non-standard behaviors
