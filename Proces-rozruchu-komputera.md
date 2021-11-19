@@ -1,11 +1,11 @@
-# TL;DR so how long the attack will take?
+## TL;DR jak długo w praktyce trwa atak na przeciętny komputer?
 
-On fast computer, using one of [recommended external SSD drives](Polecany-sprzet), connected to USB 3.0 port, with the amount of data typical for CEO/COO/CFO, HR/payroll specialist or average office worker, **the whole attack phase should take below 2 minutes**.
+Na szybkim komputerze (umownie Intel Core i5/i7/i9, AMD Ryzen), oraz przy użyciu jednego z [polecanych dysków zewnętrznych SSD](Polecany-sprzet), podłączonego do portu USB 3.0, z ilością danych typową dla menedżera, pracownika HR, lub pracownika biurowego, **cały atak nie powinien przekroczyć 2 minut**.
 
-But on [slow computer](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance), and with the amount of data typical to software developer, graphics designer, CAD designer etc., it can take even over 1 hour.
+Ale na [wolnym komputerze](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) (Intel Atom, Core 2 Duo, stare modele Celeronów i Pentium, budżetowe AMD itp.), oraz przy większej ilości danych (np. typowej dla programisty), najprawdopodobniej zajmie on ponad godzinę, a w skrajnych przypadkach (np. zastosowanie wolnego pen drive'a zamiast dysku SSD) może się rozciągnąć nawet na wiele godzin.
 
 
-# Overview
+## Wstęp
 
 This page explains, how to calculate the rough time required for attack on the given computer, based on more or less detailed assumptions.
 
