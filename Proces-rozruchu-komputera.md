@@ -26,10 +26,10 @@ To niestety wpływa również na działanie Funkcjonariusza - **poniższa tabelk
 
 ## Fazy rozruchu komputera
 
-Id | Phase | Waits for
+Id | Faza | Czeka na
 :--- | :--- | ---
-S1 | Shutting down the installed operating system | Windows shuts down services automatically, and asks userspace programs, eg. Outlook, to close itself - now, if you [configured Outlook to purge Deleted items on close](https://superuser.com/questions/573703/how-to-have-outlook-emptying-trash-on-quit-without-asking), it will try to show question dialog (invisible to user at this point), and wait until Windows forces it to close. This can delay the restart by up to 2 minutes.
-S2 | ACPI computer restart | Mostly happens without any problems, but [sometimes ACPI fails](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#my-computer-freezes-just-before-shutdownreboot), especially when Windows Update was in progress of applying updates - just be ready to manually push Power button.
+S1 | Wyłączenie zainstalowanego systemu operacyjnego | Windows wyłącza automatycznie programy działające jako usługi - ale programy działające w tle na koncie zalogowanego użytkownika już tylko prosi o wyłączenie. Jeśli otwarty jest np. [Outlook usuwający maile z serwera przy zamknięciu](https://superuser.com/questions/573703/how-to-have-outlook-emptying-trash-on-quit-without-asking), wówczas taka operacja może opóźnić zamknięcie systemu nawet o 2 minuty, a powód nie zawsze będzie wprost widoczny na ekranie.
+S2 | Restart komputera (ACPI) | [Standard ACPI](https://pl.wikipedia.org/wiki/ACPI) obowiązuje jeszcze od lat 90-tych i w większości przypadków działa bez problemów [zawodzi](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#my-computer-freezes-just-before-shutdownreboot) najczęściej gdy używany system operacyjny uruchomiony jest z wyłączonym ACPI z uwagi na problemy ze sterownikami, albo gdy Windows Update wyłączy obsługę ACPI w trakcie aplikowania poprawek. Po prostu bądź gotowy w razie czego ręcznie zrestartować komputer.
 H1 | BIOS/UEFI start, internal tests, starting additional firmware (gigabit ethernet, RAID controller, graphics card, server management card etc.) | 
 H2 | Detecting RAID/storage configuration | 
 H3 | Detecting DHCP servers / PXE boot by network interface | This can take up to several minutes, if LAN cable is connected, and no DHCP server responds (despite of the reason). Usually you can skip that by pressing Esc, when you see messages about DHCP/PXE.
