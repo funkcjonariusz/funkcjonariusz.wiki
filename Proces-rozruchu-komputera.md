@@ -51,10 +51,13 @@ A4 | Atak się kończy, kiedy ostatni z uruchomionych w tle skryptów kończy pr
 
 ## Czynniki wpływające na wydajność ataku
 
-As you see, nearly all the above table is related to events that happen **before** the actual attack:
+Jak widać, większość zdarzeń opisanych w powyższej tabeli ma miejsce **przed** właściwym atakiem i:
 
-- some of them can delay the attack (Windows needs to close the background programs, maybe even install updates etc.)
-- others will stop the attack permanently, until the operator will react (eg. by entering the password to encrypted persistent partition)
+- część z nich może go spowolnić (np. oczekiwanie Windows na zamknięcie Outlooka, który próbuje zsynchronizować usunięte maile z serwerem)
+- część może go całkowicie zatrzymać do momentu reakcji operatora (np. pytanie o hasło do zaszyfrowanej partycji z danymi)
+
+Dodatkowo, zależnie od konkretnego sprzętu, dostęp do menu rozruchowego może być prostszy lub trudniejszy. Jeśli masz szczęście, przejdziesz przez cały proces rozruchu dosłownie w kilkanaście sekund. Jeśli nie - w skrajnych przypadkach możesz spędzić nawet godziny próbując uruchomić sprzęt sprawiający dziwne problemy (w pewnych sytuacjach alternatywą może być wymontowanie z problematycznego komputera dysków twardych i tymczasowe podłączenie ich do innego komputera, lub do [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki)).
+
 
 Also, various hardware can be easier or harder to get into boot menu and run Drive Badger. If you're lucky enough and your victim will have the easy hardware, you will go through the boot process literally in seconds. Otherwise, you can spend even hours fighting strange problems with certain hardware.
 
