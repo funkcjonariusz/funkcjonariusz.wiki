@@ -45,12 +45,11 @@ B7 | Uruchomienie [systemd](https://www.freedesktop.org/wiki/Software/systemd/),
 B8 | Uruchamianie poszczególnych usług przez systemd | W tym uruchomienie udevd i wykrycie obecnego w komputerze sprzętu, uruchomienie klienta DHCP i próba otrzymania adresu IP, oraz uruchomienie Funkcjonariusza.
 B9 | Uruchomienie lokalnej konsoli | Od tego momentu masz dostęp do konsoli bez podawania hasła, jako użytkownik nieuprzywilejowany `kali`, oraz możliwość przełączenia się na roota (`sudo su -`). Możesz np. uruchomić jakiś program maskujący przed osobami trzecimi to, co dzieje się w tle.
 A1 | Funkcjonariusz w tle [odlicza 15 lub 25 sekund](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/delay.sh) | Czeka na potencjalną [konfigurację sieci przez DHCP](https://github.com/drivebadger/drivebadger/wiki/Frequently-Asked-Questions-(technical)#why-drive-badger-doesnt-wait-for-full-network-configuration).
-A2 | Jeśli został uruchomiony tryb graficzny (proces `Xorg`), Funkcjonariusz czeka jeszcze 20 sekund | Dodatkowe 20 sekund daje systemowi czas na gładkie załadowanie elementów trybu graficznego, aby potencjalne osoby trzecie nie widziały spowolnienia, jakie wywoła start rsync.
-A3 | Drive Badger starts processing partition UUID list (**the actual attack begins**) | 
-A4 | Attack finishes, when last related task finishes (there is nothing waiting and notifying, you have to check manually) | Physical console still works, you can shutdown the computer or continue working on Kali Linux.
+A2 | Jeśli został uruchomiony tryb graficzny (proces `Xorg`), Funkcjonariusz czeka jeszcze 20 sekund | Dodatkowe 20 sekund daje systemowi czas na gładkie załadowanie elementów trybu graficznego, aby potencjalne osoby trzecie nie zobaczyły spowolnienia, jakie wywoła start rsync.
+A3 | Funkcjonariusz zaczyna przetwarzać kolejne partycje | Zaczyna się właściwy atak.
+A4 | Atak się kończy, kiedy ostatni z uruchomionych w tle skryptów kończy pracę | Konsola cały czas działa, komputer nie wyłączy się automatycznie - możesz spokojnie dokończyć to, co "oficjalnie" robiłeś. Pamiętaj, aby na koniec wyłączyć komputer.
 
-
-## Attack performance factors
+## Czynniki wpływające na wydajność ataku
 
 As you see, nearly all the above table is related to events that happen **before** the actual attack:
 
