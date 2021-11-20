@@ -12,7 +12,7 @@ Jak można zdroworozsądkowo przypuszczać, **wydajność procesu eksfiltracji z
 
 ## Niestandardowe działania poprzedzające rozruch
 
-Dla większości użytkowników komputerów, [proces rozruchu](https://neosmart.net/wiki/mbr-boot-process/) wydaje się bardzo prosty i jednolity pomiędzy komputerami. Dzieje się tak dlatego, że używają oni komputerów od jednej do trzech marek i często nie są świadomi różnych drobnych, ale utrudniających automatyzację różnic w procesie rozruchu pomiędzy poszczególnymi markami.
+Dla większości użytkowników komputerów, [właściwy proces rozruchu](https://neosmart.net/wiki/mbr-boot-process/) wydaje się bardzo prosty i jednolity pomiędzy komputerami. Dzieje się tak dlatego, że używają oni komputerów od jednej do trzech marek i często nie są świadomi różnych drobnych, ale utrudniających automatyzację różnic w procesie rozruchu pomiędzy poszczególnymi markami.
 
 Kiedy pracujesz na jednym komputerze, przyzwyczajasz się do jego dziwnych zachowań i **przestajesz je postrzegać jako dziwne** - np.:
 
@@ -20,7 +20,7 @@ Kiedy pracujesz na jednym komputerze, przyzwyczajasz się do jego dziwnych zacho
 - pracując na laptopach [gamingowych MSI](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(MSI)#drive-badger-works-very-slow-or-doesnt-start-at-all-being-stuck-at), przypuszczalnie uważasz za standard to, że można je uruchomić z dysku USB, ale tylko z niektórych portów USB (najczęściej tych po prawej stronie obudowy)
 - pracując tylko na laptopach HP, przypuszczalnie spędzisz kilka minut, zanim samodzielnie znajdziesz sposób wejścia do menu rozruchowego (boot menu) na laptopach Lenovo Ideapad
 
-Wszystkie te drobne różnice nie mają zbyt wiele wspólnego ze standardami. Niektóre z tego typu różnic są wynikiem jakichś zaszłości, jednak większość jest działaniem jak najbardziej celowym, aby chronić komputery (i użytkowników) przed złośliwymi działaniami osób trzecich (np. w miejscach publicznych, gdzie teoretycznie komputer pozostaje pod nadzorem, ale często łatwo jest uzyskać do niego wyłączny dostęp na raptem kilka-kilkanaście sekund).
+Wszystkie te drobne różnice nie mają zbyt wiele wspólnego ze standardami. Niektóre z tego typu różnic są wynikiem jakichś zaszłości, jednak większość jest działaniem jak najbardziej celowym, aby chronić komputery (i użytkowników) przed złośliwymi działaniami osób trzecich (np. w miejscach publicznych, gdzie teoretycznie komputer pozostaje pod nadzorem, ale w praktyce dość łatwo jest uzyskać do niego wyłączny dostęp na raptem kilka-kilkanaście sekund).
 
 To niestety wpływa również na działanie Funkcjonariusza - **poniższa tabelka wyjaśnia po kolei proces rozruchu wraz z różnymi drobnymi różnicami, na które operator powinien być przygotowany**, dzięki czemu nie musi on mieć wykształcenia ani doświadczenia IT.
 
@@ -30,9 +30,9 @@ Id | Faza | Czeka na
 :--- | :--- | ---
 S1 | Wyłączenie zainstalowanego systemu operacyjnego | Windows wyłącza automatycznie programy działające jako usługi - ale programy działające w tle na koncie zalogowanego użytkownika już tylko prosi o wyłączenie. Jeśli otwarty jest np. [Outlook usuwający maile z serwera przy zamknięciu](https://superuser.com/questions/573703/how-to-have-outlook-emptying-trash-on-quit-without-asking), wówczas taka operacja może opóźnić zamknięcie systemu nawet o 2 minuty, a powód nie zawsze będzie wprost widoczny na ekranie.
 S2 | Restart komputera z poziomu ACPI | [Standard ACPI](https://pl.wikipedia.org/wiki/ACPI) obowiązuje jeszcze od lat 90-tych i w większości przypadków działa bez problemów - [zawodzi](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#my-computer-freezes-just-before-shutdownreboot) najczęściej gdy używany system operacyjny uruchomiony jest z wyłączonym ACPI z uwagi na problemy ze sterownikami, albo gdy Windows Update wyłączy obsługę ACPI w trakcie aplikowania poprawek. Po prostu bądź gotowy w razie czego ręcznie zrestartować komputer.
-H1 | BIOS/UEFI start, internal tests, starting additional firmware (gigabit ethernet, RAID controller, graphics card, server management card etc.) | 
-H2 | Detecting RAID/storage configuration | 
-H3 | Detecting DHCP servers / PXE boot by network interface | This can take up to several minutes, if LAN cable is connected, and no DHCP server responds (despite of the reason). Usually you can skip that by pressing Esc, when you see messages about DHCP/PXE.
+H1 | Start BIOS/UEFI, testy wewnętrzne, uruchamianie dodatkowego firmware (kart sieciowych, kontrolerów RAID, kart graficznych, interfejsów do zarządzania serwerem itp.) | 
+H2 | Wykrywanie konfiguracji RAID/dysków twardych | 
+H3 | Wykrywanie serwerów DHCP / rozruchu PXE przez kartę sieciową | To w skrajnych przypadkach może zająć nawet ponad 5 minut, jeśli kabel LAN jest podłączony, ale żaden serwer DHCP nie odpowiada, a w konfiguracji BIOS/UEFI włączone są wszystkie opcje rozruchu sieciowego. Najczęściej możesz to pominąć w kilka sekund, wciskając Esc, gdy tylko zobaczysz komunikaty mówiące o DHCP lub PXE.
 H4 | Entering boot menu | Shows only if you pressed F9/F11/F12/F10/F8/F2/Del key during previous phases (except [Lenovo](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(Lenovo)), where it is different).
 H5 | Boot menu | Shows devices available to boot from. If you don't see your Drive Badger device here, first try to use different USB port (on [MSI](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(MSI))), then go to BIOS/UEFI settings and disable Boot mode to Legacy.
 B1 | MBR and loading GRUB menu | You should see the blue graphical Kali Linux screen with a list of boot modes. Sometimes you can get a [black screen](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#kali-linux-shows-black-screen-instead-of-booting), or text screen with just 1 line starting from `SYSLINUX`. Try changing graphics related settings in BIOS/UEFI.
