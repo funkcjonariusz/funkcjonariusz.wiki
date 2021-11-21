@@ -37,20 +37,19 @@ Funkcjonariusz wspiera poniższe typy partycji i systemy plików dla poszczegól
 |  |  | - partycje TrueCrypt |
 
 
-# Key storage
+# Przechowywanie kluczy
 
-Drive Badger uses 2 types of encryption keys:
-- keys assigned to given drive (matched by model and serial number)
-- unassigned keys
+Funkcjonariusz używa 2 rodzajów kluczy szyfrujących:
+- klucze przypisane do konkretnego dysku twardego (dopasowane po numerze seryjnym dysku)
+- klucze nieprzypisane
 
-Algorithm of mounting a new drive is very simple:
-- get the drive serial number
-- load the keys (using `get-drive-encryption-keys.sh` script, see below), with keys assigned to given drive at the start, and removed from the rest of the list (in case if duplicated)
-- iterate keys, until the right key is found
-	- if there was a key assigned to this drive, it will be found again at the first try
-- when key is found, save it to local file in exfiltration directory, and use `save-drive-encryption-key.sh` script (see below) to assign it with the current drive
+Algorytm montowania nowych dysków (i partycji) jest bardzo prosty:
+- pobranie numeru seryjnego dysku
+- załadowanie listy kluczy (skryptem [`get-drive-encryption-keys.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/generic/keys/get-drive-encryption-keys.sh)): klucze przypisane do tego numeru seryjnego (zarówno te skonfigurowane ręcznie, jak i te znalezione automatycznie wcześniej) na początku, potem klucze nieprzypisane z usuniętymi duplikatami
+- przeiterowanie tej listy, aż zostanie znaleziony pasujący klucz
+- pasujący klucz jest zapisywany w katalogu z przypisanymi kluczami przez skrypt [`save-drive-encryption-key.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/generic/keys/save-drive-encryption-key.sh)
 
-## Keys assigned to given drive
+## Klucze przypisane do konkretnego dysku twardego
 
 Such keys are stored in so called "keys directory" - which is simply a directory on persistent partition, that contains multiple files, one per hard drive serial number and encryption scheme.
 
