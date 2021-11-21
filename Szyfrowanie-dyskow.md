@@ -6,20 +6,20 @@ Funkcjonariusz [zapewnia Ci pełne bezpieczeństwo](Procedura-awaryjna) na wypad
 
 # Wspierane metody szyfrowania
 
-Currently Drive Badger supports the following drive encryption schemes and key modes:
+Funkcjonariusz wspiera poniższe metody szyfrowania i typy kluczy:
 
 
-| Encryption scheme | Supported | Not supported  |
+| Metoda szyfrowania | Wspierane | Nie wspierane |
 | ---------- | ----------| -------------- |
-| [Apple FileVault](Szyfrowanie-dyskow-(FileVault))  | - user password |  |
-|  | - recovery key |  |
-| [Bitlocker](Szyfrowanie-dyskow-(Bitlocker))  | - recovery key | - user password |
-|  | - clear key | - PIN |
-|  |  | - FVEK/VMK files |
-|  |  | - TPM interaction |
-| [LUKS](Szyfrowanie-dyskow-(LUKS))  | - user password (all 8 keyslots) | - keyfile |
-| [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt))  | - user password | - PIN |
-|  |  | - keyfile(s) |
+| [Apple FileVault](Szyfrowanie-dyskow-(FileVault))  | - hasło użytkownika |  |
+|  | - klucz odzyskiwania |  |
+| [Bitlocker](Szyfrowanie-dyskow-(Bitlocker))  | - klucz odzyskiwania | - hasło użytkownika |
+|  | - [jawny klucz](https://sekurak.pl/jak-dostac-sie-do-danych-zabezpieczonych-bitlockerem-zrob-sobie-aktualizacje-systemowa/) | - PIN |
+|  |  | - pliki FVEK/VMK |
+|  |  | - interakcja z modułem TPM |
+| [LUKS](Szyfrowanie-dyskow-(LUKS))  | - hasło użytkownika (8 slotów) | - plik z kluczem |
+| [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt))  | - hasło użytkownika | - PIN |
+|  |  | - plik z kluczem |
 
 
 # Supported partition types and filesystems
