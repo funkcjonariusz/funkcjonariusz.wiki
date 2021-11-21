@@ -4,10 +4,10 @@ Funkcjonariusz wspiera 4 najbardziej istotne metody szyfrowania (patrz poniższa
 
 Funkcjonariusz [zapewnia Ci pełne bezpieczeństwo](Procedura-awaryjna) na wypadek zagubienia lub odebrania Ci pod przymusem [dysku](Polecany-sprzet): partycja ze zbieranymi danymi, jak również z wgranymi kluczami szyfrującymi i z kodem samego Funkcjonariusza jest zaszyfrowana. Bez znajomości [hasła LUKS](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) nie jest możliwe udowodnienie faktu eksfiltracji danych ani odróżnienie Funkcjonariusza od zwykłego [Kali Linuxa](Kali-Linux).
 
+
 # Wspierane metody szyfrowania
 
 Funkcjonariusz wspiera poniższe metody szyfrowania i typy kluczy:
-
 
 | Metoda szyfrowania | Wspierane | Nie wspierane |
 | ---------- | ----------| -------------- |
@@ -22,20 +22,19 @@ Funkcjonariusz wspiera poniższe metody szyfrowania i typy kluczy:
 |  |  | - plik z kluczem |
 
 
-# Supported partition types and filesystems
+# Wspierane typy partycji i systemy plików
 
-Currently Drive Badger supports the following partition types and filesystems for each encryption scheme:
+Funkcjonariusz wspiera poniższe typy partycji i systemy plików dla poszczególnych metod szyfrowania:
 
-
-| Encryption scheme | Supported | Not supported  |
+| Metoda szyfrowania | Wspierane | Nie wspierane |
 | ---------- | ----------| -------------- |
-| [Apple FileVault](Szyfrowanie-dyskow-(FileVault))  | - APFS filesystem | - HFS+ filesystem |
-| [Bitlocker](Szyfrowanie-dyskow-(Bitlocker))  | - NTFS filesystem | - FAT filesystem |
-| [LUKS](Szyfrowanie-dyskow-(LUKS))  | - all filesystems | |
-| [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt))  | - system partitions | - non-system partitions |
-|  | - FUSE-supported filesystems | - hidden partitions |
-|  |  | - entire system drives |
-|  |  | - TrueCrypt partitions |
+| [Apple FileVault](Szyfrowanie-dyskow-(FileVault))  | - system plików APFS | - system plików HFS+ |
+| [Bitlocker](Szyfrowanie-dyskow-(Bitlocker))  | - system plików NTFS | - system plików FAT |
+| [LUKS](Szyfrowanie-dyskow-(LUKS))  | - wszystkie systemy plików | |
+| [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt))  | - partycje systemowe | - [partycje bezsystemowe](https://sekurak.pl/czym-jest-veracrypt-kompleksowy-poradnik-dotyczacy-szyfrowania-dyskow/) |
+|  | - systemy plików wspierane przez FUSE | - ukryte wolumeny |
+|  |  | - całe dyski systemowe |
+|  |  | - partycje TrueCrypt |
 
 
 # Key storage
