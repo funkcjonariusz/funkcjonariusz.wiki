@@ -122,7 +122,7 @@ W przypadku większych ataków (np. na firmy z setkami lub więcej komputerów),
 
 1. Obsługa więcej niż jednego komputera jednocześnie (jeśli np. mamy kilka komputerów w jednym pokoju i możemy się pomiędzy nimi bardzo szybko przemieszczać).
 
-2. Implementacja własnych, dodatkowych zestawów [reguł wykluczających](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) - np. jeśli celem jest firma, w której na 300 komputerach spodziewasz się programu AutoCAD 2013, nie ma sensu go kopiować z każdego komputera. Zaoszczędzisz sporo czasu, dodając regułę wykluczającą `Program Files/Autodesk/AutoCAD 2013`.
+2. Implementacja własnych, dodatkowych zestawów [reguł wykluczających](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) - np. jeśli celem jest firma, w której na 300 komputerach spodziewasz się programu AutoCAD 2013, nie ma sensu go kopiować z każdego komputera. Zaoszczędzisz sporo czasu i miejsca na dyskach, dodając regułę wykluczającą `Program Files/Autodesk/AutoCAD 2013`.
 
 3. Skrócenie list kluczy szyfrujących do przeszukania:
 
