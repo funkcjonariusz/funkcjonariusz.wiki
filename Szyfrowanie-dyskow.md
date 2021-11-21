@@ -51,11 +51,11 @@ Algorytm montowania nowych dysków (i partycji) jest bardzo prosty:
 
 ## Klucze przypisane do konkretnego dysku twardego
 
-Such keys are stored in so called "keys directory" - which is simply a directory on persistent partition, that contains multiple files, one per hard drive serial number and encryption scheme.
+Klucze te składowane są w katalogu "keys directory" - jest to po prostu wybrany katalog na zaszyfrowanej partycji z danymi. Zawiera on wiele plików, które w nazwie mają numer seryjny dysku twardego, a w rozszerzeniu metodę szyfrowaia, np. `NS11N546911301H05.bitlocker`.
 
-Most of such files contain exactly 1 key, which is valid for all encrypted partitions on the same drive. However in some rare scenarios, each partition can be encrypted with different key - then such files contain multiple keys, 1 per line.
+Większość takich plików zawiera dokładnie 1 klucz, który pasuje do wszystkich zaszyfrowanych partycji na tym dysku (najczęściej zaszyfrowana jest tylko jedna partycja, albo wszystkie partycje używają tego samego klucza). Jeśli poszczególne partycje na tym samym dysku używają różnych kluczy, wówczas plik taki zawiera kolejne klucze w kolejnych liniach, z usuniętymi duplikatami.
 
-### Keys directory location
+### Miejsce przechowywania kluczy
 
 Keys directory location and behaviour differs between Drive Badger and [Mobile Badger](https://github.com/funkcjonariusz/mobilny/wiki) modes:
 
