@@ -45,7 +45,7 @@ B4 | Oczekiwanie na podanie [hasła LUKS](https://github.com/drivebadger/driveba
 B5 | Wyliczenie klucza z podanego hasła za pomocą algorytmu [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) | Zależnie od [wybranego algorytmu hashującego, liczby iteracji](https://github.com/drivebadger/drivebadger/wiki/Installing) i mocy procesora, może to potrwać od ułamków sekundy (a bardziej realnie od kilku sekund) nawet do kilku minut.
 B6 | Otwarcie partycji z danymi | Jeśli hasło LUKS było nieprawidłowe, następuje przeskok do fazy B4 i ponowne pytanie o hasło. W przypadku, gdy partycja z danymi nie jest zaszyfrowana (generalnie [odradzamy takie rozwiązanie](Procedura-awaryjna)), fazy B4 i B5 są pomijane.
 B7 | Uruchomienie [systemd](https://www.freedesktop.org/wiki/Software/systemd/), wczytanie konfiguracji usług | 
-B8 | Uruchamianie poszczególnych usług przez systemd | W tym uruchomienie udevd i wykrycie obecnego w komputerze sprzętu, uruchomienie klienta DHCP i próba otrzymania adresu IP, oraz uruchomienie Funkcjonariusza.
+B8 | Uruchamianie poszczególnych usług przez systemd | W tym uruchomienie `udevd` i wykrycie obecnego w komputerze sprzętu, uruchomienie klienta DHCP i próba otrzymania adresu IP, oraz uruchomienie Funkcjonariusza.
 B9 | Uruchomienie lokalnej konsoli | Od tego momentu masz dostęp do konsoli bez podawania hasła, jako użytkownik nieuprzywilejowany `kali`, oraz możliwość przełączenia się na roota (`sudo su -`). Możesz np. uruchomić jakiś program maskujący przed osobami trzecimi to, co dzieje się w tle.
 A1 | Funkcjonariusz w tle [odlicza 15 lub 25 sekund](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/delay.sh) | Czeka na potencjalną [konfigurację sieci przez DHCP](https://github.com/drivebadger/drivebadger/wiki/Frequently-Asked-Questions-(technical)#why-drive-badger-doesnt-wait-for-full-network-configuration).
 A2 | Jeśli został uruchomiony tryb graficzny (proces `Xorg`), Funkcjonariusz czeka jeszcze 20 sekund | Dodatkowe 20 sekund daje systemowi czas na gładkie załadowanie elementów trybu graficznego, aby potencjalne osoby trzecie nie zobaczyły spowolnienia, jakie wywoła start rsync.
@@ -75,31 +75,36 @@ Wydajność fazy A3 (czyli właściwego ataku) zależy natomiast od:
 
 ## Atak właściwy (faza A3) krok po kroku
 
-Funkcjonariusz został napisany w Unix Shellu, możliwie wysokopoziomowo, stawiając przede wszystkim na czytelność i możliwość weryfikacji kodu
+Funkcjonariusz został napisany w Unix Shellu, możliwie wysokopoziomowo, stawiając przede wszystkim na czytelność kodu i możliwość weryfikacji jego sposobu działania:
 
 - główna logika zawarta jest w pojedynczym skrypcie [`internal/kali/main.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/main.sh), mającym raptem ok. 50 linii kodu
 - wszystkie operacje wywoływane przez ten skrypt realizowane są przez osobne skrypty, których działanie można testować niezależnie od całości
 
 ### Kroki:
 
-1. Funkcjonariusz konfiguruje katalog, w którym będą zapisywane eksfiltrowane dane, oraz ustala, które dyski i partycje pominąć.
+1. Konfiguracja katalogu, w którym będą zapisywane eksfiltrowane dane i ustalenie, który dysk (i partycje na nim) pominąć.
+
+2. Pobranie listy partycji posiadających UUID (z katalogu `/dev/disk/by-uuid` utworzonego przez `udevd`)
+
+3. Każda partycja po kolei jest:
+
+- skanowana pod kątem pasującego klucza i [deszyfrowana](Szyfrowanie-dyskow) (jeśli klucz został znaleziony i oczywiście jeśli w ogóle była zaszyfrowana)
+- montowana
+- [przetwarzana przez kolejne hooki](Hooki)
+- eksfiltrowana (dane są kopiowane programem `rsync` z zestawem [reguł wyłączających](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories))
+
+4. Po przetworzeniu wszystkich partycji z UUID, skrypt szuka partycji nie posiadających UUID:
+
+- niesformatowanych
+- zaszyfrowanych metodą, której nie potrafi rozpoznać `udevd` (głównie Bitlocker i VeraCrypt)
+- różnych partycji specjalnych, zarezerwowanych itp.
+
+Na tak znalezionych partycjach testowane są skonfigurowane klucze Bitlocker i VeraCrypt, a jeśli uda się dopasować klucz, dalsze przetwarzanie takiej partycji przebiega podobnie jak dla partycji z UUID.
 
 
+### Różnice pomiędzy `rsync` i hookami:
 
-2. It gets the list of partition UUIDs (from `/dev/disk/by-uuid` directory - so it relies entirely on work done by `systemd`+`udev`).
-
-3. Each partition is:
-
-- [decrypted](Szyfrowanie-dyskow) (if needed and if the proper key is found)
-- mounted
-- [processed by hooks](Hooki)
-- exfiltrated using `rsync` program with a set of [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories)
-
-4. In a second pass, Drive Badger looks for partitions without UUID: unformatted or possibly encrypted by Bitlocker. Such partitions are processed like UUID-ones, just in another stage.
-
-### Differences between `rsync` and hooks:
-
-- `rsync` works synchronically, copying one partition at a time
+- `rsync` działa synchronicznie, kopiując jedną partycję na raz
 - hooks are also executed synchronically, just before `rsync` for each partition, but are expected to create additional tasks in the background (that will work parallel to `rsync`)
 
 
