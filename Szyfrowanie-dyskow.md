@@ -113,20 +113,18 @@ Skrypt ten po prostu zapisuje dopasowane klucze w katalogu z kluczami - dzięki 
 ## `get-keys-directory.sh`
 
 Ten skrypt występuje w dwóch wersjach:
-
 - `/opt/drivebadger/internal/kali/get-keys-directory.sh` - Funkcjonariusz
 - `/opt/drivebadger/internal/mobile/get-keys-directory.sh` - [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki)
 
-Zwraca on ścieżkę do katalogu z kluczami (patrz [wyżej](#miejsce-przechowywania-kluczy).
-
+Zwraca on ścieżkę do katalogu z kluczami (patrz [wyżej](#miejsce-przechowywania-kluczy)).
 
 ## `show-key-stats.sh`
 
-This script has 2 separate locations:
+Ten skrypt również występuje w dwóch wersjach:
 - `/opt/drivebadger/internal/kali/show-key-stats.sh` - Funkcjonariusz
-- `/opt/drivebadger/internal/mobile/show-key-stats.sh` - [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki)
+- `/opt/drivebadger/internal/mobile/show-key-stats.sh` - Funkcjonariusz Mobilny
 
-It counts all configured keys and shows statistics. Sample output:
+Wyświetla on statystyki skonfigurowanych kluczy. Przykładowa tabelka generowana przez ten skrypt:
 
 ```
 encryption mode | keys assigned to drives | repo keys unassigned | common | total repo keys | unique repo keys
@@ -137,7 +135,7 @@ luks            |                         | 22                   |        | 22  
 veracrypt       | 8                       | 142                  | 8      | 150             | 150
 ```
 
-What can be seen in the following table:
-- 1644 Bitlocker keys, 150 VeraCrypt keys and 22 LUKS keys were loaded from [configuration repositories](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories)
-- from the following keys, 8 VeraCrypt keys and 1 Bitlocker key were assigned to drives
-- additionally 1 Apple FileVault key was assigned to drive
+Jak widać z powyższej tabeli:
+- skonfigurowane [za pomocą repozytoriów](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) są 1644 klucze Bitlocker, 150 kluczy VeraCrypt i 22 klucze LUKS
+- spośród nich, 8 kluczy VeraCrypt i 1 klucz Bitlocker, zostały wcześniej dopasowane do dysków
+- dodatkowo został wgrany 1 klucz Apple FileVault powiązany z dyskiem twardym (dodany ręcznie od razu z powiązaniem)
