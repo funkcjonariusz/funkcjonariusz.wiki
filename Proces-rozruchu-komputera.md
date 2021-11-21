@@ -73,17 +73,18 @@ Wydajność fazy A3 (czyli właściwego ataku) zależy natomiast od:
 - istnienia ewentualnych udziałów sieciowych do eksfiltracji, wydajności sieci i ilości danych na nich
 
 
-## Phases of the actual attack
+## Atak właściwy (faza A3) krok po kroku
 
-Drive Badger was written to be readable and easy to understand in the first place:
+Funkcjonariusz został napisany w Unix Shellu, możliwie wysokopoziomowo, stawiając przede wszystkim na czytelność i możliwość weryfikacji kodu
 
-- it was written almost entirely in Unix Shell
-- the whole main logic is just ~120 lines in 1 script: [`internal/kali/main.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/main.sh)
-- all operations called from this script are moved to separate scripts, which wrap all possible complications
+- główna logika zawarta jest w pojedynczym skrypcie [`internal/kali/main.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/main.sh), mającym raptem ok. 50 linii kodu
+- wszystkie operacje wywoływane przez ten skrypt realizowane są przez osobne skrypty, których działanie można testować niezależnie od całości
 
-### How exactly it works:
+### Kroki:
 
-1. Drive Badger recognizes, where to save the exfiltrated data, and which drives/partitions to skip.
+1. Funkcjonariusz konfiguruje katalog, w którym będą zapisywane eksfiltrowane dane, oraz ustala, które dyski i partycje pominąć.
+
+
 
 2. It gets the list of partition UUIDs (from `/dev/disk/by-uuid` directory - so it relies entirely on work done by `systemd`+`udev`).
 
