@@ -104,13 +104,18 @@ Na tak znalezionych partycjach testowane są skonfigurowane klucze Bitlocker i V
 
 ### Różnice pomiędzy `rsync` i hookami:
 
-- `rsync` działa synchronicznie, kopiując jedną partycję na raz
-- hooks are also executed synchronically, just before `rsync` for each partition, but are expected to create additional tasks in the background (that will work parallel to `rsync`)
+- `rsync` działa synchronicznie, kopiując jedną partycję po drugiej
+- hooki również są uruchamiane synchronicznie (tuż przed `rsync` dla danej partycji), ale mogą one uruchamiać kolejne skrypty przetwarzające już w tle (skrypty te będą działać równolegle z `rsync`)
 
 
-## Most time-consuming phases
+## Najbardziej czasochłonne fazy
 
-- decrypting [LUKS password to persistent partition](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance)
-- scanning encrypted partitions for a valid key (especially for [LUKS](Szyfrowanie-dyskow-(LUKS))) - the more possible keys are loaded, the longer they will be scanned
-- `rsync` from local drives/partitions
-- `rsync`/`wget` from network shares / FTP
+- skanowanie listy skonfigurowanych kluczy w poszukiwaniu klucza pasującego do przetwarzanej właśnie partycji (im więcej kluczy jest załadowanych na Twój dysk, tym dłużej potrwa ich przeszukiwanie)
+- eksfiltracja danych z udziałów sieciowych (`rsync`/`wget` z FTP)
+
+
+## Fazy wymagające interakcji operatora
+
+- uruchomienie menu rozruchowego (H4)
+- wybór właściwego trybu startu Kali Linuxa (B2, opcja "Live USB Encrypted Persistence")
+- podanie hasła do zaszyfrowanej partycji z danymi (B4)
