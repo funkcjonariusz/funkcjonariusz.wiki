@@ -91,20 +91,20 @@ przy czym możesz wgrać wiele takich plików (po jednym każdego typu na katalo
 
 # Skrypty do zarządzania kluczami
 
-Zarządzanie kluczami do dysków podzielone jest na 6 skryptów:
+Cała obsługa kluczy do dysków podzielone jest na 6 skryptów:
 
 ## `get-drive-encryption-keys.sh`
 
-This script is responsible for loading all encryption keys, that should be checked for given partition. It gets:
-- encryption scheme
-- keys directory
-- drive model and serial number (as single string)
+Ten skrypt jest odpowiedzialny za ładowanie listy kluczy szyfrujących, które mają zostać przetestowane na danej partycji. Dostaje on w parametrach:
+- metodę szyfrowania
+- ścieżkę do katalogu z kluczami
+- numer seryjny dysku twardego
 
-It should just print keys on console, one per line. Standard order should be:
-- first keys assigned to given drive
-- then unassigned keys, with assigned keys filtered out (to avoid duplicates)
+Klucze są ładowane w odpowiedniej kolejności:
+- najpierw klucze przypisane do dysku o podanym numerze seryjnym
+- potem klucze nieprzypisane, z odfiltrowanymi duplikatami znalezionymi wśród kluczy przypisanych
 
-This script is the best place to implement some custom logic regarding order, in which keys should be checked.
+Jeśli chcesz zaimplementować niestandardową kolejność ładowania kluczy, filtrowanie wybranych kluczy, albo jakoś inaczej zmienić domyślne zachowanie Funkcjonariusza względem kluczy, powinieneś zacząć właśnie od tego skryptu.
 
 ## `save-drive-encryption-key.sh`
 
