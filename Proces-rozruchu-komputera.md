@@ -108,7 +108,9 @@ Na tak znalezionych partycjach testowane są skonfigurowane klucze Bitlocker i V
 - hooki również są uruchamiane synchronicznie (tuż przed `rsync` dla danej partycji), ale mogą one uruchamiać kolejne skrypty przetwarzające już w tle (skrypty te będą działać równolegle z `rsync`)
 
 
-## Najbardziej czasochłonne fazy
+## Najbardziej czasochłonne fazy, nie wymagające interakcji operatora
+
+Generalnie najbardziej czasochłonna jest cała faza A3, czyli właściwy atak, w tym:
 
 - skanowanie listy skonfigurowanych kluczy w poszukiwaniu klucza pasującego do przetwarzanej właśnie partycji (im więcej kluczy jest załadowanych na Twój dysk, tym dłużej potrwa ich przeszukiwanie)
 - eksfiltracja danych z udziałów sieciowych (`rsync`/`wget` z FTP)
