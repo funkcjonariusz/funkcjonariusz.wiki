@@ -108,16 +108,23 @@ Jeśli chcesz zaimplementować niestandardową kolejność ładowania kluczy, fi
 
 ## `save-drive-encryption-key.sh`
 
-This script simply saves given encryption key (when found for the first time) to a proper file in keys directory - so that such key will be found by `get-drive-encryption-keys.sh` script next time.
+Skrypt ten po prostu zapisuje dopasowane klucze w katalogu z kluczami - dzięki temu skrypt `get-drive-encryption-keys.sh` załaduje je na początku listy.
 
 ## `get-keys-directory.sh`
+
+Ten skrypt występuje w dwóch wersjach:
+
+- `/opt/drivebadger/internal/kali/get-keys-directory.sh` - Funkcjonariusz
+- `/opt/drivebadger/internal/mobile/get-keys-directory.sh` - [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki)
+
+Zwraca on ścieżkę do katalogu z kluczami (patrz [wyżej](#miejsce-przechowywania-kluczy).
 
 
 ## `show-key-stats.sh`
 
 This script has 2 separate locations:
-- `/opt/drivebadger/internal/kali/show-key-stats.sh` - for Drive Badger
-- `/opt/drivebadger/internal/mobile/show-key-stats.sh` - for Mobile Badger
+- `/opt/drivebadger/internal/kali/show-key-stats.sh` - Funkcjonariusz
+- `/opt/drivebadger/internal/mobile/show-key-stats.sh` - [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki)
 
 It counts all configured keys and shows statistics. Sample output:
 
