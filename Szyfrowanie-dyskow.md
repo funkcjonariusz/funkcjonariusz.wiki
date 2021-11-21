@@ -79,19 +79,19 @@ Takie podejście pozwala lepiej przygotować się na sytuacje awaryjne - zależn
 
 ## Klucze nieprzypisane
 
-Unassigned keys, are the keys provided in [configuration repositories](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories), in `/opt/drivebadger/config/keys-*/*.keys` files, or more exactly:
+Klucze takie są konfigurowane poprzez mechanizm [repozytoriów konfiguracyjnych](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories), w postaci plików `/opt/drivebadger/config/keys-*/*.keys`, a dokładniej plików o nazwach:
 
-- `bitlocker.keys` files for [Bitlocker](Szyfrowanie-dyskow-(Bitlocker))
-- `veracrypt.keys` files for [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt))
-- `luks.keys` files for [LUKS](Szyfrowanie-dyskow-(LUKS))
-- `filevault.keys` files for [Apple FileVault](Szyfrowanie-dyskow-(FileVault))
+- `bitlocker.keys` dla [Bitlockera](Szyfrowanie-dyskow-(Bitlocker))
+- `veracrypt.keys` dla [VeraCrypta](Szyfrowanie-dyskow-(VeraCrypt))
+- `luks.keys` dla [LUKS](Szyfrowanie-dyskow-(LUKS))
+- `filevault.keys` dla [Apple FileVault](Szyfrowanie-dyskow-(FileVault))
 
-There can be multiple such files - eg. one per department, building storey etc.
+przy czym możesz wgrać wiele takich plików (po jednym każdego typu na katalog) - np. dzieląc posiadane listy kluczy na działy, piętra itp.
 
 
-# Key management scripts
+# Skrypty do zarządzania kluczami
 
-There are 3 scripts to operate on encryption keys:
+Zarządzanie kluczami do dysków podzielone jest na 6 skryptów:
 
 ## `get-drive-encryption-keys.sh`
 
@@ -109,6 +109,9 @@ This script is the best place to implement some custom logic regarding order, in
 ## `save-drive-encryption-key.sh`
 
 This script simply saves given encryption key (when found for the first time) to a proper file in keys directory - so that such key will be found by `get-drive-encryption-keys.sh` script next time.
+
+## `get-keys-directory.sh`
+
 
 ## `show-key-stats.sh`
 
