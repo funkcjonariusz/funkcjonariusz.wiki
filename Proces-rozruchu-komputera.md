@@ -116,6 +116,20 @@ Generalnie najbardziej czasochłonna jest cała faza A3, czyli właściwy atak, 
 - eksfiltracja danych z udziałów sieciowych (`rsync`/`wget` z FTP)
 
 
+### Jak przyspieszyć właściwy atak?
+
+W przypadku większych ataków (np. na firmy z setkami lub więcej komputerów), istnieją 3 zasadnicze metody przyspieszenia ataku:
+
+1. Obsługa więcej niż jednego komputera jednocześnie (jeśli np. mamy kilka komputerów w jednym pokoju i możemy się pomiędzy nimi bardzo szybko przemieszczać).
+
+2. Implementacja własnych, dodatkowych zestawów [reguł wyłączających](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) - np. jeśli celem jest firma, w której na 300 komputerach spodziewasz się programu AutoCAD 2013, nie ma sensu go kopiować z każdego komputera. Zaoszczędzisz sporo czasu, dodając regułę wykluczającą `Program Files/Autodesk/AutoCAD 2013`.
+
+3. Skrócenie list kluczy szyfrujących do przeszukania:
+
+- [przypisanie kluczy do numerów seryjnych dysków](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys) (jeśli udało Ci się wejść w posiadanie odpowiednio szczegółowej listy kluczy)
+- podział posiadanych kluczy na wiele dysków wg posiadanej wiedzy - np. klucze do komputerów zarządu na jednym dysku, do komputerów programistów na drugim itd.
+
+
 ## Fazy wymagające interakcji operatora
 
 - uruchomienie menu rozruchowego (H4)
