@@ -1,13 +1,10 @@
-# Overview
+Szyfrowanie dysków twardych staje się z roku na rok coraz bardziej popularne. Szczególnie od roku 2018, gdy zaczęło obowiązywać RODO, szyfrowanie dysków w większych firmach stało się de facto standardem dla laptopów i innych urządzeń mobilnych, zabezpieczanych w ten sposób na wypadek kradzieży urządzenia.
 
-Drive encryption is becoming something more and more common in recent years. Since 2018, when GDPR became enforceable, drive encryption became a de facto standard for laptops and mobile devices, securing corporate data in case of eg. device theft.
+Funkcjonariusz wspiera 4 najbardziej istotne metody szyfrowania (patrz poniższa tabela). Oczywiście samo "wsparcie" nie wystarczy - aby możliwa była eksfiltracja danych z zaszyfrowanego dysku, potrzebujesz klucza szyfrującego (najczęściej w postaci hasła, lub tzw. klucza odzyskiwania). Funkcjonariusz zapewnia pełną automatyzację obsługi takich kluczy (np. automatyczne wyszukanie klucza pasującego do danego dysku), ale **Twoją rolą jest dostarczenie kluczy** (np. zakup od przekupionego pracownika IT).
 
-Drive Badger supports 4 most important drive encryption schemes (see the below table). Obviously, to exfiltrate data from computer with encrypted drive, you need the encryption key (in most circumstances, either user password, or recovery key). Drive Badger automates storage and management of such keys - but **it is up to you to obtain and configure them before the attack** (eg. buy them from disgruntled IT employee).
+Funkcjonariusz [zapewnia Ci pełne bezpieczeństwo](Procedura-awaryjna) na wypadek zagubienia lub odebrania Ci pod przymusem [dysku](Polecany-sprzet): partycja ze zbieranymi danymi, jak również z wgranymi kluczami szyfrującymi i z kodem samego Funkcjonariusza jest zaszyfrowana. Bez znajomości [hasła LUKS](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) nie jest możliwe udowodnienie faktu eksfiltracji danych ani odróżnienie Funkcjonariusza od zwykłego [Kali Linuxa](Kali-Linux).
 
-Additionally, Drive Badger ensures operator safety by encrypting its persistent partition (the one on [your USB drive](Polecany-sprzet), to which exfiltrated files are saved) using [LUKS](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance). In case of [getting caught](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), there is no way to distinguish between Drive Badger and ordinary [Kali Linux Live](Kali-Linux) drive, or to prove the fact of data exfiltration, until someone knows the proper password. 
-
-
-# Supported encryption schemes
+# Wspierane metody szyfrowania
 
 Currently Drive Badger supports the following drive encryption schemes and key modes:
 
