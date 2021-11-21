@@ -57,26 +57,27 @@ Większość takich plików zawiera dokładnie 1 klucz, który pasuje do wszystk
 
 ### Miejsce przechowywania kluczy
 
-Keys directory location and behaviour differs between Drive Badger and [Mobile Badger](https://github.com/funkcjonariusz/mobilny/wiki) modes:
+Położenie i działanie katalogu z kluczami różni się pomiędzy Funkcjonariuszem, a [Funkcjonariuszem Mobilnym](https://github.com/funkcjonariusz/mobilny/wiki):
 
-1. In Drive Badger mode, keys directory location is pointed by script `/opt/drivebadger/internal/kali/get-keys-directory.sh` - and it is relative to persistent partition mount point, and created automatically if not exists.
+1. Funkcjonariusz - katalog ten jest wskazywany przez skrypt [`/opt/drivebadger/internal/kali/get-keys-directory.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/get-keys-directory.sh) i znajduje się na zaszyfrowanej partycji z danymi. Jeśli nie istnieje, jest tworzony automatycznie przy starcie eksfiltracji danych.
 
-Sample file paths:
+Przykładowe nazwy plików wraz z pełną ścieżką:
 ```
 /run/live/persistence/sda3/.files/.keys/TNS5193TGS38SG.apfs
 /run/live/persistence/sda3/.files/.keys/NS11N546911301H05.bitlocker
 /run/live/persistence/sda3/.files/.keys/SanDisk_SD9SN8W2T00_19259H456424.veracrypt
 ```
 
-Where `TNS5193TGS38SG`, `NS11N546911301H05` and `SanDisk_SD9SN8W2T00_19259H456424` are drive serial numbers (depending on various hardware details, this string can contain just the serial number, or serial number prepended by full drive model).
+`TNS5193TGS38SG`, `NS11N546911301H05` i `SanDisk_SD9SN8W2T00_19259H456424` to przykładowe numery seryjne dysków (niektóre typy dysków mają w numerze seryjnym oznaczenie modelu, inne nie).
 
-2. Mobile Badger doesn't support target drive encryption, so for operator safety, there are some differences:
-	- keys directory **needs to be created manually** on target drive, as `.support/.keys`, `.files/.keys` or `files/keys` subdirectory
-	- if no such directory is found, then fallback `/etc/drivebadger/keys` is used
+2. Funkcjonariusz Mobilny **nie wspiera szyfrowania dysku z danymi ani karty MicroSD z systemem**, więc dla Twojego bezpieczeństwa, obsługa kluczy w tym trybie działa nieco inaczej:
+	- [katalog z kluczami](https://github.com/drivebadger/drivebadger/blob/master/internal/mobile/get-keys-directory.sh) domyślnie nie istnieje i **musi być stworzony ręcznie** (jako podkatalog `.support/.keys`, `.files/.keys` lub `files/keys` na dysku docelowym)
+	- dopóki nie zostanie utworzony, klucze będą trzymane w katalogu `/etc/drivebadger/keys`
+	- jeśli używasz wielu dysków docelowych, dla każdego z nich możesz osobno zdecydować, gdzie mają być trzymane klucze
 
-So the operator can decide, if he wants to keep drive keys on unencrypted target drive, or on (also unencrypted) internal SD card.
+Takie podejście pozwala lepiej przygotować się na sytuacje awaryjne - zależnie od okoliczności, wystarczające może być wówczas zniszczenie samej karty pamięci.
 
-## Unassigned keys
+## Klucze nieprzypisane
 
 Unassigned keys, are the keys provided in [configuration repositories](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories), in `/opt/drivebadger/config/keys-*/*.keys` files, or more exactly:
 
