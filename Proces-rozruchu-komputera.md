@@ -4,11 +4,13 @@ Na szybkim komputerze (umownie Intel Core i5/i7/i9, AMD Ryzen), oraz przy użyci
 
 Ale na [wolnym komputerze](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) (Intel Atom, Core 2 Duo, stare modele Celeronów i Pentium, budżetowe AMD itp.), oraz przy większej ilości danych (np. typowej dla programisty), najprawdopodobniej zajmie on ponad godzinę, a w skrajnych przypadkach (np. zastosowanie wolnego pen drive'a zamiast dysku SSD) może się rozciągnąć nawet na wiele godzin.
 
+
 ## Wstęp
 
 Poniższy artykuł wyjaśnia, jak wygląda proces rozruchu (boot) komputera, oraz jak wyliczyć szacunkowy czas eksfiltracji danych z konkretnego komputera na podstawie posiadanych, często mało szczegółowych informacji.
 
 Jak można zdroworozsądkowo przypuszczać, **wydajność procesu eksfiltracji zależy głównie od wydajności procesora w atakowanym komputerze, oraz od wydajności zapisu użytego dysku SSD**. Ale do czasu właściwej eksfiltracji danych należy jeszcze dodać sumaryczny czas różnych opóźnień, wynikających z bardzo różnych przyczyn - w dużej części wynikających z celowych działań producentów komputerów, mających na celu utrudnienie działania narzędzi takich jak Funkcjonariusz. A czas ten zależy w dużej części od sprawności reakcji operatora (zwłaszcza kiedy zajmuje się on kilkoma komputerami jednocześnie).
+
 
 ## Niestandardowe działania poprzedzające rozruch
 
@@ -23,6 +25,7 @@ Kiedy pracujesz na jednym komputerze, przyzwyczajasz się do jego dziwnych zacho
 Wszystkie te drobne różnice nie mają zbyt wiele wspólnego ze standardami. Niektóre z tego typu różnic są wynikiem jakichś zaszłości, jednak większość jest działaniem jak najbardziej celowym, aby chronić komputery (i użytkowników) przed złośliwymi działaniami osób trzecich (np. w miejscach publicznych, gdzie teoretycznie komputer pozostaje pod nadzorem, ale w praktyce dość łatwo jest uzyskać do niego wyłączny dostęp na raptem kilka-kilkanaście sekund).
 
 To niestety wpływa również na działanie Funkcjonariusza - **poniższa tabelka wyjaśnia po kolei proces rozruchu wraz z różnymi drobnymi różnicami, na które operator powinien być przygotowany**, dzięki czemu nie musi on mieć wykształcenia ani doświadczenia IT.
+
 
 ## Fazy rozruchu komputera
 
@@ -49,6 +52,7 @@ A2 | Jeśli został uruchomiony tryb graficzny (proces `Xorg`), Funkcjonariusz c
 A3 | Funkcjonariusz zaczyna przetwarzać kolejne partycje | Zaczyna się właściwy atak.
 A4 | Atak się kończy, kiedy ostatni z uruchomionych w tle skryptów kończy pracę | Konsola cały czas działa, komputer nie wyłączy się automatycznie - możesz spokojnie dokończyć to, co "oficjalnie" robiłeś. Pamiętaj, aby na koniec wyłączyć komputer.
 
+
 ## Czynniki wpływające na wydajność ataku
 
 Jak widać, większość zdarzeń opisanych w powyższej tabeli ma miejsce **przed** właściwym atakiem i:
@@ -56,20 +60,17 @@ Jak widać, większość zdarzeń opisanych w powyższej tabeli ma miejsce **prz
 - część z nich może go spowolnić (np. oczekiwanie Windows na zamknięcie Outlooka, który próbuje zsynchronizować usunięte maile z serwerem)
 - część może go całkowicie zatrzymać do momentu reakcji operatora (np. pytanie o hasło do zaszyfrowanej partycji z danymi)
 
-Dodatkowo, zależnie od konkretnego sprzętu, dostęp do menu rozruchowego może być prostszy lub trudniejszy. Jeśli masz szczęście, przejdziesz przez cały proces rozruchu dosłownie w kilkanaście sekund. Jeśli nie - w skrajnych przypadkach możesz spędzić nawet godziny próbując uruchomić sprzęt sprawiający dziwne problemy (w pewnych sytuacjach alternatywą może być wymontowanie z problematycznego komputera dysków twardych i tymczasowe podłączenie ich do innego komputera, lub do [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki)).
+Zależnie od konkretnego sprzętu, dostęp do menu rozruchowego może być prostszy lub trudniejszy. Jeśli masz szczęście, przejdziesz przez cały proces rozruchu dosłownie w kilkanaście sekund. Jeśli nie - w skrajnych przypadkach możesz spędzić nawet godziny próbując uruchomić sprzęt sprawiający dziwne problemy (w pewnych sytuacjach alternatywą może być wymontowanie z problematycznego komputera dysków twardych i tymczasowe podłączenie ich do innego komputera, lub do [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki)).
 
+Na **większości komputerów, rozruch i uruchomienie Funkcjonariusza nie powinny zająć więcej niż 15 minut** (licząc od zamknięcia Windows do uruchomienia usług i konsoli Kali Linuxa, tj. do końca fazy B9).
 
-Also, various hardware can be easier or harder to get into boot menu and run Drive Badger. If you're lucky enough and your victim will have the easy hardware, you will go through the boot process literally in seconds. Otherwise, you can spend even hours fighting strange problems with certain hardware.
+Wydajność fazy A3 (czyli właściwego ataku) zależy natomiast od:
 
-However **on most hardware, booting Drive Badger should not exceed 15 minutes** (between shutting down Windows and starting services on Kali Linux) per computer, and this time should drastically decrease with each computer of the same brand and similar model.
-
-The other performance factors of the attack are much more linear:
-
-- fast vs slow computer (in general)
-- [USB 3.0 vs 2.0 port](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#problems-with-booting-from-usb-30-port)
-- [external SSD drive vs slower pen drive](Polecany-sprzet)
-- amount of local data to exfiltrate
-- are there any network shares available to exfiltrate?
+- generalnej wydajności komputera (szybkość procesora, wielkość cache, ilość pamięci RAM, typ dysku twardego)
+- [portu USB - 3.0 czy 2.0](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#problems-with-booting-from-usb-30-port)
+- [rodzaju użytego nośnika z Funkcjonariuszem](Polecany-sprzet)
+- ilości danych do eksfiltracji (niekoniecznie równej ilości wszystkich danych)
+- istnienia ewentualnych udziałów sieciowych do eksfiltracji, wydajności sieci i ilości danych na nich
 
 
 ## Phases of the actual attack
