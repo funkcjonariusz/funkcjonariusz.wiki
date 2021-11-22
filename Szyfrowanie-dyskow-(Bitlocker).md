@@ -45,11 +45,10 @@ Przykładowy plik `bitlocker.keys`:
 
 ## Jak działa dopasowanie kluczy do zaszyfrowanych partycji?
 
-W przeciwieństwie do szyfrowania [LUKS](Szyfrowanie-dyskow-(LUKS)), partycje zaszyfrowanie Bitlockerem nie są wykrywane przez `systemd`/`udevd` i tym samym nie mają przydzielonego UUID. Dlatego też są one wykrywane w drugiej kolejności, po wykryciu i obrobieniu wszystkich...
+W przeciwieństwie do szyfrowania [LUKS](Szyfrowanie-dyskow-(LUKS)), partycje zaszyfrowanie Bitlockerem nie są wykrywane przez `systemd`/`udevd` i tym samym nie mają przydzielonego UUID. Dlatego też są one [wykrywane i eksfiltrowane w drugiej kolejności](Proces-rozruchu-komputera#kroki).
 
+Mechanizm dopasowujący klucze działa następująco:
 
-
-As opposed to other encryption schemes, Bitlocker encrypted partitions are not detected by `systemd`/`udevd` and not accessible via UUID. Therefore, they are detected in a special way, after processing all partitions that have assigned UUID:
-
-- each UUID-less partition is checked against the concatenated list of recovery passwords from all `bitlocker.keys` files
-- when a matching key is found, it's saved into `bitlocker.key` file in the same path, where exfiltrated files are stolen - so it can be easily reused
+- skrypt [`get-drive-encryption-keys.sh`](Szyfrowanie-dyskow#get-drive-encryption-keyssh) ładuje listę dostępnych kluczy ze wszystkich znalezionych plików `bitlocker.keys` (jeśli występują na niej klucze przypisane do bieżącego dysku, są ładowane na samym początku listy)
+- kolejne klucze są testowane w poszukiwaniu tego pasującego
+- gdy zostanie znaleziony pasujący klucz, skrypt `save-drive-encryption-key.sh` zapisuje go w katalogu ["keys directory"](Szyfrowanie-dyskow#miejsce-przechowywania-kluczy)
