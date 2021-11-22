@@ -1,4 +1,4 @@
-Funkcjonariusz jest w stanie automatycznie wykryć i odszyfrować w locie partycje zaszyfrowane VeraCryptem, pod warunkiem że są to **partycje systemowe** i kluczem jest jedynie hasło użytkownika.
+Funkcjonariusz jest w stanie automatycznie wykryć i odszyfrować w locie partycje zaszyfrowane VeraCryptem, pod warunkiem że są to **partycje systemowe** i kluczem jest jedynie **hasło użytkownika**.
 
 Nie są obsługiwane pliki kluczy i PIN-y, a także partycje bezsystemowe, ukryte wolumeny, całe dyski systemowe i partycje utworzone przez TrueCrypta.
 
