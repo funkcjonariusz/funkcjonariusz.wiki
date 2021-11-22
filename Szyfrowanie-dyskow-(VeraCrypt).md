@@ -1,37 +1,54 @@
-Drive Badger is able to automatically detect and decrypt VeraCrypt-encrypted partitions, but only **system partitions**. It doesn't support non-system partitions or other VeraCrypt authentication methods: PIN, or keyfiles.
+Funkcjonariusz jest w stanie automatycznie wykryć i odszyfrować w locie partycje zaszyfrowane VeraCryptem, pod warunkiem że są to **partycje systemowe** i kluczem jest jedynie hasło użytkownika.
 
-## How to provide decryption keys?
+Nie są obsługiwane pliki kluczy i PIN-y, a także partycje bezsystemowe, ukryte wolumeny, całe dyski systemowe i partycje utworzone przez TrueCrypta.
 
-See [keys-veracrypt-demo](https://github.com/drivebadger/keys-veracrypt-demo) repository. It contains a sample `veracrypt.keys` file.
 
-You can configure multiple such repositories - each such repository should:
+## Jak skonfigurować hasła do dysków?
 
-- be cloned to `/opt/drivebadger/config/keys-veracrypt-yourchosenname` local directory on your Drive Badger persistent partition
-- contain `veracrypt.keys` file with proper contents (see below)
+Zobacz repozytorium [keys-veracrypt-demo](https://github.com/drivebadger/keys-veracrypt-demo). Zawiera ono przykładowy plik `veracrypt.keys`.
 
-Local directory doesn't need to contain `.git` subdirectory, in fact it can be just "floating" directory (created by hand or script, without repository). However if it does, then you can update it automatically using `/opt/drivebadger/update.sh` (in just 1 step for all repositories).
+Możesz stworzyć wiele takich repozytoriów - np. dzieląc wszystkie posiadane hasła wg działów atakowanej firmy (albo wg dowolnego innego kryterium). Każde takie repozytorium powinno:
 
-## `veracrypt.keys` file format
+- być sklonowane na Twój dysk jako katalog `/opt/drivebadger/config/keys-veracrypt-twojanazwa`
+- zawierać plik `veracrypt.keys` z odpowiednią zawartością (patrz niżej)
 
-`veracrypt.keys` file can contain:
+Lokalny katalog `/opt/drivebadger/config/keys-veracrypt-twojanazwa` tak naprawdę nie musi zawierać podkatalogu `.git`, ani być kopią repozytorium - równie dobrze może to być ręcznie wgrany katalog, który będziesz aktualizował w inny sposób. Natomiast jeśli będzie to kopia repozytorium, będziesz mógł wszystkie takie katalogi aktualizować jednym skryptem: `/opt/drivebadger/update.sh`.
 
-- VeraCrypt passwords, one per line
-- comments starting from `#` sign (without leading spaces)
-- empty lines
 
-Example `veracrypt.keys` file:
+## Posiadasz więcej informacji o tych hasłach?
+
+Jeśli udało Ci się wejść w posiadanie haseł sparowanych bezpośrednio z numerami seryjnymi dysków twardych, możesz takie hasła zapisać w katalogu ["keys directory"](Szyfrowanie-dyskow#przechowywanie-kluczy) - zwróć uwagę, że katalog ten różni się dla [Funkcjonariusza](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/get-keys-directory.sh) i [Funkcjonariusza Mobilnego](https://github.com/drivebadger/drivebadger/blob/master/internal/mobile/get-keys-directory.sh).
+
+Jeśli posiadasz dodatkowe informacje o hasłach, pozwalające je jakoś podzielić operacyjnie (np. na budynki, piętra, działy firmy, specjalności pracowników), ale nie pozwalające na powiązanie ich bezpośrednio z dyskami twardymi, wówczas możesz spróbować:
+
+- podzielić je na osobne repozytoria (tak jak jesteś w stanie)
+- poszczególne repozytoria wgrać na [wiele różnych dysków](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys), zgodnie z [planem ataku na firmę](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)
+
+
+## Format pliku `veracrypt.keys`
+
+Plik `veracrypt.keys` może zawierać:
+
+- hasła VeraCrypt (każde w osobnej linii)
+- komentarze (linie zaczynające się od `#`, bez żadnych spacji na początku)
+- puste linie
+
+Przykładowy plik `veracrypt.keys`:
 
 ```
-# laptop password
+# haslo do laptopa
 MyFancyPassword
 
-# desktop password
+# haslo do komputera glownego
 MyVCBootPassword123
 ```
 
-## How the keys are matched to encrypted partitions
+## Jak działa dopasowywanie haseł do zaszyfrowanych partycji?
 
-As opposed to other encryption schemes, VeraCrypt encrypted partitions are not detected by `systemd`/`udevd` and not accessible via UUID. Therefore, they are detected in a special way, after processing all partitions that have assigned UUID:
+W przeciwieństwie do szyfrowania [LUKS](Szyfrowanie-dyskow-(LUKS)), partycje zaszyfrowanie VeraCryptem nie są wykrywane przez `systemd`/`udevd` i tym samym nie mają przydzielonego UUID. Dlatego też są one [wykrywane i eksfiltrowane w drugiej kolejności](Proces-rozruchu-komputera#kroki).
 
-- each UUID-less partition is checked against the concatenated list of recovery passwords from all `veracrypt.keys` files
-- when a matching key is found, it's saved into `veracrypt.key` file in the same path, where exfiltrated files are stolen - so it can be easily reused
+Mechanizm dopasowujący hasła działa następująco:
+
+- skrypt [`get-drive-encryption-keys.sh`](Szyfrowanie-dyskow#get-drive-encryption-keyssh) ładuje listę dostępnych haseł ze wszystkich znalezionych plików `veracrypt.keys` (jeśli występują na niej hasła przypisane do bieżącego dysku, są ładowane na samym początku listy)
+- kolejne hasła są testowane w poszukiwaniu tego pasującego
+- gdy zostanie znalezione pasujące hasło, skrypt `save-drive-encryption-key.sh` zapisuje je w katalogu ["keys directory"](Szyfrowanie-dyskow#miejsce-przechowywania-kluczy)
