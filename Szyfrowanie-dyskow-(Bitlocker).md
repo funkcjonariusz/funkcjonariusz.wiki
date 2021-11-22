@@ -1,6 +1,6 @@
 Funkcjonariusz jest w stanie automatycznie wykryć i odszyfrować w locie partycje zaszyfrowane Bitlockerem, pod warunkiem że dysponujesz **kluczem odzyskiwania**, albo na dysku jest akurat zapisany [klucz jawny](https://sekurak.pl/jak-dostac-sie-do-danych-zabezpieczonych-bitlockerem-zrob-sobie-aktualizacje-systemowa/) (pozostawiony przez Windows Update).
 
-Nie są obsługiwane pozostałe typy kluczy: PIN, hasło użytkownika, pliki FVEK, oraz interakcja z modułem TPM (nie da się ich w całości zautomatyzować).
+Nie są obsługiwane pozostałe typy kluczy: PIN, hasło użytkownika, pliki FVEK/VMK, oraz interakcja z modułem TPM (nie da się ich w całości zautomatyzować).
 
 ## Jak skonfigurować klucze odzyskiwania?
 
