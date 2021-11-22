@@ -2,18 +2,18 @@ Funkcjonariusz jest w stanie automatycznie wykryć i odszyfrować w locie partyc
 
 Nie są obsługiwane pozostałe typy kluczy: PIN, hasło użytkownika, pliki FVEK, oraz interakcja z modułem TPM (nie da się ich w całości zautomatyzować).
 
-## How to provide decryption keys?
+## Jak skonfigurować klucze odzyskiwania?
 
-See [keys-bitlocker-demo](https://github.com/drivebadger/keys-bitlocker-demo) repository. It contains a sample `bitlocker.keys` file.
+Zobacz repozytorium [keys-bitlocker-demo](https://github.com/drivebadger/keys-bitlocker-demo). Zawiera ono przykładowy plik `bitlocker.keys`.
 
-You can configure multiple such repositories - each such repository should:
+Możesz stworzyć wiele takich repozytoriów - np. dzieląc wszystkie posiadane klucze wg działów atakowanej firmy (albo wg dowolnego innego kryterium). Każde takie repozytorium powinno:
 
-- be cloned to `/opt/drivebadger/config/keys-bitlocker-yourchosenname` local directory on your Drive Badger persistent partition
-- contain `bitlocker.keys` file with proper contents (see below)
+- być sklonowane na Twój dysk jako katalog `/opt/drivebadger/config/keys-bitlocker-twojanazwa`
+- zawierać plik `bitlocker.keys` z odpowiednią zawartością (patrz niżej)
 
-Local directory doesn't need to contain `.git` subdirectory, in fact it can be just "floating" directory (created by hand or script, without repository). However if it does, then you can update it automatically using `/opt/drivebadger/update.sh` (in just 1 step for all repositories).
+Lokalny katalog `/opt/drivebadger/config/keys-bitlocker-twojanazwa` tak naprawdę nie musi zawierać podkatalogu `.git`, ani być kopią repozytorium - równie dobrze może to być ręcznie wgrany katalog, który będziesz aktualizował w inny sposób. Natomiast jeśli będzie to kopia repozytorium, będziesz mógł wszystkie takie katalogi aktualizować jednym skryptem: `/opt/drivebadger/update.sh`.
 
-## `bitlocker.keys` file format
+## Format pliku `bitlocker.keys`
 
 `bitlocker.keys` file can contain:
 
