@@ -1,39 +1,53 @@
-Drive Badger is able to automatically detect and decrypt LUKS-encrypted partitions, but only using **passwords** (which is the most popular method anyway). It doesn't support keyfiles.
+Funkcjonariusz jest w stanie automatycznie wykryć i odszyfrować w locie partycje zaszyfrowane LUKS, pod warunkiem że dysponujesz **hasłem użytkownika** (pasującym do któregokolwiek z 8 slotów). Nie są obsługiwane pliki kluczy.
 
-## How to provide decryption keys?
 
-See [keys-luks-demo](https://github.com/drivebadger/keys-luks-demo) repository. It contains a sample `luks.keys` file.
+## Jak skonfigurować hasła do dysków?
 
-You can configure multiple such repositories - each such repository should:
+Zobacz repozytorium [keys-luks-demo](https://github.com/drivebadger/keys-luks-demo). Zawiera ono przykładowy plik `luks.keys`.
 
-- be cloned to `/opt/drivebadger/config/keys-luks-yourchosenname` local directory on your Drive Badger persistent partition
-- contain `luks.keys` file with proper contents (see below)
+Możesz stworzyć wiele takich repozytoriów - np. dzieląc wszystkie posiadane hasła wg działów atakowanej firmy (albo wg dowolnego innego kryterium). Każde takie repozytorium powinno:
 
-Local directory doesn't need to contain `.git` subdirectory, in fact it can be just "floating" directory (created by hand or script, without repository). However if it does, then you can update it automatically using `/opt/drivebadger/update.sh` (in just 1 step for all repositories).
+- być sklonowane na Twój dysk jako katalog `/opt/drivebadger/config/keys-luks-twojanazwa`
+- zawierać plik `luks.keys` z odpowiednią zawartością (patrz niżej)
 
-## `luks.keys` file format
+Lokalny katalog `/opt/drivebadger/config/keys-luks-twojanazwa` tak naprawdę nie musi zawierać podkatalogu `.git`, ani być kopią repozytorium - równie dobrze może to być ręcznie wgrany katalog, który będziesz aktualizował w inny sposób. Natomiast jeśli będzie to kopia repozytorium, będziesz mógł wszystkie takie katalogi aktualizować jednym skryptem: `/opt/drivebadger/update.sh`.
 
-`luks.keys` file can contain:
 
-- LUKS passwords, one per line
-- comments starting from `#` sign (without leading spaces)
-- empty lines
+## Posiadasz więcej informacji o tych hasłach?
 
-Example `luks.keys` file:
+Jeśli udało Ci się wejść w posiadanie haseł sparowanych bezpośrednio z numerami seryjnymi dysków twardych, możesz takie hasła zapisać w katalogu ["keys directory"](Szyfrowanie-dyskow#przechowywanie-kluczy) - zwróć uwagę, że katalog ten różni się dla [Funkcjonariusza](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/get-keys-directory.sh) i [Funkcjonariusza Mobilnego](https://github.com/drivebadger/drivebadger/blob/master/internal/mobile/get-keys-directory.sh).
+
+Jeśli posiadasz dodatkowe informacje o hasłach, pozwalające je jakoś podzielić operacyjnie (np. na budynki, piętra, działy firmy, specjalności pracowników), ale nie pozwalające na powiązanie ich bezpośrednio z dyskami twardymi, wówczas możesz spróbować:
+
+- podzielić je na osobne repozytoria (tak jak jesteś w stanie)
+- poszczególne repozytoria wgrać na [wiele różnych dysków](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys), zgodnie z [planem ataku na firmę](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)
+
+
+## Format pliku `luks.keys`
+
+Plik `luks.keys` może zawierać:
+
+- hasła LUKS (każde w osobnej linii)
+- komentarze (linie zaczynające się od `#`, bez żadnych spacji na początku)
+- puste linie
+
+Przykładowy plik `luks.keys`:
 
 ```
-# laptop password
+# haslo do laptopa
 MyFancyPassword
 
-# laptop alternative password (for another key slot)
+# alternatywne haslo do laptopa (inny slot)
 R3c0ve4y_p@sSw0rd-f0r-my-1@pt0p
 
-# desktop password
+# haslo do komputera glownego
 MyLUKSBootPassword123
 ```
 
-## How the keys are matched to encrypted partitions
+## Jak działa dopasowywanie haseł do zaszyfrowanych partycji?
 
-Similar to other partition types (except only [Bitlocker](Encryption-support-(Bitlocker))), LUKS-encrypted partitions are detected by `systemd`/`udevd` during system boot phase. Drive Badger relies on that, and just iterates over all detected partition UUIDs, trying to mount and exfiltrate them one by one.
+Mechanizm dopasowujący hasła działa następująco:
 
-Particularly for `crypto_LUKS` partition type, Drive Badger checks all passwords from `luks.keys` files against all 8 key slots, and when a matching password is found, it's saved into `luks.key` file in the same path, where exfiltrated files are stolen - so it can be easily reused.
+- skrypt [`get-drive-encryption-keys.sh`](Szyfrowanie-dyskow#get-drive-encryption-keyssh) ładuje listę dostępnych haseł ze wszystkich znalezionych plików `luks.keys` (jeśli występują na niej hasła przypisane do bieżącego dysku, są ładowane na samym początku listy)
+- kolejne hasła są testowane w poszukiwaniu tego pasującego
+- gdy zostanie znalezione pasujące hasło, skrypt `save-drive-encryption-key.sh` zapisuje je w katalogu ["keys directory"](Szyfrowanie-dyskow#miejsce-przechowywania-kluczy)
