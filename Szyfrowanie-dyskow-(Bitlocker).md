@@ -43,7 +43,7 @@ Przykładowy plik `bitlocker.keys`:
 987654-321987-987654-321987-987654-321987-987654-321987
 ```
 
-## Jak działa dopasowanie kluczy do zaszyfrowanych partycji?
+## Jak działa dopasowywanie kluczy do zaszyfrowanych partycji?
 
 W przeciwieństwie do szyfrowania [LUKS](Szyfrowanie-dyskow-(LUKS)), partycje zaszyfrowanie Bitlockerem nie są wykrywane przez `systemd`/`udevd` i tym samym nie mają przydzielonego UUID. Dlatego też są one [wykrywane i eksfiltrowane w drugiej kolejności](Proces-rozruchu-komputera#kroki).
 
