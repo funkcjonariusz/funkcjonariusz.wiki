@@ -21,7 +21,7 @@ Każdy z powyższych plików może występować w więcej niż jednym repozytori
 Repozytoria konfiguracyjne powinny być klonowane do katalogu `/opt/drivebadger/config` jako podkatalogi - np. `/opt/drivebadger/config/exclude-windows` czy `/opt/drivebadger/config/keys-luks-twojanazwa`.
 
 Lokalny katalog `/opt/drivebadger/config/twojanazwa` tak naprawdę może być:
-- kopią roboczą repozytorium Git
+- kopią roboczą repozytorium Git (również prywatnego, patrz niżej)
 - kopią roboczą repozytorium Subversion
 - zwykłym katalogiem (wgranym i zarządzanym ręcznie, albo generowanym przez jakieś narzędzia zewnętrzne)
 
@@ -30,17 +30,18 @@ Lokalny katalog `/opt/drivebadger/config/twojanazwa` tak naprawdę może być:
 
 ### Gotowe repozytoria
 
-- [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - exclude Windows system files, drivers, OEM and other irrelevant stuff
-- [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - exclude Linux system directories
-- [`exclude-macos`](https://github.com/drivebadger/exclude-macos) - exclude Mac OS system directories
-- [`exclude-antivirus`](https://github.com/drivebadger/exclude-antivirus) - exclude virus databases and other similar, completely irrelevant files
-- [`exclude-software`](https://github.com/drivebadger/exclude-software) - exclude irrelevant files related to various common software
-- [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - exclude irrelevant, software development-related files
-- [`exclude-user`](https://github.com/drivebadger/exclude-user) - exclude irrelevant, user-related files (multimedia, games, caches, telemetry)
-- [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - exclude ERP systems installation files
-- [`ignore-known`](https://github.com/drivebadger/ignore-known) - ignore given partitions in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage))
+- [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - reguły wykluczające pliki systemowe Windows, sterowniki, oprogramowanie OEM, czytniki PDF i biurowe aplikacje open source często instalowane standardowo (Firefox, Thunderbird, LibreOffice)
+- [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - reguły wykluczające katalogi systemowe w systemach Linux
+- [`exclude-macos`](https://github.com/drivebadger/exclude-macos) - reguły wykluczające katalogi systemowe w systemach Mac OS
+- [`exclude-antivirus`](https://github.com/drivebadger/exclude-antivirus) - reguły wykluczające katalogi z bazami sygnatur wirusów i inne niepotrzebne elementy programów antywirusowych
+- [`exclude-software`](https://github.com/drivebadger/exclude-software) - reguły wykluczające katalogi związane z popularnym oprogramowaniem, ale instalowanym już raczej indywidualnie
+- [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - reguły wykluczające różnego rodzaju pliki robocze, indeksy itp. związane z programowaniem
+- [`exclude-user`](https://github.com/drivebadger/exclude-user) - reguły wykluczające pliki multimedialne (z wyjątkiem zdjęć), gry i ich launchery, dane telemetryczne, pliki cache i inne związane z bieżącą aktywnością użytkownika
+- [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - reguły wykluczające pliki związane z systemami ERP
+- [`ignore-known`](https://github.com/drivebadger/ignore-known) - lista dobrze znanych UUID-ów dla [Funkcjonariusza Mobilnego](https://github.com/drivebadger/mobilebadger/wiki/Data-storage)
 
-### Repozytoria z plikami demonstracyjnymi
+
+### Repozytoria demonstracyjne
 
 - [`target-demo`](https://github.com/drivebadger/target-demo) - recognize given partitions as targets in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage); meant to be created from scratch, preferably as private repository)
 - [`keys-bitlocker-demo`](https://github.com/drivebadger/keys-bitlocker-demo) - sample `bitlocker.keys` file (meant to be forked, not installed directly)
