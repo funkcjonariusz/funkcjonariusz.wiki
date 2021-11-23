@@ -16,7 +16,9 @@ Poszczególne typy plików konfiguracyjnych są rozpoznawane po nazwach:
 Każdy z powyższych plików może występować w więcej niż jednym repozytorium - **zawartość wielu plików jest wówczas łączona**. Większość plików (z wyjątkiem `exclude.list`) obsługuje komentarze i puste linie - są one wycinane podczas ładowania konfiguracji.
 
 
-## Recommended repositories
+## Repozytoria Git
+
+### Gotowe repozytoria konfiguracyjne
 
 - [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - exclude Windows system files, drivers, OEM and other irrelevant stuff
 - [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - exclude Linux system directories
@@ -27,6 +29,9 @@ Każdy z powyższych plików może występować w więcej niż jednym repozytori
 - [`exclude-user`](https://github.com/drivebadger/exclude-user) - exclude irrelevant, user-related files (multimedia, games, caches, telemetry)
 - [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - exclude ERP systems installation files
 - [`ignore-known`](https://github.com/drivebadger/ignore-known) - ignore given partitions in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage))
+
+### Repozytoria z plikami demonstracyjnymi
+
 - [`target-demo`](https://github.com/drivebadger/target-demo) - recognize given partitions as targets in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage); meant to be created from scratch, preferably as private repository)
 - [`keys-bitlocker-demo`](https://github.com/drivebadger/keys-bitlocker-demo) - sample `bitlocker.keys` file (meant to be forked, not installed directly)
 - [`keys-filevault-demo`](https://github.com/drivebadger/keys-filevault-demo) - sample `filevault.keys` file (meant to be forked, not installed directly)
