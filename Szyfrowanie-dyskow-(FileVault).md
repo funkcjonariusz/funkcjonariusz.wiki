@@ -50,5 +50,5 @@ Podobnie do partycji szyfrowanych [LUKS](Szyfrowanie-dyskow-(LUKS)), partycje AP
 - najpierw pobierana jest lista wewnętrznych systemów plików (tylko tych z potencjalnymi danymi do eksfiltracji)
 - skrypt iteruje po kolejnych systemach plików i próbuje je zamontować:
     - najpierw bez hasła (jako nieszyfrowane)
-    - następnie testując kolejne hasła załadowane przez skrypt skrypt [`get-drive-encryption-keys.sh`](Szyfrowanie-dyskow#get-drive-encryption-keyssh) ze wszystkich znalezionych plików `filevault.keys` (za każdym razem są one ładowane na nowo, aby wykorzystać ew. hasło dopasowane wcześniej dla poprzedniego systemu plików)
+    - następnie testując kolejne [hasła załadowane przez skrypt](Szyfrowanie-dyskow#get-drive-encryption-keyssh) `get-drive-encryption-keys.sh` ze wszystkich znalezionych plików `filevault.keys` (za każdym razem są one ładowane na nowo, aby wykorzystać ew. hasło dopasowane wcześniej dla poprzedniego systemu plików)
     - gdy zostanie znalezione pasujące hasło, skrypt `save-drive-encryption-key.sh` zapisuje je w katalogu ["keys directory"](Szyfrowanie-dyskow#miejsce-przechowywania-kluczy)
