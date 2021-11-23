@@ -20,7 +20,7 @@ Każdy z powyższych plików może występować w więcej niż jednym repozytori
 
 Repozytoria konfiguracyjne powinny być klonowane do katalogu `/opt/drivebadger/config` jako podkatalogi - np. `/opt/drivebadger/config/exclude-windows` czy `/opt/drivebadger/config/keys-luks-twojanazwa`.
 
-Lokalny katalog `/opt/drivebadger/config/twojanazwa` tak naprawdę może być:
+Każdy taki lokalny katalog `/opt/drivebadger/config/twojanazwa` tak naprawdę może być:
 - kopią roboczą repozytorium Git (również prywatnego, patrz niżej)
 - kopią roboczą repozytorium Subversion
 - zwykłym katalogiem (wgranym i zarządzanym ręcznie, albo generowanym przez jakieś narzędzia zewnętrzne)
@@ -29,6 +29,8 @@ Lokalny katalog `/opt/drivebadger/config/twojanazwa` tak naprawdę może być:
 
 
 ### Gotowe repozytoria
+
+Poniższe repozytoria są rozwijane jako element projektu, możesz więc polegać na ich aktualności i jakości. Możesz również wykonać forka każdego z tych repozytoriów i rozwijać go samodzielnie w pożądanym kierunku.
 
 - [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - reguły wykluczające pliki systemowe Windows, sterowniki, oprogramowanie OEM, czytniki PDF i biurowe aplikacje open source często instalowane standardowo (Firefox, Thunderbird, LibreOffice)
 - [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - reguły wykluczające katalogi systemowe w systemach Linux
@@ -42,6 +44,8 @@ Lokalny katalog `/opt/drivebadger/config/twojanazwa` tak naprawdę może być:
 
 
 ### Repozytoria demonstracyjne
+
+Poniższe repozytoria **nie są przeznaczone do bezpośredniego użytku**, ale jako przykłady (możesz albo wykonać ich forka, albo po prostu stworzyć własne, docelowe repozytoria od zera).
 
 - [`target-demo`](https://github.com/drivebadger/target-demo) - recognize given partitions as targets in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage); meant to be created from scratch, preferably as private repository)
 - [`keys-bitlocker-demo`](https://github.com/drivebadger/keys-bitlocker-demo) - sample `bitlocker.keys` file (meant to be forked, not installed directly)
