@@ -1,7 +1,7 @@
 Funkcjonariusz jest konfigurowany za pomocą specjalnych repozytoriów konfiguracyjnych, wgrywanych do katalogu `/opt/drivebadger/config`. Każde takie repozytorium powinno zawierać 1 lub więcej plików konfiguracyjnych, o nazwach i zawartości opisanych niżej.
 
 
-## Pliki konfiguracyjne
+# Pliki konfiguracyjne
 
 Poszczególne typy plików konfiguracyjnych są rozpoznawane po nazwach:
 
@@ -16,7 +16,7 @@ Poszczególne typy plików konfiguracyjnych są rozpoznawane po nazwach:
 Każdy z powyższych plików może występować w więcej niż jednym repozytorium - **zawartość wielu plików jest wówczas łączona**. Większość plików (z wyjątkiem `exclude.list`) obsługuje komentarze i puste linie - są one wycinane podczas ładowania konfiguracji.
 
 
-## Repozytoria konfiguracyjne
+# Repozytoria konfiguracyjne
 
 Repozytoria konfiguracyjne powinny być klonowane do katalogu `/opt/drivebadger/config` jako podkatalogi - np. `/opt/drivebadger/config/exclude-windows` czy `/opt/drivebadger/config/keys-luks-twojanazwa`.
 
@@ -28,7 +28,7 @@ Każdy taki lokalny katalog `/opt/drivebadger/config/twojanazwa` tak naprawdę m
 **Katalogi będące prawidłowymi kopiami roboczymi można zaktualizować za jednym podejściem**, skryptem `/opt/drivebadger/update.sh` - w przypadku zwykłych katalogów musisz samodzielnie zadbać o ich aktualność.
 
 
-### Gotowe repozytoria
+## Gotowe repozytoria
 
 Poniższe repozytoria są rozwijane jako element projektu, możesz więc polegać na ich aktualności i jakości. Możesz również wykonać forka każdego z tych repozytoriów i rozwijać go samodzielnie w pożądanym kierunku.
 
@@ -43,7 +43,7 @@ Poniższe repozytoria są rozwijane jako element projektu, możesz więc polega�
 - [`ignore-known`](https://github.com/drivebadger/ignore-known) - lista dobrze znanych UUID-ów dla [Funkcjonariusza Mobilnego](https://github.com/drivebadger/mobilebadger/wiki/Data-storage)
 
 
-### Repozytoria demonstracyjne
+## Repozytoria demonstracyjne
 
 Poniższe repozytoria **nie są przeznaczone do bezpośredniego użytku**, ale jako przykłady. Docelowe repozytoria powinieneś stworzyć od zera - ze względów bezpieczeństwa powinny to być repozytoria prywatne.
 
@@ -54,7 +54,7 @@ Poniższe repozytoria **nie są przeznaczone do bezpośredniego użytku**, ale j
 - [`keys-luks-demo`](https://github.com/drivebadger/keys-luks-demo) - przykładowy plik `luks.keys`
 
 
-### Repozytorium publiczne czy prywatne?
+## Repozytorium publiczne czy prywatne?
 
 Funkcjonariusz i Funkcjonariusz Mobilny obsługują repozytoria prywatne Git. Skrypt `/opt/drivebadger/update.sh` pozwala aktualizować repozytoria zarówno publiczne jak i prywatne za jednym podejściem, pod warunkiem, że prawidłowo skonfigurujesz klucze ssh pozwalające na dostęp do tych drugich. Dlatego też, **jeśli nie jesteś pewien, czy jakiś element konfiguracji może być jawny, lepiej po prostu umieść go w repozytorium prywatnym**.
 
@@ -70,8 +70,7 @@ Funkcjonariusz i Funkcjonariusz Mobilny obsługują repozytoria prywatne Git. Sk
 
 
 
-
-#### Deploying a private repository
+## Deploying a private repository
 
 1. Create a private repository (the below example assumes `yourgithublogin` as your Github login, and `target-yourchosenname` as your private repository name).
 
@@ -103,7 +102,7 @@ Once you've done it properly, `/opt/drivebadger/update.sh` script will automatic
 
 
 
-
+# Writing your own configuration files
 
 ## Writing your own `exclude.list` files
 
