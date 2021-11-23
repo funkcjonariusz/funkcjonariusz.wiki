@@ -45,13 +45,20 @@ Poniższe repozytoria są rozwijane jako element projektu, możesz więc polega�
 
 ### Repozytoria demonstracyjne
 
-Poniższe repozytoria **nie są przeznaczone do bezpośredniego użytku**, ale jako przykłady (możesz albo wykonać ich forka, albo po prostu stworzyć własne, docelowe repozytoria od zera).
+Poniższe repozytoria **nie są przeznaczone do bezpośredniego użytku**, ale jako przykłady. Docelowe repozytoria powinieneś stworzyć od zera - ze względów bezpieczeństwa powinny to być repozytoria prywatne.
 
-- [`target-demo`](https://github.com/drivebadger/target-demo) - recognize given partitions as targets in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage); meant to be created from scratch, preferably as private repository)
-- [`keys-bitlocker-demo`](https://github.com/drivebadger/keys-bitlocker-demo) - sample `bitlocker.keys` file (meant to be forked, not installed directly)
-- [`keys-filevault-demo`](https://github.com/drivebadger/keys-filevault-demo) - sample `filevault.keys` file (meant to be forked, not installed directly)
-- [`keys-veracrypt-demo`](https://github.com/drivebadger/keys-veracrypt-demo) - sample `veracrypt.keys` file (meant to be forked, not installed directly)
-- [`keys-luks-demo`](https://github.com/drivebadger/keys-luks-demo) - sample `luks.keys` file (meant to be forked, not installed directly)
+- [`target-demo`](https://github.com/drivebadger/target-demo) - przykładowa konfiguracja dysków używanych do ataku dla [Funkcjonariusza Mobilnego](https://github.com/drivebadger/mobilebadger/wiki/Data-storage)
+- [`keys-bitlocker-demo`](https://github.com/drivebadger/keys-bitlocker-demo) - przykładowy plik `bitlocker.keys`
+- [`keys-filevault-demo`](https://github.com/drivebadger/keys-filevault-demo) - przykładowy plik `filevault.keys`
+- [`keys-veracrypt-demo`](https://github.com/drivebadger/keys-veracrypt-demo) - przykładowy plik `veracrypt.keys`
+- [`keys-luks-demo`](https://github.com/drivebadger/keys-luks-demo) - przykładowy plik `luks.keys`
+
+
+### Repozytorium publiczne czy prywatne?
+
+Funkcjonariusz i Funkcjonariusz Mobilny obsługują repozytoria prywatne Git. Skrypt `/opt/drivebadger/update.sh` pozwala aktualizować repozytoria zarówno publiczne jak i prywatne za jednym podejściem, pod warunkiem, że prawidłowo skonfigurujesz klucze ssh pozwalające na dostęp do tych drugich. Dlatego też, **jeśli nie jesteś pewien, czy jakiś element konfiguracji może być jawny, lepiej po prostu umieść go w repozytorium prywatnym**.
+
+
 
 ## Installing
 
@@ -60,6 +67,43 @@ Poniższe repozytoria **nie są przeznaczone do bezpośredniego użytku**, ale j
 2. Clone chosen repositories, by running the following command from your Kali Linux terminal (see [step 2](Installing#second-stage---installing-drive-badger)):
 
 `git clone https://github.com/drivebadger/chosen-repository /opt/drivebadger/config/chosen-repository`
+
+
+
+
+#### Deploying a private repository
+
+1. Create a private repository (the below example assumes `yourgithublogin` as your Github login, and `target-yourchosenname` as your private repository name).
+
+2. Create a [deploy key](https://docs.github.com/en/developers/overview/managing-deploy-keys), on each device separately:
+
+```
+/opt/drivebadger/internal/git/key.sh targets
+```
+
+Generated key will be displayed on console, and it will end with the hostname of local device (setting proper hostnames helps in later management of lost/broken/retired devices).
+
+3. Go to this address and add generated deploy key to your private repository:
+
+https://github.com/yourgithublogin/target-yourchosenname/settings/keys
+
+4. Deploy the repository to the device:
+
+```
+GIT_SSH=/opt/drivebadger/internal/git/helper.sh \
+	GIT_KEY=~/.ssh/id_github_targets \
+	git clone \
+	git@github.com:yourgithublogin/target-yourchosenname.git \
+	/opt/drivebadger/config/target-yourchosenname
+```
+
+Once you've done it properly, `/opt/drivebadger/update.sh` script will automatically discover all deploy keys and will pull updates also from private repositories.
+
+
+
+
+
+
 
 ## Writing your own `exclude.list` files
 
