@@ -21,11 +21,13 @@ Każdy z powyższych plików może występować w więcej niż jednym repozytori
 Repozytoria konfiguracyjne powinny być klonowane do katalogu `/opt/drivebadger/config` jako podkatalogi - np. `/opt/drivebadger/config/exclude-windows` czy `/opt/drivebadger/config/keys-luks-twojanazwa`.
 
 Każdy taki lokalny katalog `/opt/drivebadger/config/twojanazwa` tak naprawdę może być:
-- kopią roboczą repozytorium Git (również prywatnego, patrz niżej)
+- kopią roboczą repozytorium Git
 - kopią roboczą repozytorium Subversion
 - zwykłym katalogiem (wgranym i zarządzanym ręcznie, albo generowanym przez jakieś narzędzia zewnętrzne)
 
-**Katalogi będące prawidłowymi kopiami roboczymi można zaktualizować za jednym podejściem**, skryptem `/opt/drivebadger/update.sh` - w przypadku zwykłych katalogów musisz samodzielnie zadbać o ich aktualność.
+**Katalogi będące prawidłowymi kopiami roboczymi można zaktualizować za jednym podejściem**, skryptem `/opt/drivebadger/update.sh` (obsługuje on również repozytoria prywatne pod warunkiem, że prawidłowo skonfigurujesz klucze ssh pozwalające na dostęp do nich) - w przypadku zwykłych katalogów musisz samodzielnie zadbać o ich aktualność.
+
+**Jeśli nie jesteś pewien, czy jakiś element konfiguracji może być jawny, lepiej po prostu umieść go w repozytorium prywatnym**.
 
 
 ## Gotowe repozytoria
