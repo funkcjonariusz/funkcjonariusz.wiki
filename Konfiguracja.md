@@ -10,8 +10,8 @@ Poszczególne typy plików konfiguracyjnych są rozpoznawane po nazwach:
 - `filevault.keys` - [hasła i klucze odzyskiwania Apple FileVault](Szyfrowanie-dyskow-(FileVault))
 - `veracrypt.keys` - [hasła VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt))
 - `luks.keys` - [hasła LUKS](Szyfrowanie-dyskow-(LUKS))
-- `ignore.uuid` - identyfikatory partycji (UUID), które powinny być ignorowane (np. partycje z obrazem samego [Kali Linuxa](Kali-Linux))
-- `target.uuid` - identyfikatory partycji (UUID), które powinny być rozpoznawane przez [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki) jako [partycje docelowe na dane](https://github.com/drivebadger/mobilebadger/wiki/Data-storage)
+- `ignore.uuid` - partycje ignorowane przez [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki) (np. z obrazem samego [Kali Linuxa](Kali-Linux))
+- `target.uuid` - partycje [docelowe na dane](https://github.com/drivebadger/mobilebadger/wiki/Data-storage) dla Funkcjonariusza Mobilnego
 
 Każdy z powyższych plików może występować w więcej niż jednym repozytorium - **zawartość wielu plików jest wówczas łączona**. Większość plików (z wyjątkiem `exclude.list`) obsługuje komentarze i puste linie - są one wycinane podczas ładowania konfiguracji.
 
