@@ -98,26 +98,28 @@ Do aktualizacji służy skrypt `/opt/drivebadger/update.sh`, uruchamiany z konso
 
 # Tworzenie własnych plików konfiguracyjnych
 
-## Writing your own `exclude.list` files
+## Pliki `exclude.list`
 
-1. Empty lines are allowed.
-2. Comments are NOT allowed.
-3. Duplicated rules are allowed.
-4. All rules are case sensitive.
+1. Puste linie są dozwolone.
+2. Komentarze NIE są dozwolone.
+3. Zduplikowane linie są dozwolone (również pomiędzy wieloma plikami).
+4. Wielkość nazw plików i katalogów w regułkach ma znaczenie.
 
-## Writing your own `*.keys` files
+## Pliki `*.keys`
 
-1. Empty lines are allowed.
-2. Comments are allowed.
-3. Comments must start from `#` as the first character in line (no leading spaces allowed).
+1. Puste linie są dozwolone.
+2. Komentarze są dozwolone.
+3. Komentarze muszą zaczynać się od znaku `#` jako pierwszego w linii (spacje przed nim nie są dozwolone).
+
 4. All keys/passwords can be split into multiple `*.keys` files.
 5. Duplicated keys/passwords are allowed, both in the same file and across the files.
 
-## Writing your own `*.uuid` files
+## Pliki `*.uuid`
 
-1. Empty lines are allowed.
-2. Comments are allowed.
-3. Comments must start from `#` as the first character in line (no leading spaces allowed).
+1. Puste linie są dozwolone.
+2. Komentarze są dozwolone.
+3. Komentarze muszą zaczynać się od znaku `#` jako pierwszego w linii (spacje przed nim nie są dozwolone).
+
 4. All UUIDs can be split into multiple `*.uuid` files.
 5. Duplicated UUIDs are allowed, both in the same file and across the files.
 6. After each update, `/opt/drivebadger/internal/mobile/rebuild-uuid-lists.sh` script needs to be run.
