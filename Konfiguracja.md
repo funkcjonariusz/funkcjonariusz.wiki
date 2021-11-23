@@ -60,42 +60,41 @@ Poniższe repozytoria **nie są przeznaczone do bezpośredniego użytku**, ale j
 
 Do instalacji publicznego repozytorium konfiguracyjnego wystarczy jedno polecenie (wykonane z konsoli jako root na etapie [konfigurowania nowego dysku](https://github.com/drivebadger/drivebadger/wiki/Installing#second-stage---installing-and-configuring-drive-badger)):
 
-`git clone https://github.com/drivebadger/chosen-repository /opt/drivebadger/config/chosen-repository`
+`git clone https://github.com/drivebadger/nazwa-repozytorium /opt/drivebadger/config/nazwa-repozytorium`
 
 
-## Instalacja repozytorium publicznego
+## Instalacja repozytorium prywatnego
 
 W przypadku repozytoriów prywatnych procedura jest nieco bardziej skomplikowana:
 
 1. Dla każdego repozytorium prywatnego utwórz tzw. [deploy key](https://docs.github.com/en/developers/overview/managing-deploy-keys) - najlepiej osobny dla każdego operatora, któremu chcesz dać dostęp do Funkcjonariusza:
 
 ```
-/opt/drivebadger/internal/git/key.sh targets
+/opt/drivebadger/internal/git/key.sh nazwa-repozytorium
 ```
+Wygenerowany klucz zostanie wyświetlony na konsoli i będzie się kończył nazwą hosta komputera, na którym go wygenerowałeś - możesz tą nazwę podmienić na taką, która będzie możliwie najlepiej identyfikować konkretny dysk lub kartę pamięci (na wypadek zgubienia lub odebrania, gdyby trzeba było ten klucz szybko odnaleźć i usunąć).
 
-Generated key will be displayed on console, and it will end with the hostname of local device (setting proper hostnames helps in later management of lost/broken/retired devices).
+2. Podaj ten klucz pod następującym adresem:
 
-3. Go to this address and add generated deploy key to your private repository:
+`https://github.com/twoj-uzytkownik-github/nazwa-repozytorium/settings/keys`
 
-https://github.com/yourgithublogin/target-yourchosenname/settings/keys
-
-4. Deploy the repository to the device:
+3. Możesz już zainstalować repozytorium poleceniem:
 
 ```
 GIT_SSH=/opt/drivebadger/internal/git/helper.sh \
-	GIT_KEY=~/.ssh/id_github_targets \
+	GIT_KEY=~/.ssh/id_github_nazwa-repozytorium \
 	git clone \
-	git@github.com:yourgithublogin/target-yourchosenname.git \
-	/opt/drivebadger/config/target-yourchosenname
+	git@github.com:twoj-uzytkownik-github/nazwa-repozytorium.git \
+	/opt/drivebadger/config/nazwa-repozytorium
 ```
 
-Once you've done it properly, `/opt/drivebadger/update.sh` script will automatically discover all deploy keys and will pull updates also from private repositories.
+
+## Aktualizacja konfiguracji
+
+Do aktualizacji służy skrypt `/opt/drivebadger/update.sh`, uruchamiany z konsoli jako użytkownik root. Skrypt ten aktualizuje po kolei wszystkie repozytoria konfiguracyjne, a także [hooki](Hooki), [injectory](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) i moduły zewnętrzne, a następnie przebudowuje [pliki UUID](https://github.com/drivebadger/mobilebadger/wiki/Data-storage) używane przez [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki).
 
 
-
-
-
-# Writing your own configuration files
+# Tworzenie własnych plików konfiguracyjnych
 
 ## Writing your own `exclude.list` files
 
