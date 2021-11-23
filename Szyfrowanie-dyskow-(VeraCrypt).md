@@ -45,10 +45,10 @@ MyVCBootPassword123
 
 ## Jak działa dopasowywanie haseł do zaszyfrowanych partycji?
 
-W przeciwieństwie do szyfrowania [LUKS](Szyfrowanie-dyskow-(LUKS)), partycje zaszyfrowanie VeraCryptem nie są wykrywane przez `systemd`/`udevd` i tym samym nie mają przydzielonego UUID. Dlatego też są one [wykrywane i eksfiltrowane w drugiej kolejności](Proces-rozruchu-komputera#kroki).
+W przeciwieństwie do szyfrowania [LUKS](Szyfrowanie-dyskow-(LUKS)), partycje zaszyfrowane VeraCryptem nie są wykrywane przez `systemd`/`udevd` i tym samym nie mają przydzielonego UUID. Dlatego też są one [wykrywane i eksfiltrowane w drugiej kolejności](Proces-rozruchu-komputera#kroki).
 
 Mechanizm dopasowujący hasła działa następująco:
 
-- skrypt [`get-drive-encryption-keys.sh`](Szyfrowanie-dyskow#get-drive-encryption-keyssh) ładuje listę dostępnych haseł ze wszystkich znalezionych plików `veracrypt.keys` (jeśli występują na niej hasła przypisane do bieżącego dysku, są ładowane na samym początku listy)
+- skrypt `get-drive-encryption-keys.sh` [ładuje listę dostępnych haseł](Szyfrowanie-dyskow#get-drive-encryption-keyssh) ze wszystkich znalezionych plików `veracrypt.keys` (jeśli występują na niej hasła przypisane do bieżącego dysku, są ładowane na samym początku listy)
 - kolejne hasła są testowane w poszukiwaniu tego pasującego
 - gdy zostanie znalezione pasujące hasło, skrypt `save-drive-encryption-key.sh` zapisuje je w katalogu ["keys directory"](Szyfrowanie-dyskow#miejsce-przechowywania-kluczy)
