@@ -78,7 +78,7 @@ Wygenerowany klucz zostanie wyświetlony na konsoli i będzie się kończył naz
 
 `https://github.com/twoj-uzytkownik-github/nazwa-repozytorium/settings/keys`
 
-<img src="https://docs.github.com/assets/images/deploy-key.png" width="250">
+<img src="https://docs.github.com/assets/images/deploy-key.png" width="400">
 
 3. Możesz już zainstalować repozytorium poleceniem:
 
