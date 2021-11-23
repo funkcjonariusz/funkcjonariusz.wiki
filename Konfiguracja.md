@@ -110,16 +110,14 @@ Do aktualizacji służy skrypt `/opt/drivebadger/update.sh`, uruchamiany z konso
 1. Puste linie są dozwolone.
 2. Komentarze są dozwolone.
 3. Komentarze muszą zaczynać się od znaku `#` jako pierwszego w linii (spacje przed nim nie są dozwolone).
-
-4. All keys/passwords can be split into multiple `*.keys` files.
-5. Duplicated keys/passwords are allowed, both in the same file and across the files.
+4. Wszystkie klucze i hasła mogą być podzielone na wiele plików `*.keys`.
+5. Zduplikowane klucze i hasła są dozwolone (również pomiędzy wieloma plikami).
 
 ## Pliki `*.uuid`
 
 1. Puste linie są dozwolone.
 2. Komentarze są dozwolone.
 3. Komentarze muszą zaczynać się od znaku `#` jako pierwszego w linii (spacje przed nim nie są dozwolone).
-
-4. All UUIDs can be split into multiple `*.uuid` files.
-5. Duplicated UUIDs are allowed, both in the same file and across the files.
-6. After each update, `/opt/drivebadger/internal/mobile/rebuild-uuid-lists.sh` script needs to be run.
+4. Wszystkie UUID-y mogą być podzielone na wiele plików `*.uuid`.
+5. Zduplikowane UUID-y są dozwolone (również pomiędzy wieloma plikami).
+6. Po każdej aktualizacji tych plików musi zostać uruchomiony skrypt `/opt/drivebadger/internal/mobile/rebuild-uuid-lists.sh` (skrypt `/opt/drivebadger/update.sh` uruchamia go automatycznie).
