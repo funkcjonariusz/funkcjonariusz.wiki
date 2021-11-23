@@ -16,9 +16,19 @@ Poszczególne typy plików konfiguracyjnych są rozpoznawane po nazwach:
 Każdy z powyższych plików może występować w więcej niż jednym repozytorium - **zawartość wielu plików jest wówczas łączona**. Większość plików (z wyjątkiem `exclude.list`) obsługuje komentarze i puste linie - są one wycinane podczas ładowania konfiguracji.
 
 
-## Repozytoria Git
+## Repozytoria konfiguracyjne
 
-### Gotowe repozytoria konfiguracyjne
+Repozytoria konfiguracyjne powinny być klonowane do katalogu `/opt/drivebadger/config` jako podkatalogi - np. `/opt/drivebadger/config/exclude-windows` czy `/opt/drivebadger/config/keys-luks-twojanazwa`.
+
+Lokalny katalog `/opt/drivebadger/config/twojanazwa` tak naprawdę może być:
+- kopią roboczą repozytorium Git
+- kopią roboczą repozytorium Subversion
+- zwykłym katalogiem (wgranym i zarządzanym ręcznie, albo generowanym przez jakieś narzędzia zewnętrzne)
+
+**Katalogi będące prawidłowymi kopiami roboczymi można zaktualizować za jednym podejściem**, skryptem `/opt/drivebadger/update.sh` - w przypadku zwykłych katalogów musisz samodzielnie zadbać o ich aktualność.
+
+
+### Gotowe repozytoria
 
 - [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - exclude Windows system files, drivers, OEM and other irrelevant stuff
 - [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - exclude Linux system directories
