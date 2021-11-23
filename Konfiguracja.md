@@ -27,7 +27,7 @@ Każdy taki lokalny katalog `/opt/drivebadger/config/twojanazwa` tak naprawdę m
 
 **Katalogi będące prawidłowymi kopiami roboczymi można zaktualizować za jednym podejściem**, skryptem `/opt/drivebadger/update.sh` (obsługuje on również repozytoria prywatne pod warunkiem, że prawidłowo skonfigurujesz klucze ssh pozwalające na dostęp do nich) - w przypadku zwykłych katalogów musisz samodzielnie zadbać o ich aktualność.
 
-**Jeśli nie jesteś pewien, czy jakiś element konfiguracji może być jawny, lepiej po prostu umieść go w repozytorium prywatnym**.
+**Jeśli nie jesteś pewien, czy jakiś element konfiguracji może być jawny, lepiej dla pewności umieść go w repozytorium prywatnym**.
 
 
 ## Gotowe repozytoria
@@ -56,27 +56,18 @@ Poniższe repozytoria **nie są przeznaczone do bezpośredniego użytku**, ale j
 - [`keys-luks-demo`](https://github.com/drivebadger/keys-luks-demo) - przykładowy plik `luks.keys`
 
 
-## Repozytorium publiczne czy prywatne?
+## Instalacja repozytorium publicznego
 
-Funkcjonariusz i Funkcjonariusz Mobilny obsługują repozytoria prywatne Git. Skrypt `/opt/drivebadger/update.sh` pozwala aktualizować repozytoria zarówno publiczne jak i prywatne za jednym podejściem, pod warunkiem, że prawidłowo skonfigurujesz klucze ssh pozwalające na dostęp do tych drugich. Dlatego też, **jeśli nie jesteś pewien, czy jakiś element konfiguracji może być jawny, lepiej po prostu umieść go w repozytorium prywatnym**.
-
-
-
-## Installing
-
-1. Choose, which repositories do you want to use. Each repository can be either cloned directly (as below), or you can fork it, make your changes, and clone your forked version.
-
-2. Clone chosen repositories, by running the following command from your Kali Linux terminal (see [step 2](Installing#second-stage---installing-drive-badger)):
+Do instalacji publicznego repozytorium konfiguracyjnego wystarczy jedno polecenie (wykonane z konsoli jako root na etapie [konfigurowania nowego dysku](https://github.com/drivebadger/drivebadger/wiki/Installing#second-stage---installing-and-configuring-drive-badger)):
 
 `git clone https://github.com/drivebadger/chosen-repository /opt/drivebadger/config/chosen-repository`
 
 
+## Instalacja repozytorium publicznego
 
-## Deploying a private repository
+W przypadku repozytoriów prywatnych procedura jest nieco bardziej skomplikowana:
 
-1. Create a private repository (the below example assumes `yourgithublogin` as your Github login, and `target-yourchosenname` as your private repository name).
-
-2. Create a [deploy key](https://docs.github.com/en/developers/overview/managing-deploy-keys), on each device separately:
+1. Dla każdego repozytorium prywatnego utwórz tzw. [deploy key](https://docs.github.com/en/developers/overview/managing-deploy-keys) - najlepiej osobny dla każdego operatora, któremu chcesz dać dostęp do Funkcjonariusza:
 
 ```
 /opt/drivebadger/internal/git/key.sh targets
