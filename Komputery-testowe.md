@@ -28,7 +28,7 @@ Funkcjonariusz został przetestowany na następującym sprzęcie:
 |  | MSI Leopard GL75 10SCXR | Core i7-10750H |  |
 |  | MSI Omen GL75 9SC | Core i7-9750H | [niektóre porty USB nie pozwalają na rozruch](https://github.com/drivebadger/drivebadger/wiki/Hardware-test-log#msi-omen-gl75-9sc-core-i7-9750h) |
 | convertible | Lenovo IdeaPad MIIX 300-10IBY | Atom Z3735F | |
-| thin client | Asus Eee Box B202 | Atom N270 | [nie działa LUKS](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#problems-with-luks-encryption) |
+| cienki klient | Asus Eee Box B202 | Atom N270 | [nie działa LUKS](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#problems-with-luks-encryption) |
 |  | Dell OptiPlex FX160 | Atom 230 | [nie działa LUKS](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#problems-with-luks-encryption) |
 |  | Fit-PC2 by CompuLab | Atom Z530 | [nie działa LUKS](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#problems-with-luks-encryption), [inne problemy](https://github.com/drivebadger/drivebadger/wiki/Hardware-test-log) |
 |  | HP ThinClient T510 | VIA Eden X2 |  |
@@ -39,10 +39,10 @@ Funkcjonariusz został przetestowany na następującym sprzęcie:
 |  | Dell OptiPlex 7070 | Core i7-9700 |  |
 |  | Dell OptiPlex 9010 | Core i7-3770 |  |
 |  | Mac Mini A1347 | Core i5-3210M |  |
-| entry server | HP Microserver G8 | Celeron G1610T |  |
+| mały serwer | HP Microserver G8 | Celeron G1610T |  |
 |  | HP Microserver G10 | AMD Opteron X3421 APU |  |
 |  | HP Microserver G10+ | Xeon E-2224 |  |
-| server | Dell PowerEdge R710 | Xeon E5504 | LSI MegaRAID SAS 1078; [brak USB 3.0](https://github.com/drivebadger/drivebadger/wiki/Hardware-test-log#dell-poweredge-r710-server-2009-model-xeon-e5504-lsi-megaraid-sas-1078) |
+| serwer | Dell PowerEdge R710 | Xeon E5504 | LSI MegaRAID SAS 1078; [brak USB 3.0](https://github.com/drivebadger/drivebadger/wiki/Hardware-test-log#dell-poweredge-r710-server-2009-model-xeon-e5504-lsi-megaraid-sas-1078) |
 |  | HP ProLiant ML110 G7 | Xeon E3 | HP Smart Array P410 RAID |
 |  | Supermicro X9SCL | Xeon E3-1220 V2 | |
 
