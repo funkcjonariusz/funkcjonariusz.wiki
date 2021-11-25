@@ -79,7 +79,7 @@ Takie podejście pozwala lepiej przygotować się na sytuacje awaryjne - zależn
 
 ## Klucze nieprzypisane
 
-Klucze takie są konfigurowane poprzez mechanizm [repozytoriów konfiguracyjnych](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories), w postaci plików `/opt/drivebadger/config/keys-*/*.keys`, a dokładniej plików o nazwach:
+Klucze takie są konfigurowane poprzez mechanizm [repozytoriów konfiguracyjnych](Konfiguracja), w postaci plików `/opt/drivebadger/config/keys-*/*.keys`, a dokładniej plików o nazwach:
 
 - `bitlocker.keys` dla [Bitlockera](Szyfrowanie-dyskow-(Bitlocker))
 - `veracrypt.keys` dla [VeraCrypta](Szyfrowanie-dyskow-(VeraCrypt))
@@ -136,6 +136,6 @@ veracrypt       | 8                       | 142                  | 8      | 150 
 ```
 
 Jak widać z powyższej tabeli:
-- skonfigurowane [za pomocą repozytoriów](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) są 1644 klucze Bitlocker, 150 kluczy VeraCrypt i 22 klucze LUKS
+- skonfigurowane [za pomocą repozytoriów](Konfiguracja) są 1644 klucze Bitlocker, 150 kluczy VeraCrypt i 22 klucze LUKS
 - spośród nich, 8 kluczy VeraCrypt i 1 klucz Bitlocker, zostały wcześniej dopasowane do dysków
 - dodatkowo został wgrany 1 klucz Apple FileVault powiązany z dyskiem twardym (dodany ręcznie od razu z powiązaniem)
