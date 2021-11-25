@@ -1,6 +1,6 @@
 ## 1. Zbyt stary sprzęt
 
-Komputer tak stary, że jego BIOS jeszcze nie wspiera [rozruchu](https://github.com/drivebadger/drivebadger/wiki/Understanding-the-boot-process) z urządzeń USB.
+Komputer tak stary, że jego BIOS jeszcze nie wspiera [rozruchu](Proces-rozruchu-komputera) z urządzeń USB.
 
 Przykład: Sony Vaio PCG-7V1M / VGN-FE48M (Core 2 T5500).
 
