@@ -91,7 +91,7 @@ Funkcjonariusz został napisany w Unix Shellu, możliwie wysokopoziomowo, stawia
 - skanowana pod kątem pasującego klucza i [deszyfrowana](Szyfrowanie-dyskow) (jeśli klucz został znaleziony i oczywiście jeśli w ogóle była zaszyfrowana)
 - montowana
 - [przetwarzana przez kolejne hooki](Hooki)
-- eksfiltrowana (dane są kopiowane programem `rsync` z zestawem [reguł wykluczających](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories))
+- eksfiltrowana (dane są kopiowane programem `rsync` z zestawem [reguł wykluczających](Konfiguracja))
 
 4. Po przetworzeniu wszystkich partycji z UUID, skrypt szuka partycji nie posiadających UUID:
 
@@ -122,7 +122,7 @@ W przypadku większych ataków (np. na firmy z setkami lub więcej komputerów),
 
 1. Obsługa więcej niż jednego komputera jednocześnie (jeśli np. mamy kilka komputerów w jednym pokoju i możemy się pomiędzy nimi bardzo szybko przemieszczać).
 
-2. Implementacja własnych, dodatkowych zestawów [reguł wykluczających](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) - np. jeśli celem jest firma, w której na 300 komputerach spodziewasz się programu AutoCAD 2013, nie ma sensu go kopiować z każdego komputera. Zaoszczędzisz sporo czasu i miejsca na dyskach, dodając regułę wykluczającą `Program Files/Autodesk/AutoCAD 2013`.
+2. Implementacja własnych, dodatkowych zestawów [reguł wykluczających](Konfiguracja) - np. jeśli celem jest firma, w której na 300 komputerach spodziewasz się programu AutoCAD 2013, nie ma sensu go kopiować z każdego komputera. Zaoszczędzisz sporo czasu i miejsca na dyskach, dodając regułę wykluczającą `Program Files/Autodesk/AutoCAD 2013`.
 
 3. Skrócenie list kluczy szyfrujących do przeszukania:
 
