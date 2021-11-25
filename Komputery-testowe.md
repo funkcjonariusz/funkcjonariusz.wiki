@@ -34,7 +34,7 @@ Funkcjonariusz został przetestowany na następującym sprzęcie:
 |  | HP ThinClient T510 | VIA Eden X2 |  |
 |  | HP ThinClient T5740 | Atom N280 | firmware "T5000 series", [nie działa LUKS](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#problems-with-luks-encryption) |
 |  | HP ThinClient T5740e | Atom N280 |  |
-| desktop computer | Dell OptiPlex 780 | Core 2 Duo E8400 |  |
+| desktop | Dell OptiPlex 780 | Core 2 Duo E8400 |  |
 |  | Dell OptiPlex 7010 | Core i3-3220 |  |
 |  | Dell OptiPlex 7070 | Core i7-9700 |  |
 |  | Dell OptiPlex 9010 | Core i7-3770 |  |
