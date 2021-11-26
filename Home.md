@@ -22,7 +22,7 @@ To Wiki jest częścią projektu [Funkcjonariusz](https://funkcjonariusz.com/), 
 - pen drive'ów
 - dysków zewnętrznych USB
 - dysków wyjętych z innego komputera (np. z [fizycznie uszkodzonymi lub odciętymi portami USB](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(damaged-USB-ports))), podłączonych przez mostek USB
-- w tym [dysków zaszyfrowanych](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow) przy użyciu [Bitlockera](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(Bitlocker)), [LUKS](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(LUKS)), [VeraCrypt](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(VeraCrypt)), czy [Apple FileVault](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(FileVault))
+- w tym [dysków zaszyfrowanych](Szyfrowanie-dyskow) przy użyciu [Bitlockera](Szyfrowanie-dyskow-(Bitlocker)), [LUKS](Szyfrowanie-dyskow-(LUKS)), [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)), czy [Apple FileVault](Szyfrowanie-dyskow-(FileVault))
 
 
 # Funkcjonariusz vs Drive Badger
