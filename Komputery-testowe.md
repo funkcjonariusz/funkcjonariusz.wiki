@@ -50,4 +50,4 @@ Większość sprzętu z powyższej listy to nasz własny sprzęt, zakupiony z pr
 
 Niektóre komputery należały do klientów naszej firmy i [zostały jednorazowo przetestowane](https://github.com/drivebadger/drivebadger/wiki/Hardware-test-log) pod kątem kompatybilności z [Kali Linuxem](Kali-Linux) w ramach realizacji usług.
 
-Jeśli szukasz listy kompatybilnych systemów operacyjnych, zajrzyj na [tą stronę](Testowane-systemy-operacyjne).
+Jeśli szukasz listy kompatybilnych systemów operacyjnych, zajrzyj na [tą stronę](Wspierane-systemy-operacyjne).
