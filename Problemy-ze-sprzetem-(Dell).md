@@ -31,25 +31,24 @@ Niektóre wersje serwerów Dell PowerEdge z wczesną wersją [UEFI](https://en.w
 W przypadku sprzętu Della, problem też dotyczy głównie komputerów stacjonarnym z układami graficznymi Radeon, w kombinacji z niektórymi typami monitorów. Zobacz [opis tego problemu](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#kali-linux-shows-black-screen-instead-of-booting).
 
 
-## Kali Linux shows black frame on top of boot menu, and hangs during boot
+## Kali Linux pokazuje czarną ramkę na tle menu rozruchowego i się zawiesza
 
 <img src="https://preview.redd.it/nm8ciwu9no941.jpg?width=1024&auto=webp&s=a2de8fab9538a7810f9d9f507242505fcb7db571" width="550">
 
-This error is very commonly confused with the previous one. In this scenario, boot menu is properly displayed - user can even switch between standard view and boot details for each menu entry. However right after trying to boot anything, computer hangs with black frame.
+Ten błąd jest bardzo często mylony z poprzednim. W tym przypadku, niebieskie menu rozruchowe zostało poprawnie wyświetlone po starcie komputera, a użytkownik może za pomocą kursorów zmieniać aktywną pozycję. Jednak w momencie gdy spróbuje którąkolwiek pozycję faktycznie uruchomić, komputer zawiesza się.
 
-It happens exclusively on 64-bit Dell hardware that supports UEFI.
+Problem występuje tylko na modelach z UEFI i 64-bitowym procesorem.
 
-**Solutions:**
+**Rozwiązania:**
 
-- always have both versions of Drive Badger: 32-bit and 64-bit
-- try to enable Legacy boot mode in UEFI configuration (disabling Secure Boot)
-- try to combine various boot modes with both 32/64-bit modes - for some hardware models it really helps
+- przygotowując się do ataku, wyposaż się w co najmniej 2 dyski z Funkcjonariuszem: wersję 32-bitową i 64-bitową
+- spróbuj w konfiguracji UEFI wyłączyć Secure Boot i przełączyć się na tryb Legacy (sprawdź go na obu wersjach)
 
-Don't forget to restore previous settings after finishing exfiltration.
+Pamiętaj, aby po zakończeniu eksfiltracji przywrócić na komputerze poprzednie ustawienia UEFI.
 
 
-## Kingston DataTraveler G3/G4 pen drives are not recognized in boot stage by Dell PowerEdge servers
+## Pen drive'y Kingston DataTraveler G3/G4 nie pozwalają na rozruch systemu na serwerze Dell PowerEdge
 
-Some Dell PowerEdge servers (at least T- and R- series) don't recognize Kingston DataTraveler G3/G4 pen drives properly - and can't boot from them, even in USB 2.0 mode.
+Niektóre modele serwerów Dell PowerEdge (co najmniej linie T- i R-) nie rozpoznają pen drive'ów Kingston DataTraveler G3/G4 i nie pozwalają na rozruch z nich systemu, nawet w trybie USB 2.0.
 
-**Solution:** consider using the [recommended USB drives](Polecany-sprzet) (or better, external SSD drives, which have much better write performance).
+**Rozwiązanie:** zamiast nich użyj któregoś z [polecanych modeli](Polecany-sprzet) (przy okazji rozważ zmianę pen drive'a na dużo wydajniejszy dysk zewnętrzny USB).
