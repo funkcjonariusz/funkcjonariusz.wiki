@@ -1,13 +1,11 @@
-## Overview
+Ta strona opisuje typowe problemy związane z uruchomieniem procesu eksfiltracji danych, dotyczące sprzętu więcej niż jednej marki.
 
-This page describes lists some hardware-related problems, that affect more than 1 brand.
-
-Some of these problems affect [Dell](Problemy-ze-sprzetem-(Dell)) hardware, but not only - if you have problem particularly with Dell, go through this page and the linked one.
+Jeśli masz problem i nie możesz znaleźć tu jego opisu, przejrzyj też strony dotyczące sprzętu [Apple](Problemy-ze-sprzetem-(Apple)), [Dell](Problemy-ze-sprzetem-(Dell)), HP (w tym serwerów HP ProLiant lub laptopów HP Compaq), Lenovo, czy MSI.
 
 
-## Problems with LUKS encryption
+## Problemy z szyfrowaniem LUKS
 
-These hardware models don't work with LUKS-encrypted Kali Linux persistent partitions ([see details](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance)):
+Niektóre (najczęściej stare, 32-bitowe, z 1 GB RAM lub mniej) komputery nie obsługują [szyfrowania LUKS](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance), m.in.:
 
 - Acer Aspire One D270
 - Asus Eee Box B202
@@ -15,7 +13,7 @@ These hardware models don't work with LUKS-encrypted Kali Linux persistent parti
 - Fit-PC2 by CompuLab
 - HP ThinClient T5740 (affects only older firmware "T5000 series")
 
-**Solution:** use a separate Drive Badger USB drive, with unencrypted persistent partition (32-bit version only, since all these models are 32-bit). Don't forget to read [Emergency procedure](Procedura-awaryjna) for your own safety.
+**Rozwiązanie:** takie komputery musisz obsłużyć osobnym dyskiem USB, z nieszyfrowaną partycją z danymi (wystarczy tylko jeden, z wersją 32-bitową). Nie zapomnij zapoznać się z [procedurą awaryjną](Procedura-awaryjna), aby zrozumieć potencjalne konsekwencje braku szyfrowania. **Wszędzie tam, gdzie to tylko możliwe, używaj wersji szyfrowanej.**
 
 
 ## Problems with booting from USB 3.0 port
