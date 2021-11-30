@@ -1,6 +1,6 @@
 Ta strona opisuje typowe problemy związane z uruchomieniem procesu eksfiltracji danych, dotyczące tylko sprzętu Dell (głównie laptopów i serwerów).
 
-Jeśli masz problem i nie możesz znaleźć tu jego opisu, zajrzyj też do [tego artykułu](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)) (opisuje on problemy uniwersalne, które występują **również** na sprzęcie Dell).
+Jeśli masz problem i nie możesz znaleźć tu jego opisu, zajrzyj też do [tego artykułu](Problemy-ze-sprzetem-(uniwersalne)) (opisuje on problemy uniwersalne, które występują **również** na sprzęcie Dell).
 
 
 ## Dell OptiPlex USFF nie uruchamia się
