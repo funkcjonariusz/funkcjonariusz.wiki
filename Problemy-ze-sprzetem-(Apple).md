@@ -7,7 +7,7 @@ Dokładna procedura [rozruchu](Proces-rozruchu-komputera) sprzętu Apple różni
 
 Szczegółową instrukcję znajdziesz pod [tym adresem](https://support.apple.com/pl-pl/guide/mac-help/mchlp1034/mac).
 
-Gdy już wejdziesz do menu rozruchowego, powinieneś zobaczyć coś podobnego, jak na poniższym ekranie (styl grafiki jest nieco różny w różnych wersjach Mac OS):
+Gdy już wejdziesz do menu rozruchowego, powinieneś zobaczyć coś podobnego, jak na poniższym ekranie (styl grafiki różni się nieco pomiędzy wersjami Mac OS):
 
 <img src="https://www.kali.org/docs/installation/hard-disk-install-on-mac/boot-mac-usb-efi.png" width="600">
 
