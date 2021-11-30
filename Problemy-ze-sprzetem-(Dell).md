@@ -19,7 +19,7 @@ Niektóre modele komputerów Dell OptiPlex w obudowach USFF (tych najmniejszych,
 
 ## Problemy z 32-bitową wersją Kali Linux
 
-Niektóre wersje serwerów Dell PowerEdge z wczesną wersją [UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface) (modele z 2013 i wcześniejsze) nie działają prawidłowo 32-bitowej wersji Kali Linuxa.
+Niektóre wersje serwerów Dell PowerEdge z wczesną wersją [UEFI](https://pl.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface) (modele z 2013 i wcześniejsze) nie działają prawidłowo 32-bitowej wersji Kali Linuxa.
 
 **Rozwiązanie:** przygotowując się do ataku, wyposaż się w co najmniej 2 dyski z Funkcjonariuszem: wersję 32-bitową i 64-bitową.
 
