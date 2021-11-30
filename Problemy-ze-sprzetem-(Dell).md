@@ -1,34 +1,34 @@
-## Overview
+Ta strona opisuje typowe problemy związane z uruchomieniem procesu eksfiltracji danych, dotyczące tylko sprzętu Dell (głównie laptopów i serwerów).
 
-This page describes lists common problems related to Dell hardware (mostly laptops and servers). Note that some problems affecting **also** Dell are more universal, and listed on [this page](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)).
-
-
-## Dell OptiPlex USFF is not booting
-
-Some Dell OptiPlex models in USFF cases (mainly with Core 2 Duo CPU, eg. OptiPlex 780 USFF, possibly also others) have problems with recognizing drives in pre-boot stage, when USB ports are overloaded. In effect, such computer seems to freeze just before detecting drive(s) and booting - problem repeats until some USB devices are disconnected.
-
-**Solutions:**
-
-- avoid connecting unneeded USB devices to USFF models (especially power-only devices eg. LED lamps, fans, phone charge cables etc., that can be connected to external USB charger)
-- use USB hubs with external power
-- avoid using USB ports on front panel - these are much more sensitive to overload than ports in the back
-- if all above solutions are not enough, then:
-    - during each boot, disconnect everything except drives required to boot desired OS (eg. keyboard and mouse), and connect them again once you see that Windows is booting
-    - consider replacing capacitors in power section of your motherboard (or replacing the whole machine with something newer and much more power-efficient)
+Jeśli masz problem i nie możesz znaleźć tu jego opisu, zajrzyj też do [tego artykułu](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)) (opisuje on problemy uniwersalne, które występują **również** na sprzęcie Dell).
 
 
-## Problems with 32-bit Kali Linux
+## Dell OptiPlex USFF nie uruchamia się
 
-Some early-[UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface) (2013 and older) Dell PowerEdge servers don't work properly with 32-bit version of Kali Linux.
+Niektóre modele komputerów Dell OptiPlex w obudowach USFF (tych najmniejszych, z zewnętrznym zasilaczem; głównie dotyczy to modeli z procesorami Core 2 Duo, np. OptiPlex 780 USFF) mają problem z prawidłowym rozpoznaniem napędów w fazie uruchamiania BIOS, jeśli porty USB są zbyt mocno obciążone zasilaniem podłączonych urządzeń. W efekcie komputer zawiesza się tuż przed uruchomieniem dysków twardych i rozruchem. Problem przestaje występować po odłączeniu nadmiarowych urządzeń USB.
 
-**Solution:** always have both versions of Drive Badger: 32-bit and 64-bit.
+**Możliwe rozwiązania:**
+
+- unikaj podłączania do modeli USFF niepotrzebnych urządzeń USB nie posiadających własnego zasilania (np. lampki, wentylatory, ładowanie power banków i telefonów itp.)
+- używaj hubów USB z własnym zasilaniem
+- jeśli już musisz coś podłączyć, używaj złącz z tyłu obudowy (te z przodu zdają się być bardziej wrażliwe)
+- jeśli powyższe rozwiązania nie wystarczą:
+    - przejściowo, przy każdym rozruchu odłączaj wszystkie urządzenia (włącznie z klawiaturą) i podłączaj je ponownie, gdy już system zdoła wystartować
+    - docelowo, zanieś ten komputer do serwisu celem wymiany kondensatorów na płycie głównej (a najlepiej rozważ wymianę całej maszyny na nowszą i o wiele wydajniejszą, bo ten problem pojawia się najczęściej po wieloletnim przebiegu)
 
 
-## Kali Linux shows black screen instead of booting
+## Problemy z 32-bitową wersją Kali Linux
 
-**The whole screen is black** and there is no blue boot menu (unlike on the below picture).
+Niektóre wersje serwerów Dell PowerEdge z wczesną wersją [UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface) (modele z 2013 i wcześniejsze) nie działają prawidłowo 32-bitowej wersji Kali Linuxa.
 
-As for Dell, it affects mostly desktops with Radeon cards, and probably not fully compatible monitors. See [this problem description](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#kali-linux-shows-black-screen-instead-of-booting).
+**Rozwiązanie:** przygotowując się do ataku, wyposaż się w co najmniej 2 dyski z Funkcjonariuszem: wersję 32-bitową i 64-bitową.
+
+
+## Kali Linux pokazuje czarny ekran i się zawiesza
+
+**Cały ekran jest czarny** i w ogóle nie pokazuje się niebieskie menu takie jak pokazane niżej.
+
+W przypadku sprzętu Della, problem też dotyczy głównie komputerów stacjonarnym z układami graficznymi Radeon, w kombinacji z niektórymi typami monitorów. Zobacz [opis tego problemu](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#kali-linux-shows-black-screen-instead-of-booting).
 
 
 ## Kali Linux shows black frame on top of boot menu, and hangs during boot
