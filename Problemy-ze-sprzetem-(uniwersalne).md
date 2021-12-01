@@ -47,20 +47,22 @@ Działanie funkcji automatycznego wyłączenia lub restartu komputera opiera si�
 
 ## Kali Linux pokazuje czarny ekran i się zawiesza
 
-This is a very common problem, affecting computers with certain graphics cards: **the whole screen is black** and there is no blue boot menu.
+To dość częsty problem, występujący na niektórych modelach kart graficznych: **cały ekran jest czarny**, w ogóle nie jest wyświetlane niebieskie menu rozruchowe.
 
-**Solution** is hardware-specific:
+**Rozwiązanie** jest zależne od sprzętu:
 
-- try to disable graphics accelerator card in BIOS settings, switching to integrated graphics card
-- try to manipulate available graphics modes available in BIOS
-- try to enable Intel VT in BIOS (on some Asus/Gigabyte motherboards)
-- if this happens on VirtualBox, check if the VM settings are compatible with Kali (it simply re-add it using settings for Ubuntu)
-- check if Ctrl+Alt+F2 keyboard combination works on black screen
+- sprawdź czy komputer reaguje na wciśnięcie kombinacji klawiszy Ctrl+Alt+F2
+- spróbuj wyłączyć w ustawieniach BIOS zewnętrzną kartę graficzną, przełączając się na grafikę zintegrowaną na płycie głównej
+- spróbuj pomanipulować ustawieniami (tryby graficzne, rozdzielczości, częstotliwości odświeżania itp.) tej karty graficznej w BIOS (to często wystarcza)
+- spróbuj włączyć Intel VT w ustawieniach BIOS (na niektórych płytach głównych Asus i Gigabyte to pomaga)
+- jeśli problem dotyczy VirtualBoxa, sprawdź ustawienia maszyny wirtualnej, czy są kompatybilne z Debianem/Ubuntu (możesz np. dodać nową maszynę wirtualną, wybierając dla niej typ systemu Debian lub Ubuntu, a następnie porównać jej ustawienia z tymi problematycznymi)
 
-Don't forget to restore previous settings after finishing exfiltration.
+Pamiętaj, aby po zakończeniu eksfiltracji przywrócić poprzednie ustawienia.
 
 
-## My LUKS password doesn't work, but I'm 100% sure it's valid
+## Moje hasło LUKS nie działa, a jestem na 100% pewny, że jest prawidłowe
+
+
 
 There are 3 common reasons for that:
 - password stopped working at some later point? keyboard layout set in OS doesn't match physical keys layout
