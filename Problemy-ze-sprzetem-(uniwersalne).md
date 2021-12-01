@@ -66,14 +66,14 @@ Pamiętaj, aby po zakończeniu eksfiltracji przywrócić poprzednie ustawienia.
 Trzy najczęstsze przyczyny tego błędu to:
 - jeśli hasło przestało działać w pewnym momencie - sprawdź czy układ klawiatury skonfigurowany w systemie operacyjnym pokrywa się z fizycznym układem klawiszy
 - w przypadku klawiatur narodowych, zawierających dodatkowe klawisze: fizyczny układ klawiszy nie pasuje do skonfigurowanego układu klawiatury (jeśli etykiety na klawiszach są przyklejane, zweryfikuj czy prawidłowo)
-- w przypadku klawiatur w laptopach: sprawdź czy nie jest włączony tryb "function" - jeśli tak, spróbuj go wyłączyć w ustawieniach UEFI, albo wpisywać hasło z wciśniętym klawiszem "function" lub "fn" (najczęściej znajduje się na lewo od spacji)
+- w przypadku klawiatur w laptopach: sprawdź czy nie jest włączony tryb "function"
 
 Przykładowa klawiatura z niemieckim układem klawiszy:
 
 <img src="https://i.imgur.com/LVl2h7D.jpg" width="450">
 
 **Rozwiązania:**
-- check if replacing "Z" and "Y" is enough - it's the most common difference between various keyboard layouts
-- replace the current keyboard with standard 101-keys PC USB keyboard
-- change your keyboard settings at OS level - use standard US keyboard layout
-- on laptops, try to look closer on key descriptions for alternate meanings, and try to enter these keys while holding "function" key (often located between left CTRL and left ALT)
+- sprawdź czy zamiana liter "Z" i "Y" rozwiązuje problem - w wielu układach klawiatury te litery są zamienione
+- spróbuj wymienić obecnie używaną klawiaturę na standardową 101-klawiszową klawiaturę PC USB
+- spróbuj zmienić ustawienia klawiatury w systemie operacyjnym - użyj standardowego układu klawiszy US
+- na laptopach, spróbuj wyłączyć tryb "function" w ustawieniach UEFI, albo wpisywać hasło z wciśniętym klawiszem "function" lub "fn" (najczęściej znajduje się na lewo od spacji)
