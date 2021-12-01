@@ -1,4 +1,4 @@
-Computers with physically damaged all USB ports are rare - however they still exist in the real world. The below guide should help you choose proper cables, that could help you with such computer.https://github.com/funkcjonariusz/funkcjonariusz/wiki/_new
+Computers with physically damaged all USB ports are rare - however they still exist in the real world. The below guide should help you choose proper cables, that could help you with such computer.
 
 But let's start from the simplest case.
 
