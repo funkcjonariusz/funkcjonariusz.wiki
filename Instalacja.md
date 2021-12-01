@@ -47,12 +47,13 @@ git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external
 (dlaczego [Drive Badger](https://github.com/funkcjonariusz/projekt/wiki/Pytania#funkcjonariusz-vs-drive-badger)?)
 
 
-2. Now you need to clone all chosen [configuration repositories](Konfiguracja) and [hook repositories](Hooki) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
+2. Powyższe 3 repozytoria to wersja minimum - wystarczająca, aby uruchomić proces eksfiltracji danych, ale nie będzie on działał optymalnie. Do powyższego zestawu musisz jeszcze dorzucić [repozytoria konfiguracyjne](Konfiguracja) i [hooki](Hooki) - klonując je do katalogów odpowiednio `/opt/drivebadger/config` i `/opt/drivebadger/hooks`:
 
-- this includes also your own (or 3rd party) repositories outside [github.com/drivebadger namespace](https://github.com/drivebadger)
-- for Github private repositories, see scripts inside `/opt/drivebadger/internal/git` directory - you can use them to setup deployment keys, to update everything using `/opt/drivebadger/update.sh` script next time
-- you can also use SVN repositories
-- you can also manually create subdirectories there
+- to dotyczy również Twoich dodatkowych repozytoriów (spoza przestrzeni nazw [github.com/drivebadger](https://github.com/drivebadger)
+- możesz używać również repozytoriów prywatnych - [tutaj](Konfiguracja#instalacja-repozytorium-prywatnego) masz instrukcję ich instalacji i późniejszej aktualizacji
+- możesz też używać repozytoriów SVN - skrypt `/opt/drivebadger/update.sh` również je rozpoznaje i aktualizuje
+- możesz też ręcznie (albo własnymi skryptami) tworzyć podkatalogi wewnątrz `/opt/drivebadger/config` i `/opt/drivebadger/hooks` - jesteś wówczas odpowiedzialny za zarządzanie zawartością tych podkatalogów
+
 
 3. Make sure that you cloned everything that you want to use (see our below script as checklist). So far, you can safely reboot Kali Linux, how many times you need.
 
