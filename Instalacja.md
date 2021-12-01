@@ -5,11 +5,11 @@
 - 32-bit version - this version can be run on both 32-bit, and most 64-bit computers, so it is more universal (however since 2020, with each month there are more and more new UEFI-based computers and servers, that can't boot 32-bit images - eg. Dell PowerEdge T-series models made at least since 2020)
 - 64-bit version - this version will run on any 64-bit computer or server, including the newest ones, but won't run on 32-bit hardware at all
 
-2. Write the downloaded image to your chosen USB device (at least 8GB required just for testing, but 240GB-2TB [recommended](Recommended-hardware) for "production" usage):
+2. Write the downloaded image to your chosen USB device (at least 8GB required just for testing, but 240GB-2TB [recommended](Polecany-sprzet) for "production" usage):
 
 `dd if=kali-linux-2021.1-live-amd64.iso of=/dev/sdb status=progress`
 
-3. Create the third partition on that USB device (preferably [LUKS-encrypted](LUKS-performance)):
+3. Create the third partition on that USB device (preferably [LUKS-encrypted](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance)):
 
 - if you use Windows, boot into Kali Linux
 - if you use Linux, you can do it straight from your computer
@@ -29,14 +29,14 @@ git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
 git clone https://github.com/drivebadger/compat /opt/drivebadger/external/compat
 ```
 
-2. Now you need to clone all chosen [configuration repositories](Configuration-repositories) and [hook repositories](Hook-repositories) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
+2. Now you need to clone all chosen [configuration repositories](Konfiguracja) and [hook repositories](Hooki) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
 
 - this includes also your own (or 3rd party) repositories outside [github.com/drivebadger namespace](https://github.com/drivebadger)
 - for Github private repositories, see scripts inside `/opt/drivebadger/internal/git` directory - you can use them to setup deployment keys, to update everything using `/opt/drivebadger/update.sh` script next time
 - you can also use SVN repositories
 - you can also manually create subdirectories there
 
-3. Make sure that you cloned everything that you want to use (see our [reference install script](Install-script) as checklist). So far, you can safely reboot Kali Linux, how many times you need.
+3. Make sure that you cloned everything that you want to use (see our below script as checklist). So far, you can safely reboot Kali Linux, how many times you need.
 
 4. Open the terminal, execute `sudo su -` to become root, and execute:
 
