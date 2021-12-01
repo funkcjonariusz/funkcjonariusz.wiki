@@ -35,17 +35,17 @@ Działanie funkcji automatycznego wyłączenia lub restartu komputera opiera si�
 
 - system operacyjny nie ma zainstalowanych odpowiednich sterowników (bo najczęściej jest zbyt stary i jeszcze "nie zna" konkretnego sprzętu)
 - system operacyjny działa w trybie awaryjnym, z wyłączoną obsługą ACPI (w przypadku Linuxa jest to tryb "acpi=off", często używany w przypadku problemów ze sterownikiem Noveau na laptopach z podwójnym układem graficznych Nvidia+Intel)
-- Windows Update właśnie instaluje poprawki, które za chwilę będą wymagać restartu komputera - a nie było restartu od momentu ostatniej aktualiacji sterowników Intela do płyty głównej (Intel Chipset Software and Drivers)
+- Windows Update właśnie instaluje poprawki, które za chwilę będą wymagać restartu komputera - a nie było restartu od momentu ostatniej aktualiacji sterowników Intela do płyty głównej
 - Windows Update zainstalowało właśnie jakąś konkretną poprawkę, która psuje lub wyłącza obsługę ACPI do momentu restartu komputera (dotyczy to głównie bardzo świeżych modeli, dla których producent jest jeszcze w fazie naprawiania błędów)
 
 **Możliwe rozwiązania:**
 
-- if this happens from time to time and mostly after installing updates, you can't do anything else except manually pushing Power button to force hardware shutdown, and again to power on again
-- if this happens each shutdown/reboot, try to reinstall all Intel drivers
-- if reinstalling drivers didn't help, this may be a hardware failure, or conflict with some other driver - you can check it by trying to move the OS drive to a different computer (with different CPU/motherboard, graphics card etc.)
+- jeśli dzieje się tak tylko od czasu do czasu, głównie po instalacji poprawek przez Windows Update, nie jesteś w stanie zrobić nic poza ręcznym wciskaniem przycisku zasilania na obudowie komputera, aby go wyłączyć i włączyć ponownie
+- jeśli dzieje się tak za każdym razem, spróbuj w Windows zainstalować najnowszą wersję sterowników Intel Chipset Software and Drivers
+- jeśli instalacja nowych sterowników nie pomogła, problem może tkwić w nieprawidłowym działaniu samego sprzętu, albo w źle napisanym sterowniku - możesz to zweryfikować przekładając dysk twardy do innego komputera (z inną płytą główną, kartą graficzną itp.)
 
 
-## Kali Linux shows black screen instead of booting
+## Kali Linux pokazuje czarny ekran i się zawiesza
 
 This is a very common problem, affecting computers with certain graphics cards: **the whole screen is black** and there is no blue boot menu.
 
