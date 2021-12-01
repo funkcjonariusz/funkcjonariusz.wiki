@@ -26,7 +26,7 @@ Poniższe modele mają port USB 3.0 bez możliwości rozruchu systemu:
 - HP Microserver G8
 - płyty główne w standardzie Sandy Bridge z kontrolerem USB Asmedia 104x (lub podobnym, np.. [Asus P8H67-M PRO](https://www.komputronik.pl/product/119637/asus-p8h67-m-pro-rev-3-0.html))
 
-**Rozwiązanie:** uruchom system z urządzenia podłączonego do portu USB 2.0. Upewnij się, że Twój dysk obsługuje [tryb UASP](Polecany-sprzet), inaczej transfer danych będzie bardzo powolny.
+**Rozwiązanie:** uruchom system z urządzenia podłączonego do portu USB 2.0. Upewnij się, że Twój dysk obsługuje [protokół UASP](Polecany-sprzet#obs%C5%82uga-protoko%C5%82u-uasp), inaczej transfer danych będzie bardzo powolny.
 
 
 ## My computer freezes just before shutdown/reboot
