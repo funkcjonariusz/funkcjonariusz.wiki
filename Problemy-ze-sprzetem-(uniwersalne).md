@@ -29,16 +29,16 @@ Poniższe modele mają port USB 3.0 bez możliwości rozruchu systemu:
 **Rozwiązanie:** uruchom system z urządzenia podłączonego do portu USB 2.0. Upewnij się, że Twój dysk obsługuje [protokół UASP](Polecany-sprzet#obs%C5%82uga-protoko%C5%82u-uasp), inaczej transfer danych będzie bardzo powolny.
 
 
-## My computer freezes just before shutdown/reboot
+## Komputer zawiesza się tuż przed wyłączeniem/restartem
 
-Automatic hardware shutdown or reboot relies on receiving proper ACPI events from the operating system. This may fail, if:
+Działanie funkcji automatycznego wyłączenia lub restartu komputera opiera się na interfejsie ACPI, otrzymującym odpowiednie sygnały od systemu operacyjnego. Funkcja ta może nie zadziałać, gdy:
 
-- OS don't have proper drivers installed
-- OS runs in ACPI-disabled mode (Linux "acpi=off" - used eg. to avoid problems with Noveau Xorg driver on computers with Nvidia+Intel dual graphics)
-- Windows Update is installing updates that require reboot, and there was no reboot since last Intel drivers update
-- Windows Update has just installed some specific update that breaks ACPI until reboot (this mostly affects very recent hardware - but not always)
+- system operacyjny nie ma zainstalowanych odpowiednich sterowników (bo najczęściej jest zbyt stary i jeszcze "nie zna" konkretnego sprzętu)
+- system operacyjny działa w trybie awaryjnym, z wyłączoną obsługą ACPI (w przypadku Linuxa jest to tryb "acpi=off", często używany w przypadku problemów ze sterownikiem Noveau na laptopach z podwójnym układem graficznych Nvidia+Intel)
+- Windows Update właśnie instaluje poprawki, które za chwilę będą wymagać restartu komputera - a nie było restartu od momentu ostatniej aktualiacji sterowników Intela do płyty głównej (Intel Chipset Software and Drivers)
+- Windows Update zainstalowało właśnie jakąś konkretną poprawkę, która psuje lub wyłącza obsługę ACPI do momentu restartu komputera (dotyczy to głównie bardzo świeżych modeli, dla których producent jest jeszcze w fazie naprawiania błędów)
 
-**Solutions:**
+**Możliwe rozwiązania:**
 
 - if this happens from time to time and mostly after installing updates, you can't do anything else except manually pushing Power button to force hardware shutdown, and again to power on again
 - if this happens each shutdown/reboot, try to reinstall all Intel drivers
