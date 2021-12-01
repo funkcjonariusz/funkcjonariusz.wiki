@@ -89,10 +89,14 @@ git clone https://github.com/drivebadger/exclude-software /opt/drivebadger/confi
 git clone https://github.com/drivebadger/exclude-devel /opt/drivebadger/config/exclude-devel
 git clone https://github.com/drivebadger/exclude-user /opt/drivebadger/config/exclude-user
 git clone https://github.com/drivebadger/exclude-erp /opt/drivebadger/config/exclude-erp
+git clone https://github.com/drivebadger/ignore-known /opt/drivebadger/config/ignore-known
 git clone https://github.com/drivebadger/compat /opt/drivebadger/external/compat
 git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external/ext-veracrypt
 
-# w tym miejscu instalujesz własne, dodatkowe repozytoria
+# w tym miejscu instalujesz własne repozytoria:
+# - z identyfikatorami Twoich partycji; przykład: https://github.com/drivebadger/target-demo
+# - z kluczami szyfrującymi do dysków; przykład: https://github.com/drivebadger/keys-bitlocker-demo
+# - ewentualne hooki, injectory i inne dodatki funkcjonalne
 
 cd /opt/drivebadger/setup/2020.3 && ./install.sh
 ```
