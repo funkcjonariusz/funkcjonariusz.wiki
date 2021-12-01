@@ -55,6 +55,7 @@ To dość częsty problem, występujący na niektórych modelach kart graficznyc
 - spróbuj wyłączyć w ustawieniach BIOS zewnętrzną kartę graficzną, przełączając się na grafikę zintegrowaną na płycie głównej
 - spróbuj pomanipulować ustawieniami (tryby graficzne, rozdzielczości, częstotliwości odświeżania itp.) tej karty graficznej w BIOS (to często wystarcza)
 - spróbuj włączyć Intel VT w ustawieniach BIOS (na niektórych płytach głównych Asus i Gigabyte to pomaga)
+- jeśli masz pod ręką monitor innego typu, z innym złączem, spróbuj się na niego przełączyć (na niektórych komputerach z układem Radeon to pomaga)
 - jeśli problem dotyczy VirtualBoxa, sprawdź ustawienia maszyny wirtualnej, czy są kompatybilne z Debianem/Ubuntu (możesz np. dodać nową maszynę wirtualną, wybierając dla niej typ systemu Debian lub Ubuntu, a następnie porównać jej ustawienia z tymi problematycznymi)
 
 Pamiętaj, aby po zakończeniu eksfiltracji przywrócić poprzednie ustawienia.
@@ -62,18 +63,16 @@ Pamiętaj, aby po zakończeniu eksfiltracji przywrócić poprzednie ustawienia.
 
 ## Moje hasło LUKS nie działa, a jestem na 100% pewny, że jest prawidłowe
 
+Trzy najczęstsze przyczyny tego błędu to:
+- jeśli hasło przestało działać w pewnym momencie - sprawdź czy układ klawiatury skonfigurowany w systemie operacyjnym pokrywa się z fizycznym układem klawiszy
+- w przypadku klawiatur narodowych, zawierających dodatkowe klawisze: fizyczny układ klawiszy nie pasuje do skonfigurowanego układu klawiatury (jeśli etykiety na klawiszach są przyklejane, zweryfikuj czy prawidłowo)
+- w przypadku klawiatur w laptopach: sprawdź czy nie jest włączony tryb "function" - jeśli tak, spróbuj go wyłączyć w ustawieniach UEFI, albo wpisywać hasło z wciśniętym klawiszem "function" lub "fn" (najczęściej znajduje się na lewo od spacji)
 
-
-There are 3 common reasons for that:
-- password stopped working at some later point? keyboard layout set in OS doesn't match physical keys layout
-- for country-specific keyboards with additional keys: physical keys layout doesn't match the generic keyboard layout
-- for laptops: "function" mode is enabled
-
-Example keyboard with german physical keys layout:
+Przykładowa klawiatura z niemieckim układem klawiszy:
 
 <img src="https://i.imgur.com/LVl2h7D.jpg" width="450">
 
-**Solutions:**
+**Rozwiązania:**
 - check if replacing "Z" and "Y" is enough - it's the most common difference between various keyboard layouts
 - replace the current keyboard with standard 101-keys PC USB keyboard
 - change your keyboard settings at OS level - use standard US keyboard layout
