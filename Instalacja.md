@@ -32,7 +32,7 @@ Warto zmodyfikować domyślne parametry programu `cryptsetup` tak, aby uniemożl
 
 `cryptsetup --cipher aes-xts-plain64 --key-size 512 --hash sha512 --iter-time 5000 --debug --verify-passphrase luksFormat /dev/sdb3`
 
-### Faza 3: instalacja Funkcjonariusza
+# Faza 3: instalacja Funkcjonariusza
 
 1. Uruchom komputer z nowo przygotowanego dysku w trybie "persistent" lub "encrypted persistent". Upewnij się, że masz połączenie z Internetem (podłącz kabel lub skonfiguruj sieć Wi-fi), po czym otwórz terminal tekstowy i wykonaj `sudo su -` aby przełączyć się na roota. Będąc już rootem, wykonaj kolejno:
 
@@ -41,6 +41,7 @@ apt update
 apt install git
 git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
 git clone https://github.com/drivebadger/compat /opt/drivebadger/external/compat
+git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external/ext-veracrypt
 ```
 
 (dlaczego [Drive Badger](https://github.com/funkcjonariusz/projekt/wiki/Pytania#funkcjonariusz-vs-drive-badger)?)
