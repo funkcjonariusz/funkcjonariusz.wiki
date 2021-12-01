@@ -5,7 +5,7 @@ Jeśli masz problem i nie możesz znaleźć tu jego opisu, przejrzyj też strony
 
 ## Problemy z szyfrowaniem LUKS
 
-Niektóre (najczęściej stare, 32-bitowe, z 1 GB RAM lub mniej) komputery nie obsługują [szyfrowania LUKS](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance), m.in.:
+Niektóre (głównie stare, 32-bitowe, z 1 GB RAM lub mniej) komputery nie obsługują [szyfrowania LUKS](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance), m.in.:
 
 - Acer Aspire One D270
 - Asus Eee Box B202
@@ -16,17 +16,17 @@ Niektóre (najczęściej stare, 32-bitowe, z 1 GB RAM lub mniej) komputery nie o
 **Rozwiązanie:** takie komputery musisz obsłużyć osobnym dyskiem USB, z nieszyfrowaną partycją z danymi (wystarczy tylko jeden, z wersją 32-bitową). Nie zapomnij zapoznać się z [procedurą awaryjną](Procedura-awaryjna), aby zrozumieć potencjalne konsekwencje braku szyfrowania. **Wszędzie tam, gdzie to tylko możliwe, używaj wersji szyfrowanej.**
 
 
-## Problems with booting from USB 3.0 port
+## Problemy z rozruchem z portu USB 3.0
 
-These models have USB 3.0 ports, but without booting functionality:
+Poniższe modele mają port USB 3.0 bez możliwości rozruchu systemu:
 
 - Acer Aspire ES1-131
-- Dell PowerEdge T-series, eg. T310 (depending on firmware version)
-- Dell PowerEdge R-series made at least before 2012, eg. R710
+- Dell PowerEdge T-series, np. T310 (zależnie od wersji UEFI)
+- Dell PowerEdge R-series, modele sprzed 2012, np. R710
 - HP Microserver G8
-- Sandy Bridge motherboards with Asmedia 104x USB controllers (or similar, eg. [Asus P8H67-M PRO](https://www.komputronik.pl/product/119637/asus-p8h67-m-pro-rev-3-0.html))
+- płyty główne w standardzie Sandy Bridge z kontrolerem USB Asmedia 104x (lub podobnym, np.. [Asus P8H67-M PRO](https://www.komputronik.pl/product/119637/asus-p8h67-m-pro-rev-3-0.html))
 
-**Solution:** boot Drive Badger from USB 2.0 port. Make sure that you use [UASP-enabled USB device](Polecany-sprzet), otherwise data transfer will be very slow.
+**Rozwiązanie:** uruchom system z urządzenia podłączonego do portu USB 2.0. Upewnij się, że Twój dysk obsługuje [tryb UASP](Polecany-sprzet), inaczej transfer danych będzie bardzo powolny.
 
 
 ## My computer freezes just before shutdown/reboot
