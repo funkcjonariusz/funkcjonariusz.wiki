@@ -46,41 +46,35 @@ git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external
 
 (dlaczego [Drive Badger](https://github.com/funkcjonariusz/projekt/wiki/Pytania#funkcjonariusz-vs-drive-badger)?)
 
-
-2. Powyższe 3 repozytoria to wersja minimum - wystarczająca, aby uruchomić proces eksfiltracji danych, ale nie będzie on działał optymalnie. Do powyższego zestawu musisz jeszcze dorzucić [repozytoria konfiguracyjne](Konfiguracja) i [hooki](Hooki) - klonując je do katalogów odpowiednio `/opt/drivebadger/config` i `/opt/drivebadger/hooks`:
+2. Powyższe 3 repozytoria to wersja minimum - wystarczająca, aby uruchomić proces eksfiltracji danych, ale nie będzie on działał optymalnie. Do powyższego zestawu musisz jeszcze dorzucić wybrane [repozytoria konfiguracyjne](Konfiguracja) i [hooki](Hooki) - klonując je do katalogów odpowiednio `/opt/drivebadger/config` i `/opt/drivebadger/hooks`:
 
 - to dotyczy również Twoich dodatkowych repozytoriów (spoza przestrzeni nazw [github.com/drivebadger](https://github.com/drivebadger)
 - możesz używać również repozytoriów prywatnych - [tutaj](Konfiguracja#instalacja-repozytorium-prywatnego) masz instrukcję ich instalacji i późniejszej aktualizacji
 - możesz też używać repozytoriów SVN - skrypt `/opt/drivebadger/update.sh` również je rozpoznaje i aktualizuje
 - możesz też ręcznie (albo własnymi skryptami) tworzyć podkatalogi wewnątrz `/opt/drivebadger/config` i `/opt/drivebadger/hooks` - jesteś wówczas odpowiedzialny za zarządzanie zawartością tych podkatalogów
 
+3. Upewnij się, że zainstalowałeś wszystkie komponenty, których zamierzasz używać (zobacz [ten artykuł](Konfiguracja) oraz poniższy przykład gotowego skryptu instalacyjnego jako przykłady komponentów, jakie masz do wyboru). Póki co, możesz do woli restartować komputer i ponownie uruchamiać Kali Linuxa.
 
-3. Make sure that you cloned everything that you want to use (see our below script as checklist). So far, you can safely reboot Kali Linux, how many times you need.
-
-4. Open the terminal, execute `sudo su -` to become root, and execute:
+4. W terminalu tekstowym, jako root, wykonaj:
 
 `cd /opt/drivebadger/setup/2020.3 && ./install.sh`
 
-This will:
+**Spowoduje to "uzbrojenie" dysku USB** - od teraz, po każdym kolejnym restarcie:
 
-- "arm" your USB device by setting `/etc/rc.drivebadger` script to be run on each boot (even on your own computer, so don't execute this prematurely)
-- enable ssh server to also run automatically after each boot (default password is `kali`)
-- disable graphical mode (operator still can start it manually by running `startx` after boot)
+- będzie już uruchamiany Funkcjonariusz w trybie eksfiltracji danych (również na Twoim własnym komputerze, stąd istotne jest, aby nie "uzbroić" dysku zbyt wcześnie)
+- będzie też domyślnie uruchamiany serwer ssh z domyślnym użytkownikiem i hasłem (`kali`/`kali` - możesz je zmienić)
+- system będzie uruchamiany w trybie tekstowym, z automatycznie zalogowanym użytkownikiem `kali` (tryb graficzny będzie można w każdej chwili uruchomić poleceniem `startx`)
 
-If you don't want to disable graphical mode, execute in the same terminal:
+Jeśli chcesz już po uzbrojeniu dysku, trwale przywrócić tryb graficzny, wykonaj na terminalu polecenie:
 
 `systemctl set-default graphical.target`
 
 
-# Skrypt
+# Przykładowy skrypt instalacyjny
 
-Below, it's the full installation script, that you should run on your Kali Linux terminal:
+Poniższy przykład powinien być uruchamiany na terminalu jako użytkownik `root`. Instaluje on wszystkie możliwe komponenty:
 
 ```
-sudo su -
-
-# now you should become root
-
 apt update
 apt install git
 
@@ -98,7 +92,7 @@ git clone https://github.com/drivebadger/exclude-erp /opt/drivebadger/config/exc
 git clone https://github.com/drivebadger/compat /opt/drivebadger/external/compat
 git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external/ext-veracrypt
 
-# make sure that these are all repositories you need, and then continue...
+# w tym miejscu instalujesz własne, dodatkowe repozytoria
 
 cd /opt/drivebadger/setup/2020.3 && ./install.sh
 ```
