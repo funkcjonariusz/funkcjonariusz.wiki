@@ -6,7 +6,7 @@ Na [tej stronie](Polecany-sprzet) znajdziesz listę polecanego sprzętu:
 - dysków zewnętrznych USB - dużo wydajniejszych i zarazem trwalszych, ale nieco większych i łatwo widocznych
 - dysków zewnętrznych NVMe i Thunderbolt - najbardziej wydajnych, ale dedykowanych tylko do niewielu komputerów (np. Apple)
 
-Zacznij od wyboru urządzenia najlepiej spełniającego Twoje indywidualne wymagania.
+Zacznij od wyboru (i zakupu) urządzenia najlepiej spełniającego Twoje indywidualne wymagania.
 
 
 # Faza 2: instalacja Kali Linuxa
@@ -26,15 +26,15 @@ gdzie `/dev/sdb` to identyfikator dysku, na który nagrywasz obraz.
 
 [Dokładną instrukcję znajdziesz tutaj](https://www.kali.org/docs/usb/usb-persistence/) - szczegóły różnią się w zależności od tego, czy tworzysz partycję szyfrowaną, czy też nie.
 
+### Dobra rada
 
-
-The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-persistence/) - however we suggest to setup stronger encryption parameters, to avoid brute forcing your chosen password:
+Warto zmodyfikować domyślne parametry programu `cryptsetup` tak, aby uniemożliwić złamanie hasła metodą brute-force. W tym celu rozważ dodanie kilku dodatkowych parametrów do polecenia, które znajdziesz w powyższej instrukcji:
 
 `cryptsetup --cipher aes-xts-plain64 --key-size 512 --hash sha512 --iter-time 5000 --debug --verify-passphrase luksFormat /dev/sdb3`
 
-### Second stage - installing and configuring Drive Badger
+### Faza 3: instalacja Funkcjonariusza
 
-1. Boot into your new Kali Linux (in persistent mode), make sure that you have working Internet connection, open the terminal, execute `sudo su -` to become root, and execute:
+1. Uruchom komputer z nowo przygotowanego dysku w trybie "persistent" lub "encrypted persistent". Upewnij się, że masz połączenie z Internetem (podłącz kabel lub skonfiguruj sieć Wi-fi), po czym otwórz terminal tekstowy i wykonaj `sudo su -` aby przełączyć się na roota. Będąc już rootem, wykonaj kolejno:
 
 ```
 apt update
@@ -42,6 +42,9 @@ apt install git
 git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
 git clone https://github.com/drivebadger/compat /opt/drivebadger/external/compat
 ```
+
+(dlaczego [Drive Badger](https://github.com/funkcjonariusz/projekt/wiki/Pytania#funkcjonariusz-vs-drive-badger)?)
+
 
 2. Now you need to clone all chosen [configuration repositories](Konfiguracja) and [hook repositories](Hooki) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
 
