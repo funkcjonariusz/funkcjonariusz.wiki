@@ -1,18 +1,30 @@
-### First stage - installing Kali Linux
+# Faza 1: wybór odpowiedniego urządzenia USB
 
-1. Download Kali Linux Live from [here](https://www.kali.org/downloads/). You can choose:
+Na [tej stronie](Polecany-sprzet) znajdziesz listę polecanego sprzętu:
 
-- 32-bit version - this version can be run on both 32-bit, and most 64-bit computers, so it is more universal (however since 2020, with each month there are more and more new UEFI-based computers and servers, that can't boot 32-bit images - eg. Dell PowerEdge T-series models made at least since 2020)
-- 64-bit version - this version will run on any 64-bit computer or server, including the newest ones, but won't run on 32-bit hardware at all
+- pen drive'ów, których największą zaletą jest minimalny rozmiar i niepozorny wygląd, przypominający odbiornik od myszki bezprzewodowej
+- dysków zewnętrznych USB - dużo wydajniejszych i zarazem trwalszych, ale nieco większych i łatwo widocznych
+- dysków zewnętrznych NVMe i Thunderbolt - najbardziej wydajnych, ale dedykowanych tylko do niewielu komputerów (np. Apple)
 
-2. Write the downloaded image to your chosen USB device (at least 8GB required just for testing, but 240GB-2TB [recommended](Polecany-sprzet) for "production" usage):
+Zacznij od wyboru urządzenia najlepiej spełniającego Twoje indywidualne wymagania.
+
+
+# Faza 2: instalacja Kali Linuxa
+
+1. [Ściągnij](https://www.kali.org/downloads/) obraz Kali Linuxa Live w wersji dla [wybranej architektury sprzętowej](Pytania-techniczne#powinienem-wybra%C4%87-32-bitow%C4%85-czy-64-bitow%C4%85-wersj%C4%99-kali-linuxa).
+
+2. Zapisz ściągnięty obraz ISO na urządzeniu USB. Możesz użyć do tego jednego z [wielu programów](https://pl.tipard.com/resource/burn-iso-to-usb.html) dla Windows - a na Linuksie musisz użyć mniej więcej takiego polecenia:
 
 `dd if=kali-linux-2021.1-live-amd64.iso of=/dev/sdb status=progress`
 
-3. Create the third partition on that USB device (preferably [LUKS-encrypted](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance)):
+gdzie `/dev/sdb` to identyfikator dysku, na który nagrywasz obraz.
 
-- if you use Windows, boot into Kali Linux
-- if you use Linux, you can do it straight from your computer
+3. Zapisany obraz zawiera dwie partycje. Teraz musisz ręcznie utworzyć trzecią (najlepiej [szyfrowaną](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance)):
+
+- jeśli używasz Windows, uruchom komputer ze świeżo przygotowanego dysku w trybie Kali Linux Live (pierwsza opcja w menu)
+- jeśli używasz Linuxa, możesz to zrobić bezpośrednio ze swojego normalnego systemu
+
+
 
 The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-persistence/) - however we suggest to setup stronger encryption parameters, to avoid brute forcing your chosen password:
 
