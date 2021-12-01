@@ -24,6 +24,8 @@ gdzie `/dev/sdb` to identyfikator dysku, na który nagrywasz obraz.
 - jeśli używasz Windows, uruchom komputer ze świeżo przygotowanego dysku w trybie Kali Linux Live (pierwsza opcja w menu)
 - jeśli używasz Linuxa, możesz to zrobić bezpośrednio ze swojego normalnego systemu
 
+[Dokładną instrukcję znajdziesz tutaj](https://www.kali.org/docs/usb/usb-persistence/) - szczegóły różnią się w zależności od tego, czy tworzysz partycję szyfrowaną, czy też nie.
+
 
 
 The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-persistence/) - however we suggest to setup stronger encryption parameters, to avoid brute forcing your chosen password:
