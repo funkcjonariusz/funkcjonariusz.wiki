@@ -34,6 +34,8 @@ Warto zmodyfikować domyślne parametry programu `cryptsetup` tak, aby uniemożl
 
 # Faza 3: instalacja Funkcjonariusza
 
+### Instalacja podstawowa
+
 1. Uruchom komputer z nowo przygotowanego dysku w trybie "persistent" lub "encrypted persistent". Upewnij się, że masz połączenie z Internetem (podłącz kabel lub skonfiguruj sieć Wi-fi), po czym otwórz terminal tekstowy i wykonaj `sudo su -` aby przełączyć się na roota. Będąc już rootem, wykonaj kolejno:
 
 ```
@@ -46,6 +48,8 @@ git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external
 
 (dlaczego [Drive Badger](https://github.com/funkcjonariusz/projekt/wiki/Pytania#funkcjonariusz-vs-drive-badger)?)
 
+### Konfiguracja i dodatki funkcjonalne
+
 2. Powyższe 3 repozytoria to wersja minimum - wystarczająca, aby uruchomić proces eksfiltracji danych, ale nie będzie on działał optymalnie. Do powyższego zestawu musisz jeszcze dorzucić wybrane [repozytoria konfiguracyjne](Konfiguracja) i [hooki](Hooki) - klonując je do katalogów odpowiednio `/opt/drivebadger/config` i `/opt/drivebadger/hooks`:
 
 - to dotyczy również Twoich dodatkowych repozytoriów (spoza przestrzeni nazw [github.com/drivebadger](https://github.com/drivebadger)
@@ -55,11 +59,13 @@ git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external
 
 3. Upewnij się, że zainstalowałeś wszystkie komponenty, których zamierzasz używać (zobacz [ten artykuł](Konfiguracja) oraz poniższy przykład gotowego skryptu instalacyjnego jako przykłady komponentów, jakie masz do wyboru). Póki co, możesz do woli restartować komputer i ponownie uruchamiać Kali Linuxa.
 
+### Uzbrojenie dysku
+
 4. W terminalu tekstowym, jako root, wykonaj:
 
 `cd /opt/drivebadger/setup/2020.3 && ./install.sh`
 
-**Spowoduje to "uzbrojenie" dysku USB** - od teraz, po każdym kolejnym restarcie:
+**Spowoduje to uzbrojenie dysku USB** - od teraz, po każdym kolejnym restarcie:
 
 - będzie już uruchamiany Funkcjonariusz w trybie eksfiltracji danych (również na Twoim własnym komputerze, stąd istotne jest, aby nie "uzbroić" dysku zbyt wcześnie)
 - będzie też domyślnie uruchamiany serwer ssh z domyślnym użytkownikiem i hasłem (`kali`/`kali` - możesz je zmienić)
