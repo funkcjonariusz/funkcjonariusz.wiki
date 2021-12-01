@@ -1,0 +1,16 @@
+Masz problem z działaniem Funkcjonariusza? Zacznij diagnozę od przejrzenia poniższych stron:
+
+- [Pytania techniczne](Pytania-techniczne)
+- [Proces rozruchu komputera](Proces-rozruchu-komputera)
+- [Problemy ze sprzętem (uniwersalne)](Problemy-ze-sprzetem-(uniwersalne))
+- [Problemy ze sprzętem (popsute porty USB)](Problemy-ze-sprzetem-(popsute-porty-USB))
+- [Problemy ze sprzętem (Apple)](Problemy-ze-sprzetem-(Apple))
+- [Problemy ze sprzętem (Dell)](Problemy-ze-sprzetem-(Dell))
+- [Problemy ze sprzętem (HP)](Problemy-ze-sprzetem-(HP))
+- [Problemy ze sprzętem (HP Compaq)](Problemy-ze-sprzetem-(HP-Compaq))
+- [Problemy ze sprzętem (HP ProLiant)](Problemy-ze-sprzetem-(HP-ProLiant))
+- [Problemy ze sprzętem (Lenovo)](Problemy-ze-sprzetem-(Lenovo))
+- [Problemy ze sprzętem (MSI)](Problemy-ze-sprzetem-(MSI))
+- [Typowe pomyłki](Typowe-pomylki)
+- [Komputery testowe](Komputery-testowe)
+- [Niekompatybilny sprzęt](Niekompatybilny-sprzet)
