@@ -13,4 +13,5 @@ Masz problem z działaniem Funkcjonariusza? Zacznij diagnozę od przejrzenia pon
 - [Problemy ze sprzętem (MSI)](Problemy-ze-sprzetem-(MSI))
 - [Typowe pomyłki](Typowe-pomylki)
 - [Komputery testowe](Komputery-testowe)
+- [Wspierane (i niewspierane) systemy operacyjne](Wspierane-systemy-operacyjne)
 - [Niekompatybilny sprzęt](Niekompatybilny-sprzet)
