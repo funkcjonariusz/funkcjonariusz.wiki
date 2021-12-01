@@ -1,6 +1,6 @@
 Ta strona opisuje typowe problemy związane z uruchomieniem procesu eksfiltracji danych, dotyczące sprzętu więcej niż jednej marki.
 
-Jeśli masz problem i nie możesz znaleźć tu jego opisu, przejrzyj też strony dotyczące sprzętu [Apple](Problemy-ze-sprzetem-(Apple)), [Dell](Problemy-ze-sprzetem-(Dell)), HP (w tym [serwerów HP ProLiant](Problemy-ze-sprzetem-(HP-ProLiant)) lub [laptopów HP Compaq](Problemy-ze-sprzetem-(HP-Compaq))), [Lenovo](Problemy-ze-sprzetem-(Lenovo)), czy [MSI](Problemy-ze-sprzetem-(MSI)).
+Jeśli masz problem i nie możesz znaleźć tu jego opisu, przejrzyj też strony dotyczące sprzętu [Apple](Problemy-ze-sprzetem-(Apple)), [Dell](Problemy-ze-sprzetem-(Dell)), [HP](Problemy-ze-sprzetem-(HP)) (w tym [serwerów HP ProLiant](Problemy-ze-sprzetem-(HP-ProLiant)) lub [laptopów HP Compaq](Problemy-ze-sprzetem-(HP-Compaq))), [Lenovo](Problemy-ze-sprzetem-(Lenovo)), czy [MSI](Problemy-ze-sprzetem-(MSI)).
 
 
 ## Problemy z szyfrowaniem LUKS
