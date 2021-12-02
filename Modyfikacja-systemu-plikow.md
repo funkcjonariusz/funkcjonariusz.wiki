@@ -19,7 +19,7 @@ Injector jest katalogiem (lokalnym lub kopią roboczą repozytorium) zawierając
 
 ## Czy zapis zawsze jest możliwy?
 
-Nie. Injectory działają na zasadzie "best effore" - czyli zapis może się udać, ale jeśli się nie uda, to nie będzie to błędem.
+Nie. Injectory działają na zasadzie "best effort" - czyli zapis może się udać, ale jeśli się nie uda, to nie będzie to błędem.
 
 Injectory mogą się nie uruchomić, albo mogą nie być w stanie zmodyfikować systemu plików - np.:
 
@@ -28,33 +28,34 @@ Injectory mogą się nie uruchomić, albo mogą nie być w stanie zmodyfikować 
    - płyta CD/DVD
    - pen drive z fizyczną blokadą zapisu
    - udział NFS wyeksportowany w trybie tylko do odczytu
-3. Operacja `mount` w trybie `rw` zwraca błąd z dowolnej innej przyczyny - np. system plików NTFS, który nie został czysto zamknięty, może być zamontowany pod Linuxem tylko do odczytu.
+3. Operacja `mount` w trybie `rw` zwraca błąd z dowolnej innej przyczyny - np. system plików NTFS, który nie został prawidłowo zamknięty, może być zamontowany pod Linuxem tylko do odczytu.
 4. Na eksfiltrowanym dysku było zbyt wiele danych i proces eksfiltracji został przerwany przez użytkownika, albo skończyło się miejsce na docelowym dysku. W takim wypadku injector w ogóle nie zostanie uruchomiony.
 
-## Data exfiltration and injection general flow
+## Kolejność procesów eksfiltracji i modyfikacji
 
-Drive Badger processes all partitions in particular order:
+Funkcjonariusz przetwarza wszystkie partycje w następującej kolejności działań:
 
-1. Mounts partition as read-only.
-2. Processes hooks.
-3. Performs actual data exfiltration (rsync).
-4. Unmounts partition.
-5. If any injector script is found:
-   - mounts partition once again as read-write
-   - runs chosen injector script
-   - unmounts it again
+1. Zamontowanie partycji tylko do odczytu.
+2. Uruchomienie po kolei [hooków](Hooki). Hooki mogą uruchamiać kolejne procesy w tle (będą one działać równolegle do dalszych działań).
+3. Uruchomienie eksfiltracji danych (`rsync`).
+4. Odmontowanie partycji.
+5. Jeśli został dopasowany chociaż jeden injector:
+   - przemontowanie partycji w tryb do zapisu
+   - uruchomienie injectora (tylko pierwszego znalezionego, patrz niżej)
+   - odmontowanie partycji
 
-Exception: [VeraCrypt](Encryption-support-(VeraCrypt)) system partitions are opened in read-write mode from the beginning, and then exfiltrated and injected in a single run.
+Wyjątek: w przypadku szyfrowania [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)), partycje są od samego początku montowane w trybie do zapisu, a po eksfiltracji, modyfikowane bez przemontowywania.
 
-## Order of choosing injector to run
+## Kolejność wyboru injectora
 
-Injectors are selected by `get-injector-script.sh` script. It implements the following logic:
+Injectory są dopasowywane przez skrypt [`get-injector-script.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/generic/get-injector-script.sh). Zwraca on nazwę najlepiej pasującego injectora na podstawie kilku warunków:
 
-1. Check for injector specific to partition UUID. If **not** exist, then...
-2. Check for injector specific to filesystem/encryption/share type and drive serial number. If not exist, then...
-3. Check for injector specific to filesystem/encryption/share type.
+1. Bezpośrednie dopasowanie UUID konkretnej partycji. Jeśli **nie uda się** go dopasować, wówczas...
+2. Dopasowanie numeru seryjnego dysku oraz typu partycji (jeśli na dysku jest kilka partycji tego samego typu, injector taki zostanie uruchomiony dla wszystkich). Jeśli tego również nie uda się dopasować, wówczas...
+3. Dopasowanie po samym typie partycji (np. `ext4`, `ntfs`) - taki injector będzie uruchamiany dla wszystkich partycji danego typu, więc należy unikać stosowania takich injectorów do prawdziwych ataków (natomiast takie uproszczone dopasowanie bardzo ułatwia niektóre testy).
 
-And only the first (best matched) injector is executed.
+Zawsze uruchamiany jest tylko pierwszy, najlepiej dopasowany injector.
+
 
 This means that:
 
