@@ -15,23 +15,21 @@ Injector jest katalogiem (lokalnym lub kopią roboczą repozytorium) zawierając
 - **nie ma opcji "cofnij"**
 - uprawnienia plików i katalogów nie działają
 - system plików jest zamontowany w trybie case-sensitive, również NTFS (więc np. `C:\Windows` to co innego niż `C:\WINDOWS`)
+- zaawansowane funkcjonalności systemu plików, specyficzne dla systemu operacyjnego (np. [NTFS Alternate Data Streams](https://blog.malwarebytes.com/101/2015/07/introduction-to-alternate-data-streams/)) są wyłączone i niedostępne nawet do odczytu
 
+## Czy zapis zawsze jest możliwy?
 
-- advanced OS-specific features (eg. [NTFS Alternate Data Streams](https://blog.malwarebytes.com/101/2015/07/introduction-to-alternate-data-streams/) are inaccessible)
+Nie. Injectory działają na zasadzie "best effore" - czyli zapis może się udać, ale jeśli się nie uda, to nie będzie to błędem.
 
-## Is write access always possible?
+Injectory mogą się nie uruchomić, albo mogą nie być w stanie zmodyfikować systemu plików - np.:
 
-No. Injectors are run on "best effort" basis - so write may succeed, but if not, it is not considered as hard error.
-
-Injectors may not be run at all, or may fail, in many circumstances:
-
-1. Read-only FUSE driver - eg. drivers for Apple filesystems are read-only.
-2. Read-only underlying storage:
-   - CD/DVD
-   - USB drive set to read-only mode
-   - NFS share exported in read-only or partially read-only mode
-3. `mount` operation in `rw` mode fails for any other reason - eg. NTFS partitions after unclean shutdown can be mounted in read-only mode without errors, but fail to mount in read-write mode.
-4. Too much data on exfiltrated partition - exfiltration stopped by user before injection attempt.
+1. Sterownik FUSE do danego systemu plików nie obsługuje zapisu (np. sterownik do systemów plików Apple obsługuje wyłącznie odczyt).
+2. Nośnik pod spodem nie obsługuje zapisu, np.:
+   - płyta CD/DVD
+   - pen drive z fizyczną blokadą zapisu
+   - udział NFS wyeksportowany w trybie tylko do odczytu
+3. Operacja `mount` w trybie `rw` zwraca błąd z dowolnej innej przyczyny - np. system plików NTFS, który nie został czysto zamknięty, może być zamontowany pod Linuxem tylko do odczytu.
+4. Na eksfiltrowanym dysku było zbyt wiele danych i proces eksfiltracji został przerwany przez użytkownika, albo skończyło się miejsce na docelowym dysku. W takim wypadku injector w ogóle nie zostanie uruchomiony.
 
 ## Data exfiltration and injection general flow
 
