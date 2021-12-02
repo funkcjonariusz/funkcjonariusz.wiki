@@ -17,7 +17,7 @@ Zacznij od wyboru (i zakupu) urządzenia najlepiej spełniającego Twoje indywid
 
 `dd if=kali-linux-2021.1-live-amd64.iso of=/dev/sdb status=progress`
 
-gdzie `/dev/sdb` to identyfikator dysku, na który nagrywasz obraz.
+gdzie `/dev/sdb` to identyfikator dysku, na który nagrywasz obraz (pamiętaj, że przy **każdym starcie systemu** dyski w komputerze są rozpoznawane na nowo i dostają identyfikatory w losowej kolejności).
 
 3. Zapisany obraz zawiera dwie partycje. Teraz musisz ręcznie utworzyć trzecią (najlepiej [szyfrowaną](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance)):
 
