@@ -61,11 +61,17 @@ Upewnij się, że zainstalowałeś wszystkie komponenty, których zamierzasz uż
 
 ### Klucze szyfrujące
 
-Funkcjonariusz wspiera 4 najbardziej istotne metody szyfrowania: [Apple FileVault](Szyfrowanie-dyskow-(FileVault)), [Bitlocker](Szyfrowanie-dyskow-(Bitlocker)), [LUKS](Szyfrowanie-dyskow-(LUKS)) i [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)) (szczegóły na [tej stronie](Szyfrowanie-dyskow)).
+Funkcjonariusz wspiera 4 najbardziej istotne metody szyfrowania: [Apple FileVault](Szyfrowanie-dyskow-(FileVault)), [Bitlocker](Szyfrowanie-dyskow-(Bitlocker)), [LUKS](Szyfrowanie-dyskow-(LUKS)) i [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)).
 
+Oczywiście aby odszyfrowanie czegokolwiek było możliwe, musisz jeszcze zainstalować repozytoria z hasłami i/lub kluczami odzyskiwania (jeśli posiadasz tylko te hasła/klucze) - lub wgrać klucze przypisane do dysków do katalogu `/run/live/persistence/sda3/.files/.keys`. Dokładną instrukcję znajdziesz na [tej stronie](Szyfrowanie-dyskow#przechowywanie-kluczy).
+
+Prywatne repozytoria z kluczami [instalujesz podobnie](Konfiguracja#instalacja-repozytorium-prywatnego) jak prywatne repozytoria konfiguracyjne.
 
 ### Modyfikatory systemy plików
 
+Funkcjonariusz posiada funkcjonalność [modyfikacji systemu plików](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) w locie, zaraz po jego eksfiltracji. Aby z niej skorzystać, musisz najpierw stworzyć własny injector - zobacz [repozytorium z przykładami](https://github.com/drivebadger/injectors-playground).
+
+Pamiętaj, że **w Polsce dozwolone jest używanie tej funkcji tylko w celach testowych**, ew. technicznego przygotowania działań, które mają być prowadzone już poza polską jurysdykcją.
 
 ### Uzbrojenie dysku
 
