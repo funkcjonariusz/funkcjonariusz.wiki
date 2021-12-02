@@ -77,6 +77,6 @@ Injectory jak najbardziej obsługują zaszyfrowane dyski. Istnieje natomiast kil
 
 ## Przykłady kodu
 
-Repozytorium [`injectors-playground`](https://github.com/drivebadger/injectors-playground) zawiera szereg prostych przykładów injectorów, które robią prosty test na istnienie określonego katalogu, po czym tworzą w nim mały plik tekstowy.
+Repozytorium [injectors-playground](https://github.com/drivebadger/injectors-playground) zawiera szereg prostych przykładów injectorów, które robią prosty test na istnienie określonego katalogu, po czym tworzą w nim mały plik tekstowy.
 
 Ciekawym przykładem jest też injector dla partycji `luks`, który [dodaje klucz publiczny ssh](https://github.com/drivebadger/injectors-playground/tree/master/luks) do pliku `/root/.ssh/authorized_keys` na wszystkich partycjach szyfrowanych LUKS, na których istnieje katalog `/root`.
