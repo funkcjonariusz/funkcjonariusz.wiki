@@ -52,7 +52,7 @@ git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external
 
 Powyższe 3 repozytoria to wersja minimum - wystarczająca, aby uruchomić proces eksfiltracji danych, ale nie będzie on działał optymalnie. Do powyższego zestawu musisz jeszcze dorzucić wybrane [repozytoria konfiguracyjne](Konfiguracja) i [hooki](Hooki) - klonując je do katalogów odpowiednio `/opt/drivebadger/config` i `/opt/drivebadger/hooks`:
 
-- to dotyczy **również Twoich dodatkowych repozytoriów** (spoza przestrzeni nazw [github.com/drivebadger](https://github.com/drivebadger)
+- to dotyczy **również Twoich dodatkowych repozytoriów** (spoza przestrzeni nazw [github.com/drivebadger](https://github.com/drivebadger))
 - możesz używać również repozytoriów prywatnych - [tutaj](Konfiguracja#instalacja-repozytorium-prywatnego) masz instrukcję ich instalacji i późniejszej aktualizacji
 - możesz też używać repozytoriów SVN - skrypt `/opt/drivebadger/update.sh` również je rozpoznaje i aktualizuje
 - możesz też ręcznie (albo własnymi skryptami) tworzyć podkatalogi wewnątrz `/opt/drivebadger/config` i `/opt/drivebadger/hooks` - jesteś wówczas odpowiedzialny za zarządzanie zawartością tych podkatalogów
@@ -63,6 +63,8 @@ Upewnij się, że zainstalowałeś wszystkie komponenty, których zamierzasz uż
 
 Funkcjonariusz wspiera 4 najbardziej istotne metody szyfrowania: [Apple FileVault](Szyfrowanie-dyskow-(FileVault)), [Bitlocker](Szyfrowanie-dyskow-(Bitlocker)), [LUKS](Szyfrowanie-dyskow-(LUKS)) i [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)) (szczegóły na [tej stronie](Szyfrowanie-dyskow)).
 
+
+### Modyfikatory systemy plików
 
 
 ### Uzbrojenie dysku
