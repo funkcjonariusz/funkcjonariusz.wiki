@@ -36,7 +36,7 @@ Warto zmodyfikować domyślne parametry programu `cryptsetup` tak, aby uniemożl
 
 ### Instalacja podstawowa
 
-1. Uruchom komputer z nowo przygotowanego dysku w trybie "persistent" lub "encrypted persistent". Upewnij się, że masz połączenie z Internetem (podłącz kabel lub skonfiguruj sieć Wi-fi), po czym otwórz terminal tekstowy i wykonaj `sudo su -` aby przełączyć się na roota. Będąc już rootem, wykonaj kolejno:
+Uruchom komputer z nowo przygotowanego dysku w trybie "persistent" lub "encrypted persistent". Upewnij się, że masz połączenie z Internetem (podłącz kabel lub skonfiguruj sieć Wi-fi), po czym otwórz terminal tekstowy i wykonaj `sudo su -` aby przełączyć się na roota. Będąc już rootem, wykonaj kolejno:
 
 ```
 apt update
@@ -50,22 +50,28 @@ git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external
 
 ### Konfiguracja i dodatki funkcjonalne
 
-2. Powyższe 3 repozytoria to wersja minimum - wystarczająca, aby uruchomić proces eksfiltracji danych, ale nie będzie on działał optymalnie. Do powyższego zestawu musisz jeszcze dorzucić wybrane [repozytoria konfiguracyjne](Konfiguracja) i [hooki](Hooki) - klonując je do katalogów odpowiednio `/opt/drivebadger/config` i `/opt/drivebadger/hooks`:
+Powyższe 3 repozytoria to wersja minimum - wystarczająca, aby uruchomić proces eksfiltracji danych, ale nie będzie on działał optymalnie. Do powyższego zestawu musisz jeszcze dorzucić wybrane [repozytoria konfiguracyjne](Konfiguracja) i [hooki](Hooki) - klonując je do katalogów odpowiednio `/opt/drivebadger/config` i `/opt/drivebadger/hooks`:
 
-- to dotyczy również Twoich dodatkowych repozytoriów (spoza przestrzeni nazw [github.com/drivebadger](https://github.com/drivebadger)
+- to dotyczy **również Twoich dodatkowych repozytoriów** (spoza przestrzeni nazw [github.com/drivebadger](https://github.com/drivebadger)
 - możesz używać również repozytoriów prywatnych - [tutaj](Konfiguracja#instalacja-repozytorium-prywatnego) masz instrukcję ich instalacji i późniejszej aktualizacji
 - możesz też używać repozytoriów SVN - skrypt `/opt/drivebadger/update.sh` również je rozpoznaje i aktualizuje
 - możesz też ręcznie (albo własnymi skryptami) tworzyć podkatalogi wewnątrz `/opt/drivebadger/config` i `/opt/drivebadger/hooks` - jesteś wówczas odpowiedzialny za zarządzanie zawartością tych podkatalogów
 
-3. Upewnij się, że zainstalowałeś wszystkie komponenty, których zamierzasz używać (zobacz [ten artykuł](Konfiguracja) oraz poniższy przykład gotowego skryptu instalacyjnego jako przykłady komponentów, jakie masz do wyboru). Póki co, możesz do woli restartować komputer i ponownie uruchamiać Kali Linuxa.
+Upewnij się, że zainstalowałeś wszystkie komponenty, których zamierzasz używać (zobacz [ten artykuł](Konfiguracja) oraz poniższy przykład gotowego skryptu instalacyjnego jako przykłady komponentów, jakie masz do wyboru). Póki co, możesz do woli restartować komputer i ponownie uruchamiać Kali Linuxa.
+
+### Klucze szyfrujące
+
+Funkcjonariusz wspiera 4 najbardziej istotne metody szyfrowania: [Apple FileVault](Szyfrowanie-dyskow-(FileVault)), [Bitlocker](Szyfrowanie-dyskow-(Bitlocker)), [LUKS](Szyfrowanie-dyskow-(LUKS)) i [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)) (szczegóły na [tej stronie](Szyfrowanie-dyskow)).
+
+
 
 ### Uzbrojenie dysku
 
-4. W terminalu tekstowym, jako root, wykonaj:
+W terminalu tekstowym, jako root, wykonaj:
 
 `cd /opt/drivebadger/setup/2020.3 && ./install.sh`
 
-**Spowoduje to uzbrojenie dysku USB** - od teraz, po każdym kolejnym restarcie:
+Spowoduje to uzbrojenie dysku USB - od teraz, po każdym kolejnym restarcie:
 
 - będzie już uruchamiany Funkcjonariusz w trybie eksfiltracji danych (również na Twoim własnym komputerze, stąd istotne jest, aby nie "uzbroić" dysku zbyt wcześnie)
 - będzie też domyślnie uruchamiany serwer ssh z domyślnym użytkownikiem i hasłem (`kali`/`kali` - możesz je zmienić)
