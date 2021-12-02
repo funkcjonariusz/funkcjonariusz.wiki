@@ -1,7 +1,7 @@
 ## Wymagania wstępne
 
 Aby używać Funkcjonariusza, potrzebujesz przynajmniej jednego dysku USB:
-- na potrzeby nauki i testowania, może to być absolutnie dowolny dysk USB lub pen drive, mający przynajmniej 8 GB pojemności
+- na potrzeby nauki i testowania, może to być absolutnie dowolny dysk USB lub pen drive, o pojemności przynajmniej 8 GB
 - na potrzeby realizacji rzeczywistych ataków, potrzebujesz już nieco lepszego sprzętu - na [tej stronie](Polecany-sprzet) znajdziesz nasze podpowiedzi odnośnie najlepszych, dostępnych aktualnie dysków zewnętrznych SSD i pen drive'ów
 
 
