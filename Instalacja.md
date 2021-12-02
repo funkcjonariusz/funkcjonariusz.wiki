@@ -77,7 +77,7 @@ GIT_SSH=/opt/drivebadger/internal/git/helper.sh \
 
 ### Modyfikatory systemy plików
 
-Funkcjonariusz posiada funkcjonalność [modyfikacji systemu plików](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) w locie, zaraz po jego eksfiltracji. Aby z niej skorzystać, musisz najpierw stworzyć własny injector - zobacz [repozytorium z przykładami](https://github.com/drivebadger/injectors-playground). Mając gotowe repozytorium z injectorem, instalujesz je w katalogu `/opt/drivebadger/injectors` w sposób identyczny, jak instaluje się [hooki](Hooki).
+Funkcjonariusz posiada funkcjonalność [modyfikacji systemu plików](Modyfikacja-systemu-plikow) w locie, zaraz po jego eksfiltracji. Aby z niej skorzystać, musisz najpierw stworzyć własny injector - zobacz [repozytorium z przykładami](https://github.com/drivebadger/injectors-playground). Mając gotowe repozytorium z injectorem, instalujesz je w katalogu `/opt/drivebadger/injectors` w sposób identyczny, jak instaluje się [hooki](Hooki).
 
 Pamiętaj, że **w Polsce dozwolone jest używanie tej funkcji tylko w celach testowych**, ew. technicznego przygotowania działań, które mają być prowadzone już poza polską jurysdykcją.
 
