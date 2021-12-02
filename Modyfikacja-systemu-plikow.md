@@ -56,16 +56,17 @@ Injectory są dopasowywane przez skrypt [`get-injector-script.sh`](https://githu
 
 Zawsze uruchamiany jest tylko pierwszy, najlepiej dopasowany injector.
 
+Co to oznacza w praktyce:
 
-This means that:
+1. Injectory dopasowywane po UUID są najlepszym wyborem (o ile znamy UUID atakowanej partycji) w przypadku rzeczywistych ataków - celują bowiem w jedną, konkretną partycję.
 
-1. UUID-based injectors are the best choice, since they're executed against only one specific partition.
+2. Injectory dopasowywane po numerze seryjnym dysku twardego mogą być o tyle praktyczniejsze, że taki numer seryjny można dyskretnie odczytać bez działającego systemu - po prostu odczytując go z etykiety na wyłączonym dysku, albo wręcz z faktury czy dokumentów gwarancyjnych. Dodatkowym założeniem jest to, że nie znamy numeru ani UUID partycji - co najwyżej jej typ (wynikający z używanego systemu operacyjnego).
 
-2. Injectors specific to drive serial number are executed against all partitions on given drive. For example, typical Linux box contains at least 2 `ext4` partitions: `/` and `/boot`, and optionally more: `/home`, `/var`, `/tmp` and so on. So, such injectors need to implement checking for additional conditions, before attempting to make any changes.
+Dlatego też injector taki będzie uruchamiany kilka razy, osobno dla każdej z partycji - musisz więc zaimplementować w nim dodatkowe testy, np. czy istnieje katalog, w którym chcesz dorzucić jakieś dodatkowe pliki. Tak aby finalnie modyfikować tylko jedną partycję.
 
-3. Injectors specific only to filesystem/encryption/share type **should be used only in special circumstances and with caution, since they can easily cause irreparable damage**. In general, such injectors are meant to run in environment, that is seen for the first time (without any previous exfiltration or other research).
+3. Injectory dopasowane tylko po typie partycji (lub metody szyfrowania) - powinny one być używane tylko w specjalnych okolicznościach i bardzo ostrożnie, gdyż mogą łatwo wyrządzić nienaprawialne szkody. Są one generalnie przeznaczone do testów, oraz do działania w warunkach, w którym nie znamy wcześniej UUID-ów partycji ani numerów seryjnych dysków - mamy jedynie pewną szczątkową wiedzę nt. użytkownika, np. jego login - możemy wówczas zaimplementować własne testy na możliwe ścieżki katalogów domowych i dopiero po prawidłowym odgadnięciu ścieżki, robienie czegokolwiek więcej.
 
-## Injectors and drive encryption
+## Injectory a szyfrowanie dysków
 
 Injectors works with encrypted drives with some limitations:
 
