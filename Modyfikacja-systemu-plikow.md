@@ -3,6 +3,13 @@ Główną funkcjonalnością Funkcjonariusza jest eksfiltracja danych. Natomiast
 Funkcjonalność ta w oryginalnym projekcie [Drive Badger](https://github.com/funkcjonariusz/projekt/wiki/Pytania#funkcjonariusz-vs-drive-badger) (wersji Funkcjonariusza kierowanej na rynek międzynarodowy) nazywa się "filesystem injection", a rozszerzenia ją realizujące "injectorami". W repozytorium [injectors-playground](https://github.com/drivebadger/injectors-playground) znajdziesz przykładowe injectory, na podstawie których możesz tworzyć własne rozwiązania.
 
 
+## Kwestie prawne
+
+Ta funkcjonalność może być potencjalnie nadużywana, np. do podkładania dowodów. Dlatego też jej użycie w trakcie [przeszukania w trybie art. 220 § 3 Kodeksu postępowania karnego](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne) **jest niedozwolone**.
+
+W Polsce funkcjonalności też można legalnie używać jedynie w celach naukowych i testowych, oraz można ją instalować i konfigurować w ramach prowadzenia przygotowań technicznych (np. jako outsourcing) do działań, które prowadzone będą już poza terytorium i poza jurysdykcją Polski.
+
+
 ## Injectory
 
 Injectory to proste skrypty, instalowane (bardzo podobnie do [hooków](Hooki)) w katalogu `/opt/drivebadger/injectors`. Są one uruchamiane:
