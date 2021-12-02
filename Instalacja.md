@@ -65,7 +65,15 @@ Funkcjonariusz wspiera 4 najbardziej istotne metody szyfrowania: [Apple FileVaul
 
 Oczywiście aby odszyfrowanie czegokolwiek było możliwe, musisz jeszcze zainstalować repozytoria z hasłami i/lub kluczami odzyskiwania (jeśli posiadasz tylko te hasła/klucze) - lub wgrać klucze przypisane do dysków do katalogu `/run/live/persistence/sda3/.files/.keys`. Dokładną instrukcję znajdziesz na [tej stronie](Szyfrowanie-dyskow#przechowywanie-kluczy).
 
-Prywatne repozytoria z kluczami [instalujesz podobnie](Konfiguracja#instalacja-repozytorium-prywatnego) jak prywatne repozytoria konfiguracyjne.
+Prywatne repozytoria z kluczami [instalujesz podobnie](Konfiguracja#instalacja-repozytorium-prywatnego) jak prywatne repozytoria konfiguracyjne:
+
+```
+GIT_SSH=/opt/drivebadger/internal/git/helper.sh \
+	GIT_KEY=~/.ssh/id_github_nazwa-repozytorium \
+	git clone \
+	git@github.com:twoj-uzytkownik-github/nazwa-repozytorium.git \
+	/opt/drivebadger/config/nazwa-repozytorium
+```
 
 ### Modyfikatory systemy plików
 
