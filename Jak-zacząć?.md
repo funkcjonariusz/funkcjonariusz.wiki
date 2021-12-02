@@ -1,11 +1,11 @@
-## Requirements
+## Wymagania wstępne
 
-To use Drive Badger, you need at least one USB drive:
-- for learning and testing, you can use absolutely any USB drive, that has at least 4 GB capacity
-- for real attacks, you should read [Recommended hardware](Polecany-sprzet) - you will find the detailed explanation of differences between cheap pen drives and more expensive external SSD drives, as well as our hardware recommendations
+Aby używać Funkcjonariusza, potrzebujesz przynajmniej jednego dysku USB:
+- na potrzeby nauki i testowania, może to być absolutnie dowolny dysk USB lub pen drive, mający przynajmniej 8 GB pojemności
+- na potrzeby realizacji rzeczywistych ataków, potrzebujesz już nieco lepszego sprzętu - na [tej stronie](Polecany-sprzet) znajdziesz nasze podpowiedzi odnośnie najlepszych, dostępnych aktualnie dysków zewnętrznych SSD i pen drive'ów
 
 
-## Installing
+## Instalacja i konfiguracja
 
 [Here](Instalacja) you can find the installation manual, divided between installing [Kali Linux](Kali-Linux) and Drive Badger itself. If you don't need to customize anything, here you can find the complete install script. This is the minimum.
 
