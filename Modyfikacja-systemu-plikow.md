@@ -64,20 +64,19 @@ Co to oznacza w praktyce:
 
 Dlatego też injector taki będzie uruchamiany kilka razy, osobno dla każdej z partycji - musisz więc zaimplementować w nim dodatkowe testy, np. czy istnieje katalog, w którym chcesz dorzucić jakieś dodatkowe pliki. Tak aby finalnie modyfikować tylko jedną partycję.
 
-3. Injectory dopasowane tylko po typie partycji (lub metody szyfrowania) - powinny one być używane tylko w specjalnych okolicznościach i bardzo ostrożnie, gdyż mogą łatwo wyrządzić nienaprawialne szkody. Są one generalnie przeznaczone do testów, oraz do działania w warunkach, w którym nie znamy wcześniej UUID-ów partycji ani numerów seryjnych dysków - mamy jedynie pewną szczątkową wiedzę nt. użytkownika, np. jego login - możemy wówczas zaimplementować własne testy na możliwe ścieżki katalogów domowych i dopiero po prawidłowym odgadnięciu ścieżki, robienie czegokolwiek więcej.
+3. Injectory dopasowane tylko po typie partycji (lub metody szyfrowania) - powinny one być używane tylko w specjalnych okolicznościach i bardzo ostrożnie, gdyż mogą łatwo wyrządzić nienaprawialne szkody. Są one generalnie przeznaczone do testów, oraz do działania w warunkach, w którym nie znamy wcześniej UUID-ów partycji ani numerów seryjnych dysków - mamy jedynie pewną szczątkową wiedzę nt. użytkownika, np. jego imię i nazwisko - możemy wówczas próbować odgadnąć jego login i zaimplementować własne testy na możliwe ścieżki katalogu domowego, i dopiero po prawidłowym odgadnięciu takiej ścieżki robić cokolwiek więcej.
 
 ## Injectory a szyfrowanie dysków
 
-Injectors works with encrypted drives with some limitations:
+Injectory jak najbardziej obsługują zaszyfrowane dyski. Istnieje natomiast kilka drobnych ograniczeń:
 
-1. Bitlocker and VeraCrypt partitions can't be matched by UUID.
-2. `bitlocker`, `veracrypt` and `luks` encryption types overwrite filesystem types:
-   - `ext4` partitions encrypted by LUKS can only be matched by `luks` type, not `ext4`
-   - similar for NTFS: `bitlocker`, `veracrypt` instead of `ntfs`
+1. Partycji [Bitlocker](Szyfrowanie-dyskow-(Bitlocker)) i [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)) nie da się dopasować po UUID.
+2. Typy partycji `bitlocker`, `veracrypt` i `luks` nadpisują przy rozpoznawaniu faktyczny system plików:
+   - partycje `ext4` zaszyfrowane LUKS mogą być dopasowywane tylko typem `luks`, `ext4` nie zadziała
+   - podobnie dla NTFS: `bitlocker` lub `veracrypt` zamiast `ntfs`
 
-## Examples
+## Przykłady kodu
 
-[`injectors-playground`](https://github.com/drivebadger/injectors-playground) repository contains several examples of simple injectors, that check for existence of particular directory to make sure, that they process correct partition, and then create a simple text file.
+Repozytorium [`injectors-playground`](https://github.com/drivebadger/injectors-playground) zawiera szereg prostych przykładów injectorów, które robią prosty test na istnienie określonego katalogu, po czym tworzą w nim mały plik tekstowy.
 
-Amongst them, there are a bit more interesting examples:
-- scripts that [injects ssh public key](https://github.com/drivebadger/injectors-playground/tree/master/luks) into `/root/.ssh/authorized_keys` file on all LUKS encrypted partitions
+Ciekawym przykładem jest też injector dla partycji `luks`, który [dodaje klucz publiczny ssh](https://github.com/drivebadger/injectors-playground/tree/master/luks) do pliku `/root/.ssh/authorized_keys` na wszystkich partycjach szyfrowanych LUKS, na których istnieje katalog `/root`.
