@@ -25,7 +25,7 @@ Jesteś gotowy do działania. W każdym razie gotowy do testów:
    - na zwykłym PC, próbuj kolejno klawiszy F12, F11, F9 i F2 zaraz po starcie komputera, a potem wybierz z menu swój dysk (jeśli coś Ci nie wychodzi, zobacz [tą stronę](Rozwiazywanie-problemow))
    - na Macu, postępuj wg [tej instrukcji](https://support.apple.com/pl-pl/guide/mac-help/mchlp1034/mac) od Apple
 - Twoim celem jest dojście do takiego ekranu jak poniżej - a następnie wybranie opcji Live USB Encrypted Persistence:
-<img align="center" src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="550">
+<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="550">
 
 - system wystartuje i po kilku sekundach zapyta Cię o hasło do szyfrowanej partycji (jest ona szyfrowana [dla Twojego bezpieczeństwa](Procedura-awaryjna), więc nie rezygnuj z tego)
 - po chwili system uruchomi się i wyświetli konsolę tekstową, na której będziesz mógł normalnie pracować i uruchamiać jakieś programy (np. narzędzia do testowania sieci) - natomiast eksfiltracja danych będzie się robić w tle, aby postronne osoby nie zdawały sobie sprawy, co się naprawdę dzieje
