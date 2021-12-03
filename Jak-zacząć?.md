@@ -5,6 +5,9 @@ Aby używać Funkcjonariusza, potrzebujesz przynajmniej jednego dysku USB:
 - na potrzeby realizacji rzeczywistych ataków, potrzebujesz już nieco lepszego sprzętu - na [tej stronie](Polecany-sprzet) znajdziesz nasze podpowiedzi odnośnie najlepszych, dostępnych aktualnie dysków zewnętrznych SSD i pen drive'ów
 
 
+## Szyfrowanie
+
+
 ## Instalacja i konfiguracja
 
 [Here](Instalacja) you can find the installation manual, divided between installing [Kali Linux](Kali-Linux) and Drive Badger itself. If you don't need to customize anything, here you can find the complete install script. This is the minimum.
