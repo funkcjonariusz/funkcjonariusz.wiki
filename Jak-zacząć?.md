@@ -12,23 +12,22 @@ Funkcjonariusz [obsługuje 4 najpopularniejsze metody szyfrowania dysków twardy
 
 ## Instalacja i konfiguracja
 
-[Here](Instalacja) you can find the installation manual, divided between installing [Kali Linux](Kali-Linux) and Drive Badger itself. If you don't need to customize anything, here you can find the complete install script. This is the minimum.
-
-Now, to really understand Drive Badger, you should also read about:
-
-- [configuration repositories](Konfiguracja) - this is the way of configuring Drive Badger devices (choosing most relevant exclude rules, and configuring recovery keys for [Bitlocker](Szyfrowanie-dyskow-(Bitlocker)), [Apple FileVault](Szyfrowanie-dyskow-(FileVault)), [LUKS](Szyfrowanie-dyskow-(LUKS)) and [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)))
-- [hook repositories](Hooki) - this is the way of extending Drive Badger with additional functionality
+[Tutaj](Instalacja) znajdziesz instrukcję instalacji, podzieloną na instalację [Kali Linuxa](Kali-Linux), oraz kolejne kroki instalacji samego Funkcjonariusza. Jej uzupełnieniem są przykładowe skrypty, dzięki którym przygotujesz swój pierwszy dysk w czasie poniżej godziny.
 
 
-## Ok, I have a prepared drive. How to use it?
+## Mam już gotowy dysk. Co dalej?
 
-- shutdown the operating system on target computer
-- connect the USB drive - preferably to USB 3.0 port
-- boot the computer from connected USB drive:
-  - on PC, try pressing F12, F11, F9 or F2 during pre-boot process, and then choosing the connected drive from boot menu (if you can't get into boot menu, look for your computer model [here](Rozwiazywanie-problemow))
-  - on Mac, follow [these simple instructions from Apple](https://support.apple.com/pl-pl/guide/mac-help/mchlp1034/mac)
-- on the following screen, choose option Live USB Encrypted Persistence
+Jesteś gotowy do działania. W każdym razie gotowy do testów:
+
+- wyłącz system na atakowanym komputerze
+- podłącz swój dysk USB z Funkcjonariuszem - najlepiej do portu USB 3.0 lub nowszego
+- uruchom komputer z podłączonego dysku USB i przejdź do menu rozruchowego:
+   - na zwykłym PC, próbuj kolejno klawiszy F12, F11, F9 i F2 zaraz po starcie komputera, a potem wybierz z menu swój dysk (jeśli coś Ci nie wychodzi, zobacz [tą stronę](Rozwiazywanie-problemow))
+   - na Macu, postępuj wg [tej instrukcji](https://support.apple.com/pl-pl/guide/mac-help/mchlp1034/mac) od Apple
+- Twoim celem jest dojście do takiego ekranu jak poniżej - a następnie wybranie opcji Live USB Encrypted Persistence:
 <img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="550">
 
-- after few seconds, you'll be asked for password - enter it
-- after a while, attack will start automatically in the background, while you will get the text console - you can use it as a disguise, or to show [attack progress](Understanding-the-boot-process) in the realtime
+- system wystartuje i po kilku sekundach zapyta Cię o hasło do szyfrowanej partycji (jest ona szyfrowana [dla Twojego bezpieczeństwa](Procedura-awaryjna), więc nie rezygnuj z tego)
+- po chwili system uruchomi się i wyświetli konsolę tekstową, na której będziesz mógł normalnie pracować i uruchamiać jakieś programy (np. narzędzia do testowania sieci) - natomiast eksfiltracja danych będzie się robić w tle, aby postronne osoby nie zdawały sobie sprawy, co się naprawdę dzieje
+
+Na komputerach różnych marek (np. niektórych laptopach [Lenovo](Problemy-ze-sprzetem-(Lenovo)) czy [MSI](Problemy-ze-sprzetem-(MSI))) powyższy proces może się minimalnie różnić - dlatego zanim zabierzesz się za prawdziwy atak, powinieneś zapoznać się co najmniej z [tą instrukcją](Proces-rozruchu-komputera).
