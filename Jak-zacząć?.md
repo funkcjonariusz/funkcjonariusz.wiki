@@ -14,6 +14,8 @@ Funkcjonariusz [obsługuje 4 najpopularniejsze metody szyfrowania dysków twardy
 
 [Tutaj](Instalacja) znajdziesz instrukcję instalacji, podzieloną na instalację [Kali Linuxa](Kali-Linux), oraz kolejne kroki instalacji samego Funkcjonariusza. Jej uzupełnieniem są przykładowe skrypty, dzięki którym przygotujesz swój pierwszy dysk w czasie poniżej godziny.
 
+Z kolei [ta strona](Konfiguracja) pomoże Ci w przygotowaniu dedykowanej konfiguracji Twoich dysków, gdy już po ukończeniu podstawowych testów będziesz chciał zacząć przygotowania do prawdziwego ataku.
+
 
 ## Mam już gotowy dysk. Co dalej?
 
