@@ -13,8 +13,8 @@ Jeśli masz problem i nie możesz znaleźć tu jego opisu, przejrzyj też strony
 Niektóre (głównie stare, 32-bitowe, z 1 GB RAM lub mniej) komputery nie obsługują [szyfrowania LUKS](Wydajnosc-LUKS), m.in.:
 
 - Acer Aspire One D270
-- Asus Eee Box B202
-- Dell OptiPlex FX160
+- Asus Eee Box B202 (najprawdopodobniej wszystkie warianty B20x)
+- Dell OptiPlex FX160 (najprawdopodobniej również niektóre warianty modelu FX170)
 - Fit-PC2 by CompuLab
 - HP ThinClient T5740 (tylko wersje ze starszym firmware, identyfikujące się jako "T5000 series")
 
@@ -27,7 +27,7 @@ Poniższe modele mają port USB 3.0 bez możliwości rozruchu systemu:
 
 - Acer Aspire ES1-131
 - Dell PowerEdge T-series, np. T310 (zależnie od wersji UEFI)
-- Dell PowerEdge R-series, modele sprzed 2012, np. R710
+- Dell PowerEdge R-series, np. R710, modele sprzed 2012
 - HP Microserver G8
 - płyty główne w standardzie Sandy Bridge z kontrolerem USB Asmedia 104x (lub podobnym, np.. [Asus P8H67-M PRO](https://www.komputronik.pl/product/119637/asus-p8h67-m-pro-rev-3-0.html))
 
