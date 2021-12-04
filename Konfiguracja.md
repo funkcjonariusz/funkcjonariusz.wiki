@@ -58,7 +58,7 @@ Poniższe repozytoria **nie są przeznaczone do bezpośredniego użytku**, ale j
 
 ## Instalacja repozytorium publicznego
 
-Do instalacji publicznego repozytorium konfiguracyjnego wystarczy jedno polecenie (wykonane z konsoli jako root na etapie [konfigurowania nowego dysku](https://github.com/drivebadger/drivebadger/wiki/Installing#second-stage---installing-and-configuring-drive-badger)):
+Do instalacji publicznego repozytorium konfiguracyjnego wystarczy jedno polecenie (wykonane z konsoli jako root na etapie [konfigurowania nowego dysku](Instalacja#faza-3-instalacja-funkcjonariusza)):
 
 `git clone https://github.com/drivebadger/nazwa-repozytorium /opt/drivebadger/config/nazwa-repozytorium`
 
