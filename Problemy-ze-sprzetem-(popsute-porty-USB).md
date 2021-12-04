@@ -3,7 +3,7 @@ Komputery z fizycznie uszkodzonymi wszystkimi portami USB trafiają się bardzo 
 Poniższe podpowiedzi powinny pomóc Ci dobrać racjonalny kosztowo zestaw właściwych kabli i przejściówek, które w razie czego pomogą Ci się uporać z takimi przypadkami.
 
 
-## Porty USB wyłączone w konfiguracji BIOS/UEFI (albo wyłączony jest sam rozruch z nich)
+## Porty USB (albo sam rozruch z nich) wyłączone w konfiguracji BIOS/UEFI
 
 
 Before trying to open your computer, check very carefully, if USB ports are enabled in BIOS or UEFI configuration.
