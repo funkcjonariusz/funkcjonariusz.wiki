@@ -2,7 +2,7 @@
 
 [Kali Linux](Kali-Linux) to gotowa platforma, dostarczająca:
 
-- sprawdzony, bardzo wygodny [system rozruchu](Proces-rozruchu-komputera), zaczerpnięty z systemu Debian, poszerzony o możliwość uruchomienia systemu w trybie Live, z podłączoną dodatkową partycją na dane i obsługą [szyfrowania tej partycji](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance)
+- sprawdzony, bardzo wygodny [system rozruchu](Proces-rozruchu-komputera), zaczerpnięty z systemu Debian, poszerzony o możliwość uruchomienia systemu w trybie Live, z podłączoną dodatkową partycją na dane i obsługą [szyfrowania tej partycji](Wydajnosc-LUKS)
 - cały podsystem `systemd`/`udevd` z Debiana (w tym reguły udevd) - czyli mechanizm, który po uruchomieniu systemu Linux analizuje sprzęt w komputerze, uruchamia sterowniki itd.
 - regularne aktualizacje całego oprogramowania systemowego - a więc cały bazowy system jest bardzo dobrze przetestowany, a błędy na bieżąco łatane
 
@@ -13,7 +13,7 @@ a więc niemal wszystko, co jest potrzebne do stworzenia takiego narzędzia. Zos
 
 Z przyczyn technicznych, projekt Funkcjonariusz jest podzielony na 2 osobne **produkty** - współdzielące ten sam [kod źródłowy](https://github.com/drivebadger/drivebadger), ale uruchamiane w inny sposób:
 
-- Funkcjonariusz jest instalowany na Twoim [dysku USB](Polecany-sprzet) i jest nakładką na Kali Linuxa (patrz wyżej). Narzędzie to, po uruchomieniu na komputerze ofiary, wykrywa [dyski twarde](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Komputery-testowe) i inne potencjalne źródła danych, po czym automatycznie zaczyna kopiować z nich dane na Twój dysk USB.
+- Funkcjonariusz jest instalowany na Twoim [dysku USB](Polecany-sprzet) i jest nakładką na Kali Linuxa (patrz wyżej). Narzędzie to, po uruchomieniu na komputerze ofiary, wykrywa [dyski twarde](Komputery-testowe) i inne potencjalne źródła danych, po czym automatycznie zaczyna kopiować z nich dane na Twój dysk USB.
 - [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki) jest instalowany na [Twoim komputerze](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware) (może to być komputer stacjonarny, laptop, albo nawet Raspberry Pi) i jest nakładką na Debiana, Ubuntu lub Raspbiana. Przygotowany w ten sposób komputer rozpoznaje podłączane [urządzenia mobilne](https://github.com/drivebadger/mobilebadger/wiki/Tested-systems) (Android, iPhone i inne), aparaty cyfrowe, oraz dyski USB - po czym automatycznie zaczyna kopiować z nich dane [na Twój dysk USB albo na wewnętrzną kartę pamięci](https://github.com/drivebadger/mobilebadger/wiki/Data-storage).
 
 
