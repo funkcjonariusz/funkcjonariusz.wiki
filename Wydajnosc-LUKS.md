@@ -28,20 +28,17 @@ Więcej ciekawych testów znajdziesz na [tej stronie](https://www.phoronix.com/s
 
 ## Problematyczny sprzęt
 
-Szyfrowanie LUKS wymaga działającego [generatora liczb losowych `crng`](https://wiki.archlinux.org/index.php/Random_number_generation). Na większości sprzętu, nawet bardzo starego, to działa bez żadnych problemów. Natomiast w trakcie testowania Funkcjonariusza na [różnych platformach sprzętowych](Komputery-testowe), zidentyfikowaliśmy kilka modeli komputerów, na których `crng` nie działa prawidłowo: 
+Szyfrowanie LUKS wymaga działającego [generatora liczb losowych `crng`](https://wiki.archlinux.org/index.php/Random_number_generation). Na większości sprzętu, nawet bardzo starego, to działa bez żadnych problemów. Natomiast w trakcie testowania Funkcjonariusza na [różnych platformach sprzętowych](Komputery-testowe), zidentyfikowaliśmy kilka modeli komputerów, na których `crng` nie działa prawidłowo.
 
-
-LUKS encryption requires working [crng](https://wiki.archlinux.org/index.php/Random_number_generation) random number generation subsystem. On most hardware, even very old, it works without any problems. However we identified some specific hardware platforms, that prevent crng from running properly: crash the host during boot, or simply allow entropy gathering too late to allow decryption of Kali Linux Persistent partition.
-
-Kali Linux, depending on chosen version and BIOS/UEFI settings, can boot either in graphical or text mode. In general, if it's able to run in graphical mode, it should be also able to properly handle LUKS partition. If it boots in text mode, then you should find similar message somewhere before asking for LUKS password:
+Kali Linux, zależnie od ustawień BIOS/UEFI, może w trakcie rozruchu wyświetlać ekran tekstowy (z typowymi komunikatami rozruchowymi jądra Linuxa, a następnie uruchamiania poszczególnych usług przez systemd) lub graficzny (z logotypem Kali Linux). W trybie tekstowym na większości komputerów, tuż przed pytaniem o hasło LUKS, zobaczysz następujący komunikat:
 
 `random: crng init done`
 
-On problematic hardware, you will instead see:
+Na problematycznych komputerach zobaczysz zamiast tego:
 
 `uninitialized urandom read (4 bytes read)`
 
-And then trying to enter password (no matter if valid or not) will always result in similar error:
+a następnie pytanie o hasło - przy czym niezależnie od tego, co odpowiesz, po wciśnięciu Enter zobaczysz mniej więcej taki komunikat błędu:
 
 ```
 Please unlock disk /dev/sda3:*****************************
@@ -49,13 +46,13 @@ There was an error decrypting /dev/sda3 ... Retry (Y/n)
 Not enough available memory to open a keyslot.
 ```
 
-There is no solution for that - to exfiltrate data in such cases you need to use **another drive, with unencrypted persistent partition**.
+Nie ma na to rozwiązania - po prostu aby być w stanie eksfiltrować dane z takich komputerów, przygotuj sobie jeden zapasowy dysk z Funkcjonariuszem, z **nieszyfrowaną partycją na dane**. I używaj go tylko jako [ostatniej szansy](Procedura-awaryjna).
 
 
-### List of hardware found problematic:
+### Lista problematycznego sprzętu
 
 1. Acer Aspire One D270
-2. Asus Eee Box B202
-3. Dell OptiPlex FX160 (possibly also FX170)
+2. Asus Eee Box B202 (najprawdopodobniej wszystkie warianty B20x)
+3. Dell OptiPlex FX160 (najprawdopodobniej również FX170)
 4. Fit-PC2 by CompuLab
-5. HP ThinClient T5740 (affects only older firmware "T5000 series")
+5. HP ThinClient T5740 (tylko wersje ze starszym firmware, identyfikujące się jako "T5000 series")
