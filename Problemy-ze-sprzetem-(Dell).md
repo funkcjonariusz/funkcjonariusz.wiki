@@ -28,7 +28,7 @@ Niektóre wersje serwerów Dell PowerEdge z wczesną wersją [UEFI](https://pl.w
 
 **Cały ekran jest czarny** i w ogóle nie pokazuje się niebieskie menu takie jak pokazane niżej.
 
-W przypadku sprzętu Della, problem też dotyczy głównie komputerów stacjonarnym z układami graficznymi Radeon, w kombinacji z niektórymi typami monitorów. Zobacz [opis tego problemu](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#kali-linux-shows-black-screen-instead-of-booting).
+W przypadku sprzętu Della, problem też dotyczy głównie komputerów stacjonarnym z układami graficznymi Radeon, w kombinacji z niektórymi typami monitorów. Zobacz [opis tego problemu](Problemy-ze-sprzetem-(uniwersalne)#kali-linux-pokazuje-czarny-ekran-i-si%C4%99-zawiesza).
 
 
 ## Kali Linux pokazuje czarną ramkę na tle menu rozruchowego i się zawiesza
