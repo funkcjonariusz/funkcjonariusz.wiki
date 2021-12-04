@@ -53,6 +53,6 @@ Nie ma na to rozwiązania - po prostu aby być w stanie eksfiltrować dane z tak
 
 1. Acer Aspire One D270
 2. Asus Eee Box B202 (najprawdopodobniej wszystkie warianty B20x)
-3. Dell OptiPlex FX160 (najprawdopodobniej również FX170)
+3. Dell OptiPlex FX160 (najprawdopodobniej również niektóre warianty modelu FX170)
 4. Fit-PC2 by CompuLab
 5. HP ThinClient T5740 (tylko wersje ze starszym firmware, identyfikujące się jako "T5000 series")
