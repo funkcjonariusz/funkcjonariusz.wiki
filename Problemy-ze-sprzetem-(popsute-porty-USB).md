@@ -24,30 +24,18 @@ Dla przykładu, autor tych słów używa prostego, chińskiego zestawu, który m
 #### Płyta główna
 
 Po otwarciu obudowy i udrożnieniu dostępu do złącz na płycie głównej, szukaj złącz krawędziowych w którymś z 6 formatów:
-- męskie, jednostronne, 4-pinowe lub 5-pinowe - pojedynczy port USB 2.0
-- męskie, dwustronne, 9-pinowe lub 10-pinowe - podwójny port USB 2.0
-- męskie dwustronne, 19-pinowe lub 20-pinowe - podwójny port USB 3.0
+- męskie, jednostronne, 4-pinowe (lub 5-pinowe) - pojedynczy port USB 2.0
+- męskie, dwustronne, 9-pinowe (lub 10-pinowe) - podwójny port USB 2.0
+- męskie dwustronne, 19-pinowe (lub 20-pinowe) - podwójny port USB 3.0
 
-<img src="https://whatsnext.pl/wp-content/uploads/2020/01/mniej-znane-zcza-na-pytach-gwnych-9.jpg" width="550">
-
-
-What you're looking for, are **internal USB goldpin connectors**. Because of 2 main reasons:
-- internal USB connectors are often always-enabled regardless of BIOS settings (especially in laptops, to connect internal keyboard)
-- if someone intentionally damaged all external USB ports, there is still a chance, that internal ports are untouched
-
-
-
-
-
-In "proper" connectors:
-- last pin on the right side is not connected
-- last pin on the left side is blind (doesn't exist, look at the below example)
-
-Unfortunately, some cheap motherboards use 5/10/20-pin connectors instead (with 2 unconnected pins).
+W przypadku złącz dwustronnych, szukaj takiego, które w jednym z rogów ma "brakujący" pin. Najczęściej spotykane jest złącze 9-pinowe, pasujące do takiej wtyczki:
 
 <img src="https://payload.pl/wp-content/uploads/2021/07/usb-9-pin.jpg" width="250">
 
-Recommended cables:
+W [tym artykule](https://whatsnext.pl/mniej-znane-zlacza-na-plytach-glownych/#more-305476) znajdziesz zdjęcia przykładowych złącz tego typu - najczęściej będą one zlokalizowane w pobliżu krawędzi płyty, po stronie przeciwległej do procesora.
+
+Od tych złącz powinieneś zacząć - najczęstsze sposoby uszkodzenia portów USB to ich zalanie klejem (żywicą, silikonem itp.), wyłamanie śrubokrętem lub innym narzędziem, albo odłączenie lub przecięcie kabli łączących je z płytą główną. Wszystkie te "zabezpieczenia" można prosto ominąć, dysponując trzema kablami:
+
 - [female 9-pin to male 19-pin](https://www.amazon.co.uk/Female-Motherboard-Adapter-Housing-Converter/dp/B079BLW9MF/ref=psdc_949408031_t1_B08GQQ4WVT)
 - [female 19-pin to 2x female USB 3.0](https://www.newegg.com/black-en-lab-10-inch-25cm-usb-cable/p/181-01CY-00002)
 - [female 4-pin to 1x female USB 2.0](https://www.bhphotovideo.com/c/product/1060193-REG/hp_em165aa_hp_internal_usb_port.html)
