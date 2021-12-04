@@ -27,9 +27,9 @@ Na tą chwilę nie ma na to żadnej metody obejścia. Jeśli chciałbyś przyczy
 
 ## 4. Porty USB fizycznie uszkodzone lub zablokowane
 
-Zobacz [tą stronę](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(damaged-USB-ports)).
+Zobacz [tą stronę](Problemy-ze-sprzetem-(popsute-porty-USB)).
 
 
 ## 5. Windows 10 edycja Home z TPM 2.0 i dyskiem twardym utkniętym w stanie "drive encryption suspended", brak możliwości pobrania klucza odzyskiwania
 
-Zobacz [tą stronę](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(HP)).
+Zobacz [tą stronę](Problemy-ze-sprzetem-(HP)).
