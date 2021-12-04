@@ -2,7 +2,7 @@ Szyfrowanie dysków twardych staje się z roku na rok coraz bardziej popularne. 
 
 Funkcjonariusz wspiera 4 najbardziej istotne metody szyfrowania (patrz poniższa tabela). Oczywiście samo "wsparcie" nie wystarczy - aby możliwa była eksfiltracja danych z zaszyfrowanego dysku, potrzebujesz klucza szyfrującego (najczęściej w postaci hasła, lub tzw. klucza odzyskiwania). Funkcjonariusz zapewnia pełną automatyzację obsługi takich kluczy (np. automatyczne wyszukanie klucza pasującego do danego dysku), ale **Twoją rolą jest dostarczenie kluczy** (np. zakup od przekupionego pracownika IT).
 
-Funkcjonariusz [zapewnia Ci pełne bezpieczeństwo](Procedura-awaryjna) na wypadek zagubienia lub odebrania Ci pod przymusem [dysku](Polecany-sprzet): partycja ze zbieranymi danymi, jak również z wgranymi kluczami szyfrującymi i z kodem samego Funkcjonariusza jest zaszyfrowana. Bez znajomości [hasła LUKS](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) nie jest możliwe udowodnienie faktu eksfiltracji danych ani odróżnienie Funkcjonariusza od zwykłego [Kali Linuxa](Kali-Linux).
+Funkcjonariusz [zapewnia Ci pełne bezpieczeństwo](Procedura-awaryjna) na wypadek zagubienia lub odebrania Ci pod przymusem [dysku](Polecany-sprzet): partycja ze zbieranymi danymi, jak również z wgranymi kluczami szyfrującymi i z kodem samego Funkcjonariusza jest zaszyfrowana. Bez znajomości [hasła LUKS](Wydajnosc-LUKS) nie jest możliwe udowodnienie faktu eksfiltracji danych ani odróżnienie Funkcjonariusza od zwykłego [Kali Linuxa](Kali-Linux).
 
 
 # Wspierane metody szyfrowania
