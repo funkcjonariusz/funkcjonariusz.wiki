@@ -48,11 +48,16 @@ Z elektrycznego punktu widzenia, standard USB 3.0 jest dużo bardziej skomplikow
 W takim przypadku przyda Ci się ten kabel [19 pinów żeńskich - 9 pinów męskich](https://www.amazon.co.uk/Diverse-Various-Inline-Adaptor-Cables/dp/B005N4Z65C/ref=psdc_949408031_t3_B079BLW9MF).
 
 
-## Internal USB ports are completely dead
+## Wewnętrzne porty USB są całkowicie martwe
 
-If internal USB ports also don't work, you have to disconnect internal drive(s) and connect them to another computer:
+Jeśli wszystkie wewnętrzne porty USB nie działają, masz jeszcze kilka opcji:
 
-- to native SATA interface
-- to USB, using SATA bridge (from [cheap one](https://cablematic.com/en/products/sata-cable-usb-20-data-and-power-DL031/) to [more advanced model](https://www.x-kom.pl/p/518557-przejsciowka-i-tec-adapter-usb-sata-iii.html), with own power supply, that can handle also 3.5-inch drives)
+1. Możesz spróbować przygotować sobie jeden z dysków z Funkcjonariuszem w postaci wewnętrznego dysku SSD (np. [Samsung SATA SSD 870 EVO](https://www.x-kom.pl/p/623727-dysk-ssd-samsung-500gb-25-sata-ssd-870-evo.html)), podłączanego do komputera przez [obudowę zewnętrzną](https://www.x-kom.pl/p/630982-obudowa-dysku-icy-box-obudowa-usb-30-do-25-hdd-ssd.html). Mając taki dysk, spróbuj go wyjąć z tej obudowy i podłączyć bezpośrednio do złącza SATA.
+
+2. Wymontuj z tego komputera dyski twarde i podłącz je go innego komputera:
+
+- natywnie do złącza SATA
+- przez USB, za pośrednictwem mostka SATA-USB ([taniego](https://cablematic.com/en/products/sata-cable-usb-20-data-and-power-DL031/) lub [nieco droższego](https://www.x-kom.pl/p/518557-przejsciowka-i-tec-adapter-usb-sata-iii.html), ale lepszego i z własnym zasilaczem, obsługującego również dyski 3.5-calowe)
+
 
 Unfortunately, moving the drive to another computer won't work with TPM chip (if that drive is encrypted using [Bitlocker](Szyfrowanie-dyskow-(Bitlocker))).
