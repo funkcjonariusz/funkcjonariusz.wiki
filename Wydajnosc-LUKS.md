@@ -1,8 +1,8 @@
-## Overview
+Schemat szyfrowania LUKS oparty jest na algorytmie AES-256. AES (Advanced Encryption Standard), czy bardziej precyzyjnie Rijndael, został wybrany z uwagi na połączenie oczekiwanego poziomu bezpieczeństwa z bardzo dobrą wydajnością procesów szyfrowania i deszyfrowania - a do tego algorytm ten jest tak zaprojektowany, że relatywnie łatwo jest go zaimplementować sprzętowo. W efekcie od czasu jego wyboru jako standard FIPS-197, powstał cały szereg różnych rozwiązań sprzętowych, włączając w to [rozszerzenie AES-NI](https://www.intel.pl/content/www/pl/pl/architecture-and-technology/advanced-encryption-standard-aes/data-protection-aes-general-technology.html) dla wielu (obecnie [większości](https://www.cyberciti.biz/faq/how-to-find-out-aes-ni-advanced-encryption-enabled-on-linux-system/)) procesorów Intela.
 
-LUKS encryption scheme is based on AES-256 algorithm. AES, or more precisely Rijndael, was chosen because it combines expected security level with very good encryption and decryption performance. Since it is relatively easy to implement, several hardware acceleration solutions were made, including [AES-NI extension for most modern CPUs](https://www.cyberciti.biz/faq/how-to-find-out-aes-ni-advanced-encryption-enabled-on-linux-system/).
+Funkcjonariusz z jednej strony potrafi eksfiltrować dane z [dysków zaszyfrowanych LUKS](Szyfrowanie-dyskow) (oraz trzema innymi popularnymi metodami), z drugiej zaś używa szyfrowania LUKS, aby chronić Twoje dane przed dostępem osób trzecich - a więc pośrednio Ciebie przed[ konsekwencjami utraty nośnika](Procedura-awaryjna).
 
-Drive Badger uses LUKS encryption to protect exfiltrated data, stored on Kali Linux Persistent partition, from being accessed by any third party person (see [Emergency procedure](Procedura-awaryjna) for more details).
+
 
 ## LUKS vs no encryption - performance comparison
 
