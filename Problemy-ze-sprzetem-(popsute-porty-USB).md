@@ -9,11 +9,11 @@ Zanim zabierzesz się za otwieranie obudowy komputera, zajrzyj do ustawień BIOS
 
 Coraz więcej producentów komputerów umożliwia całkowite wyłączenie portów USB, albo samo wyłączenie rozruchu z nich, ze względów bezpieczeństwa - właśnie przeciwko takim narzędziom jak Funkcjonariusz, aby utrudnić potencjalną kradzież danych. Niektóre z takich komputerów, laptopy Sony Vaio z kilku ostatnich lat, czy wiele modeli [serwerów HP ProLiant](Problemy-ze-sprzetem-(HP-ProLiant)), posiada 2 osobne ustawienia w konfiguracji BIOS: jedno włączające port USB i drugie zezwalające na rozruch z tego portu.
 
-## External USB ports are physically damaged, disconnected etc.
+## Zewnętrzne porty USB są fizycznie uszkodzone lub odłączone
 
-If BIOS reconfiguration wasn't enough, it's time to open the computer case.
+Jeśli rekonfiguracja BIOS nie wystarczyła, czas otworzyć obudowę komputera.
 
-First of all, you should have a set of basic computer screwdrivers. Nothing special, unless you also want to deal with Apple hardware - just basic ones. For example, author of these words uses a very similar Chinese set, [bought in Poland for just $2](https://allegro.pl/oferta/wkretaki-precyzyjne-torx-imbus-srubokrety-31-sztuk-9858039586):
+Przygotowując się do realnego ataku, powinieneś zaopatrzyć się w zestaw śrubokrętów precyzyjnych. Jeśli nie zamierzasz otwierać komputerów Apple, nie potrzebujesz nic specjalnego - nie musi to być zestaw ani szczególnie bogaty w końcówki (będziesz potrzebował maksymalnie kilkunastu typowych, obecnych w praktycznie każdym zestawie), ani szczególnie trwały. Ważne, aby był lekki i łatwy w transporcie. Dla przykładu, autor tych słów używa prostego, chińskiego zestawu, który można w Polsce [kupić za mniej niż 10 zł](https://allegro.pl/oferta/wkretaki-precyzyjne-torx-imbus-srubokrety-31-sztuk-9858039586):
 
 <img src="https://payload.pl/wp-content/uploads/2021/07/wkretaki-precyzyjne.jpg" width="250">
 
