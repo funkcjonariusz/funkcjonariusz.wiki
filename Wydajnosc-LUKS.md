@@ -6,27 +6,28 @@ Funkcjonariusz z jednej strony potrafi eksfiltrować dane z [dysków zaszyfrowan
 
 Na procesorach wspierających AES-NI, szyfrowanie LUKS będzie powodować większe obciążenie procesora (widoczne szczególnie gdy komputer pracuje w trybie graficznym, albo obsługuje jednocześnie jakieś intensywne obliczeniowo aplikacje), natomiast nie powinno w żaden sposób spowalniać procesów I/O - szczególnie że wąskim gardłem i tak są napędy dyskowe oraz kontrolery SATA.
 
+Aby to zweryfikować, przeprowadziliśmy kilka testów:
 
-
-Just to make sure, we performed some real tests:
-
-- Core 2 Duo E8400, 4GB RAM (standard Dell OptiPlex 780)
-- copying from Samsung SSD 850 EVO 500GB
-- copying to [Samsung Portable SSD T5](Polecany-sprzet#rekomendowane-dyski-zewnętrzne-ssd---modele-uniwersalne) 1TB USB 3.1, connected to USB 2.0 port (with UASP enabled)
-- set of files - as for typical Windows C++ developer:
+- Core 2 Duo E8400, 4GB RAM (standardowy komputer Dell OptiPlex 780)
+- eksfiltracja danych z dysku Samsung SSD 850 EVO 500GB
+- na dysk [Samsung Portable SSD T5](Polecany-sprzet#rekomendowane-dyski-zewnętrzne-ssd---modele-uniwersalne) 1TB USB 3.1, ale podłączony do portu USB 2.0 (z obsługą protokołu UASP)
+- zestaw plików typowy dla programisty aplikacji C++ dla systemu Windows w niewielkiej firmie:
   - Windows 10 Home
-  - Visual Studio with many additional tools
+  - Visual Studio z dużą ilością zainstalowanych dodatków
   - Embarcadero RAD Studio
-  - total 27GB of data in ~134000 files (after applying rsync exclusions)
+  - łącznie 27GB danych w ~134000 plikach (już po zaaplikowaniu reguł wykluczeń rsync)
 
-Average results (lower time is better):
+Porównaliśmy ze sobą 2 warianty: w pierwszym oba dyski były nieszyfrowane. W drugim dysk docelowy (T5) był szyfrowany LUKS (`aes-xts-plain64` z [kluczem 512 bitów](https://wiki.archlinux.org/title/dm-crypt/Device_encryption#Encryption_options_for_LUKS_mode), algorytmem hashującym `sha512` i czasem przetwarzania hasła zwiększonym do 5 sekund).
 
-1. No encryption - 14m 5s.
-2. LUKS encryption - 14m 2s. However CPU usage and system load were noticeably bigger.
+Uśrednione wyniki czasowe (mniejszy czas jest lepszy):
 
-You can see more interesting benchmarks [here](https://www.phoronix.com/scan.php?page=article&item=ubuntu-1804-encrypt&num=2).
+1. Bez szyfrowania - 14m 5s.
+2. Z szyfrowaniem LUKS - 14m 2s. Natomiast obciążenie całego systemu było zauważalnie większe.
 
-## Problematic hardware
+Więcej ciekawych testów znajdziesz na [tej stronie](https://www.phoronix.com/scan.php?page=article&item=ubuntu-1804-encrypt&num=2).
+
+## Problematyczny sprzęt
+
 
 LUKS encryption requires working [crng](https://wiki.archlinux.org/index.php/Random_number_generation) random number generation subsystem. On most hardware, even very old, it works without any problems. However we identified some specific hardware platforms, that prevent crng from running properly: crash the host during boot, or simply allow entropy gathering too late to allow decryption of Kali Linux Persistent partition.
 
