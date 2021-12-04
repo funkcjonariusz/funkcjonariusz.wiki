@@ -8,7 +8,7 @@ Na procesorach wspierających AES-NI, szyfrowanie LUKS będzie powodować więks
 
 Aby to zweryfikować, przeprowadziliśmy kilka testów:
 
-- Core 2 Duo E8400, 4GB RAM (standardowy komputer Dell OptiPlex 780)
+- Core 2 Duo E8400, 4GB RAM (standardowy komputer Dell OptiPlex 780, wyprodukowany w 2010)
 - eksfiltracja danych z dysku Samsung SSD 850 EVO 500GB
 - na dysk [Samsung Portable SSD T5](Polecany-sprzet#rekomendowane-dyski-zewnętrzne-ssd---modele-uniwersalne) 1TB USB 3.1, ale podłączony do portu USB 2.0 (z obsługą protokołu UASP)
 - zestaw plików typowy dla programisty aplikacji C++ dla systemu Windows w niewielkiej firmie:
