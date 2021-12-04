@@ -14,12 +14,12 @@ Funkcjonariusz został przetestowany na następującym sprzęcie:
 | Typ     | Model   | CPU           | Komentarze |
 | ------- | ------- | ------------- | ---------- |
 | laptop  | Acer Aspire ES1-131 | Pentium N3700 |  |
-|  | Acer Aspire One D270 | Atom N2600 | [nie działa LUKS](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#problems-with-luks-encryption) |
+|  | Acer Aspire One D270 | Atom N2600 | [nie działa LUKS](Problemy-ze-sprzetem-(uniwersalne)#problemy-z-szyfrowaniem-luks) |
 |  | Dell Inspiron 1545 | Pentium T4400 |  |
 |  | Dell Latitude 5400 | Core i7-8665U |  |
 |  | Fujitsu LifeBook A512 | Core i3-3110M |  |
 |  | HP Compaq 8510p | Core 2 Duo T7700 | [uruchamia się tylko wersja 32-bitowa](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(HP-Compaq)#kali-linux-hangs-in-boot-menu-after-choosing-option) |
-|  | HP 14s-fq0xxx | AMD Ryzen 7 4700U | [potencjalny problem z Windows Home](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(HP)) |
+|  | HP 14s-fq0xxx | AMD Ryzen 7 4700U | [potencjalny problem z Windows Home](Problemy-ze-sprzetem-(HP)) |
 |  | Intel Classmate PC | Atom N450 |  |
 |  | Lenovo V14-IIL | Core i5-1035G1 |  |
 |  | Lenovo Z50-70 | Core i5-4210U |  |
@@ -28,11 +28,11 @@ Funkcjonariusz został przetestowany na następującym sprzęcie:
 |  | MSI Leopard GL75 10SCXR | Core i7-10750H |  |
 |  | MSI Omen GL75 9SC | Core i7-9750H | [niektóre porty USB nie pozwalają na rozruch](https://github.com/drivebadger/drivebadger/wiki/Hardware-test-log#msi-omen-gl75-9sc-core-i7-9750h) |
 | convertible | Lenovo IdeaPad MIIX 300-10IBY | Atom Z3735F | |
-| cienki klient | Asus Eee Box B202 | Atom N270 | [nie działa LUKS](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#problems-with-luks-encryption) |
-|  | Dell OptiPlex FX160 | Atom 230 | [nie działa LUKS](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#problems-with-luks-encryption) |
-|  | Fit-PC2 by CompuLab | Atom Z530 | [nie działa LUKS](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#problems-with-luks-encryption), [inne problemy](https://github.com/drivebadger/drivebadger/wiki/Hardware-test-log) |
+| cienki klient | Asus Eee Box B202 | Atom N270 | [nie działa LUKS](Problemy-ze-sprzetem-(uniwersalne)#problemy-z-szyfrowaniem-luks) |
+|  | Dell OptiPlex FX160 | Atom 230 | [nie działa LUKS](Problemy-ze-sprzetem-(uniwersalne)#problemy-z-szyfrowaniem-luks) |
+|  | Fit-PC2 by CompuLab | Atom Z530 | [nie działa LUKS](Problemy-ze-sprzetem-(uniwersalne)#problemy-z-szyfrowaniem-luks), [inne problemy](https://github.com/drivebadger/drivebadger/wiki/Hardware-test-log) |
 |  | HP ThinClient T510 | VIA Eden X2 |  |
-|  | HP ThinClient T5740 | Atom N280 | firmware "T5000 series", [nie działa LUKS](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(universal)#problems-with-luks-encryption) |
+|  | HP ThinClient T5740 | Atom N280 | firmware "T5000 series", [nie działa LUKS](Problemy-ze-sprzetem-(uniwersalne)#problemy-z-szyfrowaniem-luks) |
 |  | HP ThinClient T5740e | Atom N280 |  |
 | desktop | Dell OptiPlex 780 | Core 2 Duo E8400 |  |
 |  | Dell OptiPlex 7010 | Core i3-3220 |  |
