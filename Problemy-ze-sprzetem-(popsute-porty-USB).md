@@ -41,11 +41,11 @@ Od tych złącz powinieneś zacząć - najczęstsze sposoby uszkodzenia portów 
 - [4 piny żeńskie - pojedynczy żeński port USB 2.0](https://www.bhphotovideo.com/c/product/1060193-REG/hp_em165aa_hp_internal_usb_port.html)
 
 
-## Internal USB 3.0 ports are partially damaged
+## Wewnęrzne porty USB 3.0 są częściowo uszkodzone
 
-From the electric perspective, USB 3.0 is much more complicated than USB 2.0. It is possible, that some signal lines from USB 3.0 are damaged, but port is still able to work in USB 2.0 mode.
+Z elektrycznego punktu widzenia, standard USB 3.0 jest dużo bardziej skomplikowany od USB 2.0, a układy buforujące sygnał bardziej delikatne. Zdarza się (choć rzadko), że niektóre linie sygnałowe od USB 3.0 ulegną uszkodzeniu, ale port nadal jest w stanie działać w trybie kompatybilności z USB 2.0.
 
-In such case, we also recommend this [female 19-pin to male 9-pin](https://www.amazon.co.uk/Diverse-Various-Inline-Adaptor-Cables/dp/B005N4Z65C/ref=psdc_949408031_t3_B079BLW9MF) cable.
+W takim przypadku przyda Ci się ten kabel [19 pinów żeńskich - 9 pinów męskich](https://www.amazon.co.uk/Diverse-Various-Inline-Adaptor-Cables/dp/B005N4Z65C/ref=psdc_949408031_t3_B079BLW9MF).
 
 
 ## Internal USB ports are completely dead
