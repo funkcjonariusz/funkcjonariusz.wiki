@@ -28,7 +28,7 @@ Po otwarciu obudowy i udrożnieniu dostępu do złącz na płycie głównej, szu
 - męskie, dwustronne, 9-pinowe lub 10-pinowe - podwójny port USB 2.0
 - męskie dwustronne, 19-pinowe lub 20-pinowe - podwójny port USB 3.0
 
-<img src="https://whatsnext.pl/wp-content/uploads/2020/01/mniej-znane-zcza-na-pytach-gwnych-9.jpg" width="400">
+<img src="https://whatsnext.pl/wp-content/uploads/2020/01/mniej-znane-zcza-na-pytach-gwnych-9.jpg" width="450">
 
 
 What you're looking for, are **internal USB goldpin connectors**. Because of 2 main reasons:
