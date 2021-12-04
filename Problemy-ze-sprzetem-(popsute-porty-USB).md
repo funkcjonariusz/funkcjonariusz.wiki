@@ -5,11 +5,9 @@ Poniższe podpowiedzi powinny pomóc Ci dobrać racjonalny kosztowo zestaw wła�
 
 ## Porty USB (albo sam rozruch z nich) wyłączone w konfiguracji BIOS/UEFI
 
+Zanim zabierzesz się za otwieranie obudowy komputera, zajrzyj do ustawień BIOS lub UEFI (jeśli nie są [zabezpieczone hasłem](https://www.dell.com/support/kbdoc/pl-pl/000124377/jak-zresetowac-system-bios-lub-cmos-i-wyczyscic-pamiec-nvram-w-komputerach-firmy-dell)), czy przypadkiem porty USB nie został wyłączone programowo.
 
-Before trying to open your computer, check very carefully, if USB ports are enabled in BIOS or UEFI configuration.
-
-Most computer vendors allow to disable or restricts external USB ports for security reasons. Some of them, eg. newer models of Sony Vaio laptops, or many models of [HP ProLiant servers](Problemy-ze-sprzetem-(HP-ProLiant)), have 2 separate switches in BIOS configuration: to enable USB ports and to enable booting from USB ports.
-
+Coraz więcej producentów komputerów umożliwia całkowite wyłączenie portów USB, albo samo wyłączenie rozruchu z nich, ze względów bezpieczeństwa - właśnie przeciwko takim narzędziom jak Funkcjonariusz, aby utrudnić potencjalną kradzież danych. Niektóre z takich komputerów, laptopy Sony Vaio z kilku ostatnich lat, czy wiele modeli [serwerów HP ProLiant](Problemy-ze-sprzetem-(HP-ProLiant)), posiada 2 osobne ustawienia w konfiguracji BIOS: jedno włączające port USB i drugie zezwalające na rozruch z tego portu.
 
 ## External USB ports are physically damaged, disconnected etc.
 
