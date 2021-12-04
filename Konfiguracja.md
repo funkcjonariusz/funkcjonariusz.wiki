@@ -93,7 +93,7 @@ GIT_SSH=/opt/drivebadger/internal/git/helper.sh \
 
 ## Aktualizacja konfiguracji
 
-Do aktualizacji służy skrypt `/opt/drivebadger/update.sh`, uruchamiany z konsoli jako użytkownik root. Skrypt ten aktualizuje po kolei wszystkie repozytoria konfiguracyjne, a także [hooki](Hooki), [injectory](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) i moduły zewnętrzne, a następnie przebudowuje [pliki UUID](https://github.com/drivebadger/mobilebadger/wiki/Data-storage) używane przez [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki).
+Do aktualizacji służy skrypt `/opt/drivebadger/update.sh`, uruchamiany z konsoli jako użytkownik root. Skrypt ten aktualizuje po kolei wszystkie repozytoria konfiguracyjne, a także [hooki](Hooki), [injectory](Modyfikacja-systemu-plikow) i moduły zewnętrzne, a następnie przebudowuje [pliki UUID](https://github.com/drivebadger/mobilebadger/wiki/Data-storage) używane przez [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki).
 
 
 # Tworzenie własnych plików konfiguracyjnych
