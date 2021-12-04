@@ -2,11 +2,11 @@ Schemat szyfrowania LUKS oparty jest na algorytmie AES-256. AES (Advanced Encryp
 
 Funkcjonariusz z jednej strony potrafi eksfiltrować dane z [dysków zaszyfrowanych LUKS](Szyfrowanie-dyskow) (oraz trzema innymi popularnymi metodami), z drugiej zaś używa szyfrowania LUKS, aby chronić Twoje dane przed dostępem osób trzecich - a więc pośrednio Ciebie przed[ konsekwencjami utraty nośnika](Procedura-awaryjna).
 
+## LUKS czy brak szyfrowania - porównanie wydajności
+
+Na procesorach wspierających AES-NI, szyfrowanie LUKS będzie powodować większe obciążenie procesora (widoczne szczególnie gdy komputer pracuje w trybie graficznym, albo obsługuje jednocześnie jakieś intensywne obliczeniowo aplikacje), natomiast nie powinno w żaden sposób spowalniać procesów I/O - szczególnie że wąskim gardłem i tak są napędy dyskowe oraz kontrolery SATA.
 
 
-## LUKS vs no encryption - performance comparison
-
-On AES-NI-compatible CPUs, LUKS encryption costs more intensive CPU usage (which can be visible, especially if the computer works in graphical mode, or runs other CPU-intensive applications), but shouldn't slow down I/O processes.
 
 Just to make sure, we performed some real tests:
 
