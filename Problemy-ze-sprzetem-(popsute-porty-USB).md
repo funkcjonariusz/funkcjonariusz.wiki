@@ -13,7 +13,9 @@ Coraz więcej producentów komputerów umożliwia całkowite wyłączenie portó
 
 Jeśli rekonfiguracja BIOS nie wystarczyła, czas otworzyć obudowę komputera.
 
-Przygotowując się do realnego ataku, powinieneś zaopatrzyć się w zestaw śrubokrętów precyzyjnych. Jeśli nie zamierzasz otwierać komputerów Apple, nie potrzebujesz nic specjalnego - nie musi to być zestaw ani szczególnie bogaty w końcówki (będziesz potrzebował maksymalnie kilkunastu typowych, obecnych w praktycznie każdym zestawie), ani szczególnie trwały. Ważne, aby był lekki i łatwy w transporcie. Dla przykładu, autor tych słów używa prostego, chińskiego zestawu, który można w Polsce [kupić za mniej niż 10 zł](https://allegro.pl/oferta/wkretaki-precyzyjne-torx-imbus-srubokrety-31-sztuk-9858039586):
+Przygotowując się do realnego ataku, powinieneś zaopatrzyć się w zestaw śrubokrętów precyzyjnych. Jeśli nie zamierzasz otwierać komputerów Apple, nie potrzebujesz nic specjalnego - nie musi to być zestaw ani szczególnie bogaty w końcówki (będziesz potrzebował maksymalnie kilkunastu typowych, obecnych w praktycznie każdym zestawie), ani szczególnie trwały. Ważne, aby był lekki i łatwy w transporcie.
+
+Dla przykładu, autor tych słów używa prostego, chińskiego zestawu, który można w Polsce [kupić za mniej niż 10 zł](https://allegro.pl/oferta/wkretaki-precyzyjne-torx-imbus-srubokrety-31-sztuk-9858039586):
 
 <img src="https://payload.pl/wp-content/uploads/2021/07/wkretaki-precyzyjne.jpg" width="250">
 
