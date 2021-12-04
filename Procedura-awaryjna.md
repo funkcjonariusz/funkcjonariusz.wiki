@@ -12,7 +12,7 @@ Partycja na eksfiltrowane dane na Twoim dysku jest zaszyfrowana, aby chronić te
 
 - ktoś zna właściwe hasło LUKS (pamiętaj o https://xkcd.com/538/)
 - dysk został przechwycony na gorącym uczynku (Funkcjonariusz mógł już zakończyć pracę, ale komputer pozostaje cały czas włączony)
-- używasz nieszyfrowanej partycji (jest to niezbędne na niektórych [starych komputerach](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance#list-of-hardware-found-problematic))
+- używasz nieszyfrowanej partycji (jest to niezbędne na niektórych [starych komputerach](Wydajnosc-LUKS))
 
 2. Pamiętaj, że nadal będziesz musiał sensownie wytłumaczyć, dlaczego próbowałeś uruchamiać [Kali Linuxa](Kali-Linux) na czyimś komputerze bez jego wiedzy i zgody.
 
