@@ -13,20 +13,31 @@ Coraz więcej producentów komputerów umożliwia całkowite wyłączenie portó
 
 Jeśli rekonfiguracja BIOS nie wystarczyła, czas otworzyć obudowę komputera.
 
+#### Narzędzia
+
 Przygotowując się do realnego ataku, powinieneś zaopatrzyć się w zestaw śrubokrętów precyzyjnych. Jeśli nie zamierzasz otwierać komputerów Apple, nie potrzebujesz nic specjalnego - nie musi to być zestaw ani szczególnie bogaty w końcówki (będziesz potrzebował maksymalnie kilkunastu typowych, obecnych w praktycznie każdym zestawie), ani szczególnie trwały. Ważne, aby był lekki i łatwy w transporcie.
 
 Dla przykładu, autor tych słów używa prostego, chińskiego zestawu, który można w Polsce [kupić za mniej niż 10 zł](https://allegro.pl/oferta/wkretaki-precyzyjne-torx-imbus-srubokrety-31-sztuk-9858039586):
 
 <img src="https://payload.pl/wp-content/uploads/2021/07/wkretaki-precyzyjne.jpg" width="250">
 
+#### Płyta główna
+
+Po otwarciu obudowy i udrożnieniu dostępu do złącz na płycie głównej, szukaj złącz krawędziowych w którymś z 6 formatów:
+- męskie, jednostronne, 4-pinowe lub 5-pinowe - pojedynczy port USB 2.0
+- męskie, dwustronne, 9-pinowe lub 10-pinowe - podwójny port USB 2.0
+- męskie dwustronne, 19-pinowe lub 20-pinowe - podwójny port USB 3.0
+
+<img src="https://whatsnext.pl/wp-content/uploads/2020/01/mniej-znane-zcza-na-pytach-gwnych-9.jpg" width="400">
+
+
 What you're looking for, are **internal USB goldpin connectors**. Because of 2 main reasons:
 - internal USB connectors are often always-enabled regardless of BIOS settings (especially in laptops, to connect internal keyboard)
 - if someone intentionally damaged all external USB ports, there is still a chance, that internal ports are untouched
 
-Now, there are 6 common types of goldpin USB motherboard connectors:
-- male single-side 4-pin (or 5-pin) - single USB 2.0
-- male double-side 9-pin (or 10-pin) - double USB 2.0
-- male double-side 19-pin (or 20-pin) - double USB 3.0
+
+
+
 
 In "proper" connectors:
 - last pin on the right side is not connected
