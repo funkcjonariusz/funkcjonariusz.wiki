@@ -10,13 +10,13 @@ Jeśli masz problem i nie możesz znaleźć tu jego opisu, przejrzyj też strony
 
 ## Problemy z szyfrowaniem LUKS
 
-Niektóre (głównie stare, 32-bitowe, z 1 GB RAM lub mniej) komputery nie obsługują [szyfrowania LUKS](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance), m.in.:
+Niektóre (głównie stare, 32-bitowe, z 1 GB RAM lub mniej) komputery nie obsługują [szyfrowania LUKS](Wydajnosc-LUKS), m.in.:
 
 - Acer Aspire One D270
 - Asus Eee Box B202
 - Dell OptiPlex FX160
 - Fit-PC2 by CompuLab
-- HP ThinClient T5740 (affects only older firmware "T5000 series")
+- HP ThinClient T5740 (tylko wersje ze starszym firmware, identyfikujące się jako "T5000 series")
 
 **Rozwiązanie:** takie komputery musisz obsłużyć osobnym dyskiem USB, z nieszyfrowaną partycją z danymi (wystarczy tylko jeden, z wersją 32-bitową). Nie zapomnij zapoznać się z [procedurą awaryjną](Procedura-awaryjna), aby zrozumieć potencjalne konsekwencje braku szyfrowania. **Wszędzie tam, gdzie to tylko możliwe, używaj wersji szyfrowanej.**
 
