@@ -1,9 +1,10 @@
-Computers with physically damaged all USB ports are rare - however they still exist in the real world. The below guide should help you choose proper cables, that could help you with such computer.
+Komputery z fizycznie uszkodzonymi wszystkimi portami USB trafiają się bardzo rzadko - ale już całkiem realne jest ryzyko natknięcia się na komputer, w którym ktoś celowo te porty odłączył, po prostu odpinając odpowiednie kable od płyty głównej.
 
-But let's start from the simplest case.
+Poniższe podpowiedzi powinny pomóc Ci dobrać racjonalny kosztowo zestaw właściwych kabli i przejściówek, które w razie czego pomogą Ci się uporać z takimi przypadkami.
 
 
-## USB ports are disabled in BIOS/UEFI (or only booting from them is disabled)
+## Porty USB wyłączone w konfiguracji BIOS/UEFI (albo wyłączony jest sam rozruch z nich)
+
 
 Before trying to open your computer, check very carefully, if USB ports are enabled in BIOS or UEFI configuration.
 
