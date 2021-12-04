@@ -17,7 +17,7 @@ Aby to zweryfikować, przeprowadziliśmy kilka testów:
   - Embarcadero RAD Studio
   - łącznie 27GB danych w ~134000 plikach (już po zaaplikowaniu reguł wykluczeń rsync)
 
-Porównaliśmy ze sobą 2 warianty: w pierwszym oba dyski były nieszyfrowane. W drugim dysk docelowy (T5) był szyfrowany LUKS (`aes-xts-plain64` z [kluczem 512 bitów](https://wiki.archlinux.org/title/dm-crypt/Device_encryption#Encryption_options_for_LUKS_mode), algorytmem hashującym `sha512` i czasem przetwarzania hasła zwiększonym do 5 sekund).
+Porównaliśmy ze sobą 2 warianty: w pierwszym oba dyski były nieszyfrowane. W drugim dysk docelowy (T5) był szyfrowany LUKS (`aes-xts-plain64` z [kluczem 512 bitów](https://wiki.archlinux.org/title/dm-crypt/Device_encryption#Encryption_options_for_LUKS_mode), algorytmem hashującym `sha512` i czasem przetwarzania hasła zwiększonym do 5 sekund - dokładnie takie ustawienia sugerujemy w [instrukcji instalacji](Instalacja#dobra-rada)).
 
 Uśrednione wyniki czasowe (mniejszy czas jest lepszy):
 
@@ -27,6 +27,8 @@ Uśrednione wyniki czasowe (mniejszy czas jest lepszy):
 Więcej ciekawych testów znajdziesz na [tej stronie](https://www.phoronix.com/scan.php?page=article&item=ubuntu-1804-encrypt&num=2).
 
 ## Problematyczny sprzęt
+
+Szyfrowanie LUKS wymaga działającego [generatora liczb losowych `crng`](https://wiki.archlinux.org/index.php/Random_number_generation). Na większości sprzętu, nawet bardzo starego, to działa bez żadnych problemów. Natomiast w trakcie testowania Funkcjonariusza na [różnych platformach sprzętowych](Komputery-testowe), zidentyfikowaliśmy kilka modeli komputerów, na których `crng` nie działa prawidłowo: 
 
 
 LUKS encryption requires working [crng](https://wiki.archlinux.org/index.php/Random_number_generation) random number generation subsystem. On most hardware, even very old, it works without any problems. However we identified some specific hardware platforms, that prevent crng from running properly: crash the host during boot, or simply allow entropy gathering too late to allow decryption of Kali Linux Persistent partition.
