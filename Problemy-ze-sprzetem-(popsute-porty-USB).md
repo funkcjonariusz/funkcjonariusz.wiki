@@ -36,9 +36,9 @@ W [tym artykule](https://whatsnext.pl/mniej-znane-zlacza-na-plytach-glownych/#mo
 
 Od tych złącz powinieneś zacząć - najczęstsze sposoby uszkodzenia portów USB to ich zalanie klejem (żywicą, silikonem itp.), wyłamanie śrubokrętem lub innym narzędziem, albo odłączenie lub przecięcie kabli łączących je z płytą główną. Wszystkie te "zabezpieczenia" można prosto ominąć, dysponując trzema kablami:
 
-- [female 9-pin to male 19-pin](https://www.amazon.co.uk/Female-Motherboard-Adapter-Housing-Converter/dp/B079BLW9MF/ref=psdc_949408031_t1_B08GQQ4WVT)
-- [female 19-pin to 2x female USB 3.0](https://www.newegg.com/black-en-lab-10-inch-25cm-usb-cable/p/181-01CY-00002)
-- [female 4-pin to 1x female USB 2.0](https://www.bhphotovideo.com/c/product/1060193-REG/hp_em165aa_hp_internal_usb_port.html)
+- [9 pinów żeńskich - 19 pinów męskich](https://www.amazon.co.uk/Female-Motherboard-Adapter-Housing-Converter/dp/B079BLW9MF/ref=psdc_949408031_t1_B08GQQ4WVT)
+- [19 pinów żeńskich - podwójny żeński port USB 3.0](https://www.newegg.com/black-en-lab-10-inch-25cm-usb-cable/p/181-01CY-00002)
+- [4 piny żeńskie - pojedynczy żeński port USB 2.0](https://www.bhphotovideo.com/c/product/1060193-REG/hp_em165aa_hp_internal_usb_port.html)
 
 
 ## Internal USB 3.0 ports are partially damaged
