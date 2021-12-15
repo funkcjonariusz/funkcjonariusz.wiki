@@ -11,7 +11,7 @@ Poszczególne typy plików konfiguracyjnych są rozpoznawane po nazwach:
 - `veracrypt.keys` - [hasła VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt))
 - `luks.keys` - [hasła LUKS](Szyfrowanie-dyskow-(LUKS))
 - `ignore.uuid` - partycje ignorowane przez [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki) (np. z obrazem samego [Kali Linuxa](Kali-Linux))
-- `target.uuid` - partycje [docelowe na dane](https://github.com/drivebadger/mobilebadger/wiki/Data-storage) dla Funkcjonariusza Mobilnego
+- `target.uuid` - partycje [docelowe na dane](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych) dla Funkcjonariusza Mobilnego
 
 Każdy z powyższych plików może występować w więcej niż jednym repozytorium - **zawartość wielu plików jest wówczas łączona**. Większość plików (z wyjątkiem `exclude.list`) obsługuje komentarze i puste linie - są one wycinane podczas ładowania konfiguracji.
 
@@ -42,14 +42,14 @@ Poniższe repozytoria są rozwijane jako element projektu, możesz więc polega�
 - [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - reguły wykluczające różnego rodzaju pliki robocze, indeksy itp. związane z programowaniem
 - [`exclude-user`](https://github.com/drivebadger/exclude-user) - reguły wykluczające pliki multimedialne (z wyjątkiem zdjęć), gry i ich launchery, dane telemetryczne, pliki cache i inne związane z bieżącą aktywnością użytkownika
 - [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - reguły wykluczające pliki związane z systemami ERP
-- [`ignore-known`](https://github.com/drivebadger/ignore-known) - lista dobrze znanych UUID-ów dla [Funkcjonariusza Mobilnego](https://github.com/drivebadger/mobilebadger/wiki/Data-storage)
+- [`ignore-known`](https://github.com/drivebadger/ignore-known) - lista dobrze znanych UUID-ów dla [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych)
 
 
 ## Repozytoria demonstracyjne
 
 Poniższe repozytoria **nie są przeznaczone do bezpośredniego użytku**, ale jako przykłady. Docelowe repozytoria powinieneś stworzyć od zera - ze względów bezpieczeństwa powinny to być repozytoria prywatne.
 
-- [`target-demo`](https://github.com/drivebadger/target-demo) - przykładowa konfiguracja dysków używanych do ataku dla [Funkcjonariusza Mobilnego](https://github.com/drivebadger/mobilebadger/wiki/Data-storage)
+- [`target-demo`](https://github.com/drivebadger/target-demo) - przykładowa konfiguracja dysków używanych do ataku dla [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych)
 - [`keys-bitlocker-demo`](https://github.com/drivebadger/keys-bitlocker-demo) - przykładowy plik `bitlocker.keys`
 - [`keys-filevault-demo`](https://github.com/drivebadger/keys-filevault-demo) - przykładowy plik `filevault.keys`
 - [`keys-veracrypt-demo`](https://github.com/drivebadger/keys-veracrypt-demo) - przykładowy plik `veracrypt.keys`
@@ -93,7 +93,7 @@ GIT_SSH=/opt/drivebadger/internal/git/helper.sh \
 
 ## Aktualizacja konfiguracji
 
-Do aktualizacji służy skrypt `/opt/drivebadger/update.sh`, uruchamiany z konsoli jako użytkownik root. Skrypt ten aktualizuje po kolei wszystkie repozytoria konfiguracyjne, a także [hooki](Hooki), [injectory](Modyfikacja-systemu-plikow) i moduły zewnętrzne, a następnie przebudowuje [pliki UUID](https://github.com/drivebadger/mobilebadger/wiki/Data-storage) używane przez [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki).
+Do aktualizacji służy skrypt `/opt/drivebadger/update.sh`, uruchamiany z konsoli jako użytkownik root. Skrypt ten aktualizuje po kolei wszystkie repozytoria konfiguracyjne, a także [hooki](Hooki), [injectory](Modyfikacja-systemu-plikow) i moduły zewnętrzne, a następnie przebudowuje [pliki UUID](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych) używane przez [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki).
 
 
 # Tworzenie własnych plików konfiguracyjnych
