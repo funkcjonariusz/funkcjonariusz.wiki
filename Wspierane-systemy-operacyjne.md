@@ -35,7 +35,7 @@ Funkcjonariusz został przetestowany na następujących systemach operacyjnych:
 
 [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki) obsługuje następujące systemy mobilne:
 
-- Android od 4.0 do 11 ([szczegóły](https://github.com/drivebadger/mobilebadger/wiki/Tested-systems))
+- Android od 4.0 do 11 ([szczegóły](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy))
 - Apple iOS 14 ([iPhone](https://en.wikipedia.org/wiki/List_of_iOS_and_iPadOS_devices)), iPadOS
 - Windows Phone 8/10
 - Symbian 9.3
