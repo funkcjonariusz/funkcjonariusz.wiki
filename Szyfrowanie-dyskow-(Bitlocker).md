@@ -22,7 +22,7 @@ Jeśli udało Ci się wejść w posiadanie kluczy odzyskiwania sparowanych bezpo
 Jeśli posiadasz dodatkowe informacje o kluczach, pozwalające je jakoś podzielić operacyjnie (np. na budynki, piętra, działy firmy, specjalności pracowników), ale nie pozwalające na powiązanie ich bezpośrednio z dyskami twardymi, wówczas możesz spróbować:
 
 - podzielić je na osobne repozytoria (tak jak jesteś w stanie)
-- poszczególne repozytoria wgrać na [wiele różnych dysków](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys), zgodnie z [planem ataku na firmę](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)
+- poszczególne repozytoria wgrać na [wiele różnych dysków](https://github.com/funkcjonariusz/instrukcje/wiki/Konfigurowanie-kluczy-szyfrujacych), zgodnie z [planem ataku na firmę](https://github.com/funkcjonariusz/instrukcje/wiki/Planowanie-eksfiltracji-danych-z-wielkiej-firmy)
 
 
 ## Format pliku `bitlocker.keys`
