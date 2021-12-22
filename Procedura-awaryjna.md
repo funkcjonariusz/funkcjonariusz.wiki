@@ -32,7 +32,7 @@ Partycja na eksfiltrowane dane na Twoim dysku jest zaszyfrowana, aby chronić te
 
 5. Do zapisywania haseł używaj menedżera haseł (np. KeePass). Unikaj zapisywania ich na papierze - a jeśli to robisz, nigdy nie zapisuj hasła razem z innymi danymi dostępowymi (np. z loginem).
 
-6. Nie rób [żadnych napisów](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack#think-about-personal-security-avoid-leaving-traces) na dyskach używanych operacyjnie. Jeśli chcesz je łatwo odróżniać, kup różne modele.
+6. Nie rób [żadnych napisów](https://github.com/funkcjonariusz/instrukcje/wiki/Planowanie-eksfiltracji-danych-z-wielkiej-firmy#pami%C4%99taj-o-w%C5%82asnym-bezpiecze%C5%84stwie-unikaj-pozostawiania-%C5%9Blad%C3%B3w) na dyskach używanych operacyjnie. Jeśli chcesz je łatwo odróżniać, kup różne modele.
 
 7. Wpisując hasło na klawiaturze upewnij się, że nikt nie patrzy Ci przez ramię.
 
