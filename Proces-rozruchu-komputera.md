@@ -126,7 +126,7 @@ W przypadku większych ataków (np. na firmy z setkami lub więcej komputerów),
 
 3. Skrócenie list kluczy szyfrujących do przeszukania:
 
-- [przypisanie kluczy do numerów seryjnych dysków](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys) (jeśli udało Ci się wejść w posiadanie odpowiednio szczegółowej listy kluczy)
+- [przypisanie kluczy do numerów seryjnych dysków](https://github.com/funkcjonariusz/instrukcje/wiki/Konfigurowanie-kluczy-szyfrujacych) (jeśli udało Ci się wejść w posiadanie odpowiednio szczegółowej listy kluczy)
 - podział posiadanych kluczy na wiele dysków wg posiadanej wiedzy - np. klucze do komputerów zarządu na jednym dysku, do komputerów programistów na drugim itd.
 
 
