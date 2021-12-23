@@ -1,4 +1,11 @@
-## I can't get into BIOS setup or Boot menu on Lenovo laptop
+Ta strona opisuje typowe problemy związane z uruchomieniem procesu eksfiltracji danych, dotyczące tylko sprzętu Lenovo (głównie laptopów).
+
+Jeśli masz problem i nie możesz znaleźć tu jego opisu, zajrzyj też do [tego artykułu](Problemy-ze-sprzetem-(uniwersalne)) (opisuje on problemy uniwersalne, które występują **również** na sprzęcie Lenovo).
+
+
+## Nie mogę dostać się do konfiguracji BIOS ani boot menu
+
+
 
 Lenovo laptops have a few different ways of entering boot menu ([see here](https://pcsupport.lenovo.com/us/en/products/laptops-and-netbooks/lenovo-v-series-laptops/v14-iil/solutions/ht500216-recommended-way-to-enter-bios-ideapad)):
 
