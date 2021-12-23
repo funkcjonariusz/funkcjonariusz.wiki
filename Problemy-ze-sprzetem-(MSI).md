@@ -3,7 +3,7 @@ Ta strona opisuje typowe problemy związane z uruchomieniem procesu eksfiltracji
 Jeśli masz problem i nie możesz znaleźć tu jego opisu, zajrzyj też do [tego artykułu](Problemy-ze-sprzetem-(uniwersalne)) (opisuje on problemy uniwersalne, które występują **również** na sprzęcie MSI).
 
 
-## Laptop/komputer stacjonarny MSI nie pokazuje dysku z Funkcjonariuszem w boot menu
+## Laptop/komputer MSI nie pokazuje dysku z Funkcjonariuszem w boot menu
 
 Przejdź do konfiguracji UEFI i sprawdź, czy z tego poziomu Twój dysk jest wykrywany. Jeśli nie, sprawdź dysk i kabel (np. z innym komputerem).
 
