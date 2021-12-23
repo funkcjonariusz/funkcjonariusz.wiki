@@ -14,18 +14,15 @@ pokazuje się wówczas specjalne menu, pozwalające na przejście do konfiguracj
 
 2. Modele bez przycisku "Novo" - niektóre z nich w ogóle nie mają żadnego menu rozruchowego. Postępowanie z takimi modelami:
 
-- podłącz dysk USB (musi być wykryty podczas wchodzenia do konfiguracji BIOS)
+- podłączenie dysku USB (musi być wykryty podczas wchodzenia do konfiguracji BIOS)
 - wejście do konfiguracji BIOS po wciśnięciu F2 podczas startu laptopa
 - wyłączenie w konfiguracji opcji "Fast boot"
-- przestawienie kolejności ...
+- przestawienie kolejności dysków, dzięki czemu dysk z Funkcjonariuszem będzie uruchamiany przed wewnętrznym dyskiem twardym
+- zapisanie zmian i wyjście z konfiguracji
 
+Przyciśnięcie F2 zbyt późno może doprowadzić do przypadkowego uruchomienia Windows - co może mieć 2 konsekwencje:
 
-- permanent reordering drives, so Drive Badger USB drive is above internal hard drive
-- saving changes and exiting setup
+- Windows zobaczy i ["zapamięta"](https://kapitanhack.pl/2019/08/30/inf-sled/jak-sprawdzic-w-systemie-podpinane-urzadzenia-np-pendrive-usb/) w rejestrze systemowym Twój dysk z Funkcjonariuszem (model wewnętrzny, nazwę, numer seryjny urządzenia), przez co będzie można potem próbować udowodnić, że Twój konkretny dysk był w jakimś celu podłączany do tego konkretnego komputera
+- ewentualne oprogramowanie zabezpieczające (wszelkiego rodzaju systemy EDR/SIEM) zauważy, policzy i zgłosi dalej informację o "nadprogramowych" restartach komputera, w tym tych wykonanych o potencjalnie nietypowych godzinach (np. w nocy czy w weekend)
 
-When done too slow, this may lead to accidentally running Windows - which in turn can have 2 consequences:
-
-- Windows will see the connected USB device (without any filesystems) and register its model and serial number - so it can be proved later, that this particular USB device was connected to this particular computer
-- any security software running on this Windows can report multiple Windows reboots as "unusual event" or something similar - especially if it's done outside "office hours" (eg. at night)
-
-To avoid this, you should carefully observe the boot process, and be ready to immediately disconnect the USB device, when you see the Windows boot spinner.
+Aby temu zapobiec, powinieneś uważnie obserwować [rozruch komputera](Proces-rozruchu-komputera) tak, aby być gotowym do natychmiastowego odłączenia dysku USB z Funkcjonariuszem, gdy tylko zobaczysz oznaki uruchamiania Windows.
