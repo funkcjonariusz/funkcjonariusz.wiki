@@ -1,4 +1,9 @@
-## USB ports in HP ProLiant server are not working (or not bootable)
+Ta strona opisuje typowe problemy związane z uruchomieniem procesu eksfiltracji danych, dotyczące tylko serwerów HP ProLiant.
+
+Jeśli masz problem i nie możesz znaleźć tu jego opisu, zajrzyj też do [tego artykułu](Problemy-ze-sprzetem-(uniwersalne)) (opisuje on problemy uniwersalne, które występują **również** na serwerach HP ProLiant).
+
+## Porty USB nie działają (albo nie pozwalają na rozruch systemu)
+
 
 HP servers (all except HP Microserver G7 and G10) have the option to either completely disable all external USB ports, or disable the option to boot server from them.
 
