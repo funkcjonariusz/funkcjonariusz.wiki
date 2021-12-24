@@ -4,17 +4,17 @@ Jeśli masz problem i nie możesz znaleźć tu jego opisu, zajrzyj też do [tego
 
 ## Porty USB nie działają (albo nie pozwalają na rozruch systemu)
 
+Serwery HP ProLiant (wszystkie modele z wyjątkiem HP Microserver G7 i G10) mają w konfiguracji BIOS opcję całkowitego wyłączenia wszystkich **zewnętrznych** portów USB, lub zablokowania na nich możliwości rozruchu systemu.
 
-HP servers (all except HP Microserver G7 and G10) have the option to either completely disable all external USB ports, or disable the option to boot server from them.
-
-**Solution:** go to BIOS settings (press F9 during boot) and check these 2 options:
+**Rozwiązanie:** wejdź do konfiguracji BIOS (naciskając F9 po uruchomieniu serwera) i sprawdź, czy poniższe opcje są włączone:
 
 <img src="https://payload.pl/wp-content/uploads/2021/04/hp-g8-usb2.jpg" height="250">
 &nbsp;
 <img src="https://payload.pl/wp-content/uploads/2021/04/hp-g8-usb1.jpg" height="250">
 
 
-## Kali Linux can't detect any drives except itself and possibly DVD reader
+## Kali Linux nie wykrywa żadnych dysków poza swoim własnym i ewentualnie napędem DVD
+
 
 This problem is related mostly to HP Smart Array P410 RAID controller. Fortunately, this controller is used almost exclusively for Windows+RAID1 configurations.
 
