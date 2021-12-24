@@ -15,19 +15,18 @@ Serwery HP ProLiant (wszystkie modele z wyjątkiem HP Microserver G7 i G10) maj�
 
 ## Kali Linux nie wykrywa żadnych dysków poza swoim własnym i ewentualnie napędem DVD
 
+Problem jest najczęściej związany z kontrolerem RAID HP Smart Array P410.
 
-This problem is related mostly to HP Smart Array P410 RAID controller. Fortunately, this controller is used almost exclusively for Windows+RAID1 configurations.
+**Rozwiązanie 1:** otwórz przedni panel serwera i wysuń dyski. **Podłącz je do innego komputera** i uruchom na nim Funkcjonariusza. Albo, jeśli nie masz dostępnego innego komputera, podłącz je do [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/projekt/wiki/Pytania) (o ile masz [przejściówkę SATA-USB w wersji z zasilaczem](https://www.x-kom.pl/p/518557-przejsciowka-i-tec-adapter-usb-30-sata-iii-transfer-do-5-gbps.html)).
 
-**Solution:** open the server front panel and remove the drive(s). **Connect them to normal desktop computer** and run Drive Badger there:
+- dyski będące częścią RAID1 zarządzanego przez P410 powinny być widziane jako pojedyncze dyski (jeśli podłączysz oba, oba będą eksfiltrowane jeden po drugim)
+- dyski będące częścią RAID0 zarządzanego przez P410 (rzadko spotykana konfiguracja) powinny być widziane dopiero po podłączeniu obu - w razie potrzeby użyj narzędzia `mdadm`, aby uruchomić oryginalny RAID0
+- dyski będące częścią dowolnej innej konfiguracji obejmującej więcej niż pojedynczy dysk, mogą wymagać ręcznej rekonfiguracji, która źle wykonana może spowodować, że taki dysk przestanie współpracować z kontrolerem P410 - więc zamiast próbować rozpoznać na nich system plików, lepiej jest po prostu wykonać ich pełną kopię blokową na inny dysk, a potem na spokojnie próbować z takich kopii złożyć RAID
 
-- drives being part of P410-managed **RAID1 should be seen as normal standalone drives** (if you connect both of them, data will be exfiltrated twice)
-- drives being part of P410-managed RAID0 should be also seen, when both are connected - also manual RAID rescan using `mdadm` tool may be required
-- drives being part of other configuration may require additional. manual reconfiguration, which would prevent them from working with P410 anymore - so instead of trying to exfiltrate them in-field, better just make block copies of them, and reassemble into working RAID later
-
-Alternatively, you can download and install the latest version of `ssacli` package from [this page](http://downloads.linux.hpe.com/SDR/repo/mcp/ubuntu/pool/non-free/) (latest version [here](http://downloads.linux.hpe.com/SDR/repo/mcp/ubuntu/pool/non-free/ssacli-4.17-6.0_amd64.deb)), and try to assemble the original RAID manually (**don't try this, if you don't know this tool**).
+**Rozwiązanie 2:** ściągnij i zainstaluj najnowszą wersję narzędzia `ssacli` z [tej strony](http://downloads.linux.hpe.com/SDR/repo/mcp/ubuntu/pool/non-free/) ([najnowsza wersja](http://downloads.linux.hpe.com/SDR/repo/mcp/ubuntu/pool/non-free/ssacli-5.20-8.0_amd64.deb)), po czym spróbuj ręcznie złożyć RAID (**nie rób tego, jeśli nie znasz tego narzędzia**).
 
 
-## My console on HP ProLiant ML110 G7 gets flooded with lots of error messages:
+## Mój ekran na HP ProLiant ML110 G7 jest zalewany dużą ilością błędów tego typu:
 
 ```
 DMAR: [DMA Read] Request device [01:00.2] PASID ffffffff fault addr f1fe4000 [fault reason 06] PTE Read access is not set
@@ -35,8 +34,8 @@ DMAR: DRHD: handling fault status reg 2
 dmar_fault: 18311 callbacks suppressed
 ```
 
-**Solution:** switch to root on console, and run:
+**Rozwiązanie:** uruchom na konsoli jako root:
 
 `sysctl -w kernel.printk="3 4 1 3"`
 
-This won't fix the source problem, but should stop further flooding the console.
+Nie rozwiąże to wprawdzie problemu źródłowego, ale wyłączy floodowanie konsoli nieistotnymi ostrzeżeniami nt. wadliwego sprzętu.
