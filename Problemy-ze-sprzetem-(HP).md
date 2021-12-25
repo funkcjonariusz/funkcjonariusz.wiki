@@ -3,16 +3,19 @@
 Nowe modele komputerów HP (co najmniej od 2019), sprzedawane z preinstalowanym systemem Windows 10, mają też domyślnie włączone szyfrowanie dysku twardego w trybie bezhasłowym (klucz do dysku znajduje się w module TPM 2.0). Więc Windows uruchamia się z dysku wewnętrznego bez pytania o hasło, ale już przy próbie uruchomienia innego systemu z dysku zewnętrznego, partycje Windows są zaszyfrowane.
 
 
-**The solution** is to obtain Bitlocker recovery key, and add it to Drive Badger [Bitlocker keys configuration](Szyfrowanie-dyskow-(Bitlocker)):
+**Rozwiązanie:** zdobądź [klucz odzyskiwania Bitlocker](Szyfrowanie-dyskow-(Bitlocker) i wgraj go na dysk z Funkcjonariuszem (najlepiej od razu jako [klucz przypisany do konkretnego dysku](Szyfrowanie-dyskow#przechowywanie-kluczy)):
 
-1. Windows 10 Pro - there are many methods to do this, just follow [the instructions](https://support.microsoft.com/en-us/windows/finding-your-bitlocker-recovery-key-in-windows-10-6b71ad27-0b89-ea08-f143-056f5ab347d6).
+1. Windows 10 Pro - jest na to 5 sposobów (konto Microsoft, wydruk, zapis na lokalny dysk inny niż C:, konto Azure Active Directory, lub lokalne Active Directory), szczegóły znajdziesz w [tym artykule](https://support.microsoft.com/en-us/windows/finding-your-bitlocker-recovery-key-in-windows-10-6b71ad27-0b89-ea08-f143-056f5ab347d6).
 
-2. Windows 10 Home uses a simplified, restricted and unbranded version of Bitlocker, with only one method to recover the key: synchronize it with Microsoft account. When done properly, you will find the key [at this address](https://account.microsoft.com/devices/recoverykey). However this requires first login to a Microsoft account - **if you skip Wi-fi connection step and force creating a local account, it is no longer possible to synchronize the recovery key, and it can't be fixed without decrypting and encrypting again the drive** (see below).
+2. Windows 10 Home używa nieco uproszczonej wersji Bitlockera z zablokowanymi zaawansowanymi funkcjami i niektórymi ustawieniami, oficjalnie też nie nazywając go Bitlockerem. Wersja ta synchronizuje klucze odzyskiwania tylko z kontem Microsoft (znajdziesz klucz [pod tym adresem](https://account.microsoft.com/devices/recoverykey)) - mechanizm ten jednak wymaga do poprawnego działania, aby pierwsze logowanie na nowo uruchomionym komputerze było wykonane właśnie na konto Microsoft. Jeśli przy pierwszym uruchomieniu pominiesz konfigurację Wi-fi i wybierzesz utworzenie konta lokalnego Windows, synchronizacja klucza odzyskiwania nie będzie działać i nie da się jej naprawić bez ponownego zaszyfrowania dysku (patrz niżej).
 
-### Required conditions, when the problem occurs
+### Szczegółowe warunki występowania problemu
 
-- HP hardware with TPM 2.0 with [Modern Standby](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/overview-of-modern-standby-validation) support - eg. [HP 14s](https://www.x-kom.pl/p/645027-notebook-laptop-141-hp-14s-ryzen-7-4700-16gb-512-win10-ips.html) series of cheap laptops with AMD Ryzen
-- pre-installed Windows 10 Home
+- komputer HP z modułem TPM 2.0 i obsługą trybu [Modern Standby](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/overview-of-modern-standby-validation) - np. seria tanich laptopów [HP 14s](https://www.x-kom.pl/p/645027-notebook-laptop-141-hp-14s-ryzen-7-4700-16gb-512-win10-ips.html) z procesorami AMD Ryzen
+- preinstalowany system Windows 10 Home
+
+
+
 - pre-enabled drive encryption (simplified Bitlocker) in passwordless mode (boots without asking for any passwords etc.)
 - on first login, Wi-fi skipped and Windows initialized with and offline account
 - additional conditions may be needed
