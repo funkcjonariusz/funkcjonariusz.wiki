@@ -3,7 +3,7 @@
 Nowe modele komputerów HP (co najmniej od 2019), sprzedawane z preinstalowanym systemem Windows 10, mają też domyślnie włączone szyfrowanie dysku twardego w trybie bezhasłowym (klucz do dysku znajduje się w module TPM 2.0). Więc Windows uruchamia się z dysku wewnętrznego bez pytania o hasło, ale już przy próbie uruchomienia innego systemu z dysku zewnętrznego, partycje Windows są zaszyfrowane.
 
 
-**Rozwiązanie:** zdobądź [klucz odzyskiwania Bitlocker](Szyfrowanie-dyskow-(Bitlocker) i wgraj go na dysk z Funkcjonariuszem (najlepiej od razu jako [klucz przypisany do konkretnego dysku](Szyfrowanie-dyskow#przechowywanie-kluczy)):
+**Rozwiązanie:** zdobądź [klucz odzyskiwania Bitlocker](Szyfrowanie-dyskow-(Bitlocker)) i wgraj go na dysk z Funkcjonariuszem (najlepiej od razu jako [klucz przypisany do konkretnego dysku](Szyfrowanie-dyskow#przechowywanie-kluczy)):
 
 1. Windows 10 Pro - jest na to 5 sposobów (konto Microsoft, wydruk, zapis na lokalny dysk inny niż C:, konto Azure Active Directory, lub lokalne Active Directory), szczegóły znajdziesz w [tym artykule](https://support.microsoft.com/en-us/windows/finding-your-bitlocker-recovery-key-in-windows-10-6b71ad27-0b89-ea08-f143-056f5ab347d6).
 
