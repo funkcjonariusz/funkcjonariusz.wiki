@@ -98,7 +98,7 @@ Dyski SSD są nieco większe i droższe od pen drive'ów, za to są wielokrotnie
 - najbardziej odporny ze wszystkich modeli na trudne warunki atmosferyczne (wodoodporny, kurzuodporny, wzmocniona obudowa)
 - obecnie trudny do zakupu (zastąpiony przez poniższą, kolejną generację)
 
-<img src="https://www.storagereview.com/wp-content/uploads/2016/05/StroageReview-SanDisk-Extreme-510.jpg" width="300">
+<img src="https://payload.pl/wp-content/uploads/2021/12/SanDisk-Extreme-510.jpg" width="300">
 
 #### SanDisk Extreme Portable SSD, Gen.1:
 
