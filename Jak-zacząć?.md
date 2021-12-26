@@ -7,7 +7,7 @@ Aby używać Funkcjonariusza, potrzebujesz przynajmniej jednego dysku USB:
 
 ## Pozyskanie kluczy szyfrujących
 
-Funkcjonariusz [obsługuje 4 najpopularniejsze metody szyfrowania dysków twardych](Szyfrowanie-dyskow): Bitlocker i VeraCrypt (Windows), LUKS (Linux) i Apple FileVault (Mac OS). Natomiast Twoją rolą jest pozyskanie kluczy szyfrujących i ich [konfiguracja na dysku z Funkcjonariuszem](Instalacja) - bez tego dostęp do zaszyfrowanych dysków nie będzie możliwy. 
+Funkcjonariusz [obsługuje 4 najpopularniejsze metody szyfrowania dysków twardych](Szyfrowanie-dyskow): Bitlocker i VeraCrypt (Windows), LUKS (Linux) i Apple FileVault (Mac OS). Natomiast Twoją rolą jest [pozyskanie kluczy szyfrujących](https://github.com/funkcjonariusz/instrukcje/wiki/Konfigurowanie-kluczy-szyfrujacych) i ich [konfiguracja na dysku z Funkcjonariuszem](Instalacja) - bez tego dostęp do zaszyfrowanych dysków nie będzie możliwy. 
 
 
 ## Instalacja i konfiguracja
