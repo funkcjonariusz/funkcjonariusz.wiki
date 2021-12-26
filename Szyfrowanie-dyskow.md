@@ -59,7 +59,9 @@ Większość takich plików zawiera dokładnie 1 klucz, który pasuje do wszystk
 
 Położenie i działanie katalogu z kluczami różni się pomiędzy Funkcjonariuszem, a [Funkcjonariuszem Mobilnym](https://github.com/funkcjonariusz/mobilny/wiki):
 
-1. Funkcjonariusz - katalog ten jest wskazywany przez skrypt [`/opt/drivebadger/internal/kali/get-keys-directory.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/get-keys-directory.sh) i znajduje się na zaszyfrowanej partycji z danymi. Jeśli nie istnieje, jest tworzony automatycznie przy starcie eksfiltracji danych.
+##### Funkcjonariusz
+
+Katalog ten jest wskazywany przez skrypt [`/opt/drivebadger/internal/kali/get-keys-directory.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/get-keys-directory.sh) i znajduje się na zaszyfrowanej partycji z danymi. Jeśli nie istnieje, jest tworzony automatycznie przy starcie eksfiltracji danych.
 
 Przykładowe nazwy plików wraz z pełną ścieżką:
 ```
@@ -70,7 +72,9 @@ Przykładowe nazwy plików wraz z pełną ścieżką:
 
 `TNS5193TGS38SG`, `NS11N546911301H05` i `SanDisk_SD9SN8W2T00_19259H456424` to przykładowe numery seryjne dysków (niektóre typy dysków mają w numerze seryjnym oznaczenie modelu, inne nie).
 
-2. Funkcjonariusz Mobilny **nie wspiera szyfrowania dysku z danymi ani karty MicroSD z systemem**, więc dla Twojego bezpieczeństwa, obsługa kluczy w tym trybie działa nieco inaczej:
+##### Funkcjonariusz Mobilny
+
+Funkcjonariusz Mobilny **nie wspiera szyfrowania dysku z danymi ani karty MicroSD z systemem**, więc dla Twojego bezpieczeństwa, obsługa kluczy w tym trybie działa nieco inaczej:
 	- [katalog z kluczami](https://github.com/drivebadger/drivebadger/blob/master/internal/mobile/get-keys-directory.sh) domyślnie nie istnieje i **musi być stworzony ręcznie** (jako podkatalog `.support/.keys`, `.files/.keys` lub `files/keys` na dysku docelowym)
 	- dopóki nie zostanie utworzony, klucze będą trzymane w katalogu `/etc/drivebadger/keys`
 	- jeśli używasz wielu dysków docelowych, dla każdego z nich możesz osobno zdecydować, gdzie mają być trzymane klucze
