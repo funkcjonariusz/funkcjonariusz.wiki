@@ -49,7 +49,7 @@ Z drugiej strony, dyski magnetyczne mogą przyjąć dużo większą liczbę cykl
 
 Wszystkie proponowane modele mają relatywnie niewielką trwałość - w zupełności wystarczającą, jeśli będą używane tylko do ataków, natomiast nie nadają się one do częstego używania.
 
-1. SanDisk Ultra Fit, pierwsza generacja:
+#### SanDisk Ultra Fit, pierwsza generacja:
 
 - dostępne pojemności do 128 GB
 - świetna wydajność zapisu na początku (jak na miniaturowy pen drive), ale już po kilkudziesięciu zapisach spada z każdym kolejnym cyklem
@@ -59,7 +59,7 @@ Wszystkie proponowane modele mają relatywnie niewielką trwałość - w zupełn
 
 <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRM8ptE9vwE--VHcx2vUSqwO0epPjJ5MHgRCGAaZ7qR3i9pFJ7u&usqp=CAE" width="200">
 
-2. SanDisk Ultra Fit, druga generacja:
+#### SanDisk Ultra Fit, druga generacja:
 
 - dostępne pojemności do 512 GB
 - plastikowa obudowa, dużo mniej trwała
@@ -68,7 +68,7 @@ Wszystkie proponowane modele mają relatywnie niewielką trwałość - w zupełn
 
 <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ5jNcjqWs18VgZuEq9MJ_c0Tt1Yl4zI-gKfqZtjFRqw0NjMS26665u8JFjRUTMeUFXUXdCOv4&usqp=CAE" width="200">
 
-3. Samsung Fit Plus:
+#### Samsung Fit Plus:
 
 - dostępne pojemności do 256 GB
 - jeszcze szybszy od SanDisk Ultra Fit, wolniej się degraduje, ale ma skłonność do awarii po kilku miesiącach intensywnego używania
@@ -81,7 +81,7 @@ Wszystkie proponowane modele mają relatywnie niewielką trwałość - w zupełn
 
 Dyski SSD są nieco większe i droższe od pen drive'ów, za to są wielokrotnie wydajniejsze od nich jeśli chodzi o wydajność operacji zapisu oraz trwałość nośnika - można ich używać w codziennej pracy bez obaw o jego degradację.
 
-1. Samsung Portable SSD T5:
+#### Samsung Portable SSD T5:
 
 - dostępne pojemności do 2 TB
 - obsługa UASP
@@ -92,7 +92,7 @@ Dyski SSD są nieco większe i droższe od pen drive'ów, za to są wielokrotnie
 
 <img src="https://img.us.news.samsung.com/us/wp-content/uploads/2019/06/14102533/T5_AllColors_webversion.jpg" width="350">
 
-2. SanDisk Extreme 500 Portable SSD:
+#### SanDisk Extreme 500 Portable SSD:
 
 - dostępne pojemności do 1 TB
 - najbardziej odporny ze wszystkich modeli na trudne warunki atmosferyczne (wodoodporny, kurzuodporny, wzmocniona obudowa)
@@ -100,7 +100,7 @@ Dyski SSD są nieco większe i droższe od pen drive'ów, za to są wielokrotnie
 
 <img src="https://www.storagereview.com/wp-content/uploads/2016/05/StroageReview-SanDisk-Extreme-510.jpg" width="300">
 
-3. SanDisk Extreme Portable SSD, Gen.1:
+#### SanDisk Extreme Portable SSD, Gen.1:
 
 - dostępne pojemności do 2 TB
 - obsługa UASP
@@ -118,7 +118,7 @@ Poniższe modele dysków są w standardzie NVMe, nie SATA.
 
 Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośnie dysków z mostkiem USB), natomiast wiele starszych płyt głównych (głównie sprzed lat 2014-15) może nie rozpoznawać takich dysków. Z tego powodu dyski NVMe są polecane jako uzupełnienie przy atakach na większe firmy, z wieloma komputerami do eksfiltracji, wśród których z pewnością znajdziesz wiele komputerów nowych, obsługujących NVMe.
 
-1. Samsung Portable SSD T7 (oraz T7 Touch):
+#### Samsung Portable SSD T7 (oraz T7 Touch):
 
 - dostępne pojemności do 2 TB
 - dostępny w różnych kolorach
@@ -127,7 +127,7 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 
 <img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2020/1/pr_2020_1_22_8_17_18_459_02.jpg" width="250">
 
-2. SanDisk Extreme PRO Portable SSD V2:
+#### SanDisk Extreme PRO Portable SSD V2:
 
 - dostępne pojemności do 4 TB
 - najwydajniejszy i zarazem najtrwalszy ze wszystkich dysków (z wyjątkiem modeli Thunderbolt), ale też najdroższy
@@ -137,7 +137,7 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 
 <img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/2/pr_2021_2_8_13_54_33_269_01.jpg" width="250">
 
-3. SanDisk Extreme Portable SSD, Gen.2:
+#### SanDisk Extreme Portable SSD, Gen.2:
 
 - dostępne pojemności do 4 TB
 - lekko wzmocniona obudowa (mocniejsza od dysków Samsung)
@@ -151,7 +151,7 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 
 **Poniższe modele używają interfejsu Thunderbolt 3, nie USB** - współpracują tylko z komputerami Apple, oraz bardzo nielicznymi innymi.
 
-1. Samsung Portable SSD X5 Thunderbolt 3:
+#### Samsung Portable SSD X5 Thunderbolt 3:
 
 - dostępne pojemności do 2 TB
 - najwydajniejszy model dostępny w sprzedaży detalicznej
