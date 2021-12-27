@@ -123,9 +123,8 @@ W przypadku większych ataków (np. na firmy z setkami lub więcej komputerów),
 2. Implementacja własnych, dodatkowych zestawów [reguł wykluczających](Konfiguracja) - np. jeśli celem jest firma, w której na 300 komputerach spodziewasz się programu AutoCAD 2013, nie ma sensu go kopiować z każdego komputera. Zaoszczędzisz sporo czasu i miejsca na dyskach, dodając regułę wykluczającą `Program Files/Autodesk/AutoCAD 2013`.
 
 3. Skrócenie list kluczy szyfrujących do przeszukania:
-
-- [przypisanie kluczy do numerów seryjnych dysków](https://github.com/funkcjonariusz/instrukcje/wiki/Konfigurowanie-kluczy-szyfrujacych) (jeśli udało Ci się wejść w posiadanie odpowiednio szczegółowej listy kluczy)
-- podział posiadanych kluczy na wiele dysków wg posiadanej wiedzy - np. klucze do komputerów zarządu na jednym dysku, do komputerów programistów na drugim itd.
+   - [przypisanie kluczy do numerów seryjnych dysków](https://github.com/funkcjonariusz/instrukcje/wiki/Konfigurowanie-kluczy-szyfrujacych) (jeśli udało Ci się wejść w posiadanie odpowiednio szczegółowej listy kluczy)
+   - podział posiadanych kluczy na wiele dysków wg posiadanej wiedzy - np. klucze do komputerów zarządu na jednym dysku, do komputerów programistów na drugim itd.
 
 
 ## Fazy wymagające interakcji operatora
