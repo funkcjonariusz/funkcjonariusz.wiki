@@ -87,17 +87,15 @@ Funkcjonariusz został napisany w Unix Shellu, możliwie wysokopoziomowo, stawia
 2. Pobranie listy partycji posiadających UUID (z katalogu `/dev/disk/by-uuid` utworzonego przez `udevd`)
 
 3. Każda partycja po kolei jest:
-
-- skanowana pod kątem pasującego klucza i [deszyfrowana](Szyfrowanie-dyskow) (jeśli klucz został znaleziony i oczywiście jeśli w ogóle była zaszyfrowana)
-- montowana
-- [przetwarzana przez kolejne hooki](Hooki)
-- eksfiltrowana (dane są kopiowane programem `rsync` z zestawem [reguł wykluczających](Konfiguracja))
+   - skanowana pod kątem pasującego klucza i [deszyfrowana](Szyfrowanie-dyskow) (jeśli klucz został znaleziony i oczywiście jeśli w ogóle była zaszyfrowana)
+   - montowana
+   - [przetwarzana przez kolejne hooki](Hooki)
+   - eksfiltrowana (dane są kopiowane programem `rsync` z zestawem [reguł wykluczających](Konfiguracja))
 
 4. Po przetworzeniu wszystkich partycji z UUID, skrypt szuka partycji nie posiadających UUID:
-
-- niesformatowanych
-- zaszyfrowanych metodą, której nie potrafi rozpoznać `udevd` (głównie Bitlocker i VeraCrypt)
-- różnych partycji specjalnych, zarezerwowanych itp.
+   - niesformatowanych
+   - zaszyfrowanych metodą, której nie potrafi rozpoznać `udevd` (głównie Bitlocker i VeraCrypt)
+   - różnych partycji specjalnych, zarezerwowanych itp.
 
 Na tak znalezionych partycjach testowane są skonfigurowane klucze Bitlocker i VeraCrypt, a jeśli uda się dopasować klucz, dalsze przetwarzanie takiej partycji przebiega podobnie jak dla partycji z UUID.
 
