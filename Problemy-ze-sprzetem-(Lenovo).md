@@ -13,12 +13,11 @@ Laptopy Lenovo dzielą się na 2 kategorie, w zależności od sposobu uruchamian
 pokazuje się wówczas specjalne menu, pozwalające na przejście do konfiguracji BIOS, uruchomienie menu rozruchowego, uruchomienie testów sprzętu, bądź uruchomienie zainstalowanego systemu operacyjnego w normalnym trybie.
 
 2. Modele bez przycisku "Novo" - niektóre z nich w ogóle nie mają żadnego menu rozruchowego. Postępowanie z takimi modelami:
-
-- podłączenie dysku USB (musi być wykryty podczas wchodzenia do konfiguracji BIOS)
-- wejście do konfiguracji BIOS po wciśnięciu F2 podczas startu laptopa
-- wyłączenie w konfiguracji opcji "Fast boot"
-- przestawienie kolejności dysków, dzięki czemu dysk z Funkcjonariuszem będzie uruchamiany przed wewnętrznym dyskiem twardym
-- zapisanie zmian i wyjście z konfiguracji
+   - podłączenie dysku USB (musi być wykryty podczas wchodzenia do konfiguracji BIOS)
+   - wejście do konfiguracji BIOS po wciśnięciu F2 podczas startu laptopa
+   - wyłączenie w konfiguracji opcji "Fast boot"
+   - przestawienie kolejności dysków, dzięki czemu dysk z Funkcjonariuszem będzie uruchamiany przed wewnętrznym dyskiem twardym
+   - zapisanie zmian i wyjście z konfiguracji
 
 Przyciśnięcie F2 zbyt późno może doprowadzić do przypadkowego uruchomienia Windows - co może mieć 2 konsekwencje:
 
