@@ -9,7 +9,6 @@ Czasami, nawet jeśli operacja, którą akurat prowadzisz, jest w pełni legalna
 1. Przede wszystkim zrób wszystko, co tylko jesteś w stanie, aby **wyłączyć komputer albo odłączyć od niego dysk USB z Funkcjonariuszem**.
 
 Partycja na eksfiltrowane dane na Twoim dysku jest zaszyfrowana, aby chronić te dane przed ewentualnym dostępem przez osoby trzecie - w tym m.in. przed możliwością udowodnienia eksfiltracji danych, szpiegostwa przemysłowego itp. **Bez znajomości hasła nie jest możliwe udowodnienie faktu eksfiltracji danych ani odróżnienie Funkcjonariusza od zwykłego Kali Linuxa.** Da się to udowodnić dopiero jeśli:
-
    - ktoś zna właściwe hasło LUKS (pamiętaj o https://xkcd.com/538/)
    - dysk został przechwycony na gorącym uczynku (Funkcjonariusz mógł już zakończyć pracę, ale komputer pozostaje cały czas włączony)
    - używasz nieszyfrowanej partycji (jest to niezbędne na niektórych [starych komputerach](Wydajnosc-LUKS))
