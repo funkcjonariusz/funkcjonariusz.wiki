@@ -8,9 +8,9 @@ Laptopy Lenovo dzielą się na 2 kategorie, w zależności od sposobu uruchamian
 
 1. Modele z przyciskiem "Novo" - wejście do menu rozruchowego możliwe jest po uruchomieniu ich za pomocą tego właśnie przycisku, zamiast przycisku zasilania:
 
-<img src="https://download.lenovo.com/km/media/images/HT500216/6_20160509100459.jpg">
+   <img src="https://download.lenovo.com/km/media/images/HT500216/6_20160509100459.jpg">
 
-pokazuje się wówczas specjalne menu, pozwalające na przejście do konfiguracji BIOS, uruchomienie menu rozruchowego, uruchomienie testów sprzętu, bądź uruchomienie zainstalowanego systemu operacyjnego w normalnym trybie.
+   pokazuje się wówczas specjalne menu, pozwalające na przejście do konfiguracji BIOS, uruchomienie menu rozruchowego, uruchomienie testów sprzętu, bądź uruchomienie zainstalowanego systemu operacyjnego w normalnym trybie.
 
 2. Modele bez przycisku "Novo" - niektóre z nich w ogóle nie mają żadnego menu rozruchowego. Postępowanie z takimi modelami:
    - podłączenie dysku USB (musi być wykryty podczas wchodzenia do konfiguracji BIOS)
