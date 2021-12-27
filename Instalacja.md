@@ -20,9 +20,8 @@ Zacznij od wyboru (i zakupu) urządzenia najlepiej spełniającego Twoje indywid
 gdzie `/dev/sdb` to identyfikator dysku, na który nagrywasz obraz (pamiętaj, że przy **każdym starcie systemu** dyski w komputerze są rozpoznawane na nowo i dostają identyfikatory w losowej kolejności).
 
 3. Zapisany obraz zawiera dwie partycje. Teraz musisz ręcznie utworzyć trzecią (najlepiej [szyfrowaną](Wydajnosc-LUKS)):
-
-- jeśli używasz Windows, uruchom komputer ze świeżo przygotowanego dysku w trybie Kali Linux Live (pierwsza opcja w menu)
-- jeśli używasz Linuxa, możesz to zrobić bezpośrednio ze swojego normalnego systemu
+   - jeśli używasz Windows, uruchom komputer ze świeżo przygotowanego dysku w trybie Kali Linux Live (pierwsza opcja w menu)
+   - jeśli używasz Linuxa, możesz to zrobić bezpośrednio ze swojego normalnego systemu
 
 [Dokładną instrukcję znajdziesz tutaj](https://www.kali.org/docs/usb/usb-persistence/) - szczegóły różnią się w zależności od tego, czy tworzysz partycję szyfrowaną, czy też nie.
 
