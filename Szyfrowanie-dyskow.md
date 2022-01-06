@@ -57,7 +57,7 @@ Większość takich plików zawiera dokładnie 1 klucz, który pasuje do wszystk
 
 ### Miejsce przechowywania kluczy
 
-Położenie i działanie katalogu z kluczami różni się pomiędzy Funkcjonariuszem, a [Funkcjonariuszem Mobilnym](https://github.com/funkcjonariusz/mobilny/wiki):
+Położenie i działanie katalogu z kluczami różni się pomiędzy Funkcjonariuszem, a [Funkcjonariuszem Mobilnym](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Funkcjonariusz-Mobilny):
 
 ##### Funkcjonariusz
 
@@ -118,7 +118,7 @@ Skrypt ten po prostu zapisuje dopasowane klucze w katalogu z kluczami - dzięki 
 
 Ten skrypt występuje w dwóch wersjach:
 - `/opt/drivebadger/internal/kali/get-keys-directory.sh` - Funkcjonariusz
-- `/opt/drivebadger/internal/mobile/get-keys-directory.sh` - [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki)
+- `/opt/drivebadger/internal/mobile/get-keys-directory.sh` - [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Funkcjonariusz-Mobilny)
 
 Zwraca on ścieżkę do katalogu z kluczami (patrz [wyżej](#miejsce-przechowywania-kluczy)).
 
