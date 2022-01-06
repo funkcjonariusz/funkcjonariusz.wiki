@@ -4,13 +4,13 @@ Komputer tak stary, że jego BIOS jeszcze nie wspiera [rozruchu](Proces-rozruchu
 
 Przykład: Sony Vaio PCG-7V1M / VGN-FE48M (Core 2 T5500).
 
-**Rozwiązanie**: z dużym prawdopodobieństwem możesz założyć, że na tak przestarzałym sprzęcie nie działa żadna centralnie zarządzana aplikacja ochronna typu SIEM, którą mógłbyś niechcący zaalarmować. Prawie na pewno możesz więc kopiować co chcesz bezpośrednio z poziomu Windows. Możesz też wymontować dysk twardy i podłączyć go do innego komputera, albo do [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki).
+**Rozwiązanie**: z dużym prawdopodobieństwem możesz założyć, że na tak przestarzałym sprzęcie nie działa żadna centralnie zarządzana aplikacja ochronna typu SIEM, którą mógłbyś niechcący zaalarmować. Prawie na pewno możesz więc kopiować co chcesz bezpośrednio z poziomu Windows. Możesz też wymontować dysk twardy i podłączyć go do innego komputera, albo do [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Funkcjonariusz-Mobilny).
 
 ## 2. Rozruch z urządzeń USB zablokowany na poziomie BIOS/UEFI + założone hasło BIOS/UEFI
 
 Możesz spróbować otworzyć taki komputer, po czym znaleźć na płycie głównej baterię i ją odłączyć. Niestety na dużej części nowszych komputerów, to zresetuje tylko zegar i niektóre ustawienia podczas, gdy hasła są trzymane w pamięci nieulotnej flash.
 
-Pamiętaj też, że po takim resecie prawdopodobnie nie będziesz w stanie przywrócić wszystkich ustawień do pierwotnej wartości, więc traktuj jego możliwość jako ostatnią szansę. Wcześniej spróbuj wymontować dysk twardy i podłączyć go do innego komputera, albo do [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki).
+Pamiętaj też, że po takim resecie prawdopodobnie nie będziesz w stanie przywrócić wszystkich ustawień do pierwotnej wartości, więc traktuj jego możliwość jako ostatnią szansę. Wcześniej spróbuj wymontować dysk twardy i podłączyć go do innego komputera, albo do [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Funkcjonariusz-Mobilny).
 
 ## 3. Rozruch z urządzeń USB zablokowany na poziomie procesora
 
