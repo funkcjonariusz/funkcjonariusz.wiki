@@ -10,7 +10,7 @@ Poszczególne typy plików konfiguracyjnych są rozpoznawane po nazwach:
 - `filevault.keys` - [hasła i klucze odzyskiwania Apple FileVault](Szyfrowanie-dyskow-(FileVault))
 - `veracrypt.keys` - [hasła VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt))
 - `luks.keys` - [hasła LUKS](Szyfrowanie-dyskow-(LUKS))
-- `ignore.uuid` - partycje ignorowane przez [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki) (np. z obrazem samego [Kali Linuxa](Kali-Linux))
+- `ignore.uuid` - partycje ignorowane przez [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Funkcjonariusz-Mobilny) (np. z obrazem samego [Kali Linuxa](Kali-Linux))
 - `target.uuid` - partycje [docelowe na dane](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych) dla Funkcjonariusza Mobilnego
 
 Każdy z powyższych plików może występować w więcej niż jednym repozytorium - **zawartość wielu plików jest wówczas łączona**. Większość plików (z wyjątkiem `exclude.list`) obsługuje komentarze i puste linie - są one wycinane podczas ładowania konfiguracji.
@@ -93,7 +93,7 @@ GIT_SSH=/opt/drivebadger/internal/git/helper.sh \
 
 ## Aktualizacja konfiguracji
 
-Do aktualizacji służy skrypt `/opt/drivebadger/update.sh`, uruchamiany z konsoli jako użytkownik root. Skrypt ten aktualizuje po kolei wszystkie repozytoria konfiguracyjne, a także [hooki](Hooki), [injectory](Modyfikacja-systemu-plikow) i moduły zewnętrzne, a następnie przebudowuje [pliki UUID](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych) używane przez [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki).
+Do aktualizacji służy skrypt `/opt/drivebadger/update.sh`, uruchamiany z konsoli jako użytkownik root. Skrypt ten aktualizuje po kolei wszystkie repozytoria konfiguracyjne, a także [hooki](Hooki), [injectory](Modyfikacja-systemu-plikow) i moduły zewnętrzne, a następnie przebudowuje [pliki UUID](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych) używane przez [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Funkcjonariusz-Mobilny).
 
 
 # Tworzenie własnych plików konfiguracyjnych
