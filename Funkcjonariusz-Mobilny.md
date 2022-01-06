@@ -13,3 +13,5 @@ Jest [instalowany](Instalacja) na Twoim [dysku USB](Polecany-sprzet) i jest nak�
 Jest [instalowany](https://github.com/funkcjonariusz/mobilny/wiki/Instalacja) na Twoim [komputerze](https://github.com/funkcjonariusz/mobilny/wiki/Polecany-sprzet) (może to być komputer stacjonarny, laptop, albo nawet Raspberry Pi) i jest nakładką na Debiana, Ubuntu lub Raspbiana. Przygotowany w ten sposób komputer rozpoznaje podłączane [urządzenia mobilne](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy) (Android, iPhone i inne), aparaty cyfrowe, oraz dyski USB - po czym automatycznie zaczyna kopiować z nich dane [na Twój dysk USB albo na wewnętrzną kartę pamięci](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych).
 
 Funkcjonariusz Mobilny w przeciwieństwie do Funkcjonariusza nie potrzebuje do uruchomienia ekranu ani klawiatury. Działa bowiem w trybie "headless", a o tym, co się aktualnie dzieje na komputerze, informuje za pomocą [zewnętrznego wyświetlacza](https://github.com/funkcjonariusz/mobilny/wiki/Sygnalizacja-zdarzen).
+
+<img src="https://m.media-amazon.com/images/I/710Azn2ePJL._AC_SL1024_.jpg" width="300">
