@@ -1,6 +1,6 @@
 Z przyczyn technicznych, **projekt** Funkcjonariusz jest podzielony na 2 osobne **produkty** - współdzielące ten sam [kod źródłowy](https://github.com/drivebadger/drivebadger), te same [mechanizmy konfiguracyjne](Konfiguracja) i [dodatki](Hooki), ale uruchamiane w inny sposób:
 
-#### Funkcjonariusz
+### Funkcjonariusz
 
 Jest [instalowany](Instalacja) na Twoim [dysku USB](Polecany-sprzet) i jest nakładką na [Kali Linuxa](Kali-Linux) (tj. dystrybucję Linuxa służącą do testów bezpieczeństwa IT). Narzędzie to, **po uruchomieniu na komputerze ofiary**, wykrywa [dyski twarde](Komputery-testowe) i inne potencjalne źródła danych, po czym automatycznie zaczyna kopiować z nich dane na Twój dysk USB.
 
@@ -8,7 +8,7 @@ Jest [instalowany](Instalacja) na Twoim [dysku USB](Polecany-sprzet) i jest nak�
 
 <img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="550">
 
-#### Funkcjonariusz Mobilny
+### Funkcjonariusz Mobilny
 
 Jest [instalowany](https://github.com/funkcjonariusz/mobilny/wiki/Instalacja) na Twoim [komputerze](https://github.com/funkcjonariusz/mobilny/wiki/Polecany-sprzet) (może to być komputer stacjonarny, laptop, albo nawet Raspberry Pi) i jest nakładką na Debiana, Ubuntu lub Raspbiana. Przygotowany w ten sposób komputer rozpoznaje podłączane [urządzenia mobilne](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy) (Android, iPhone i inne), aparaty cyfrowe, oraz dyski USB - po czym automatycznie zaczyna kopiować z nich dane [na Twój dysk USB albo na wewnętrzną kartę pamięci](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych).
 
