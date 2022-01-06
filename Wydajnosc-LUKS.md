@@ -15,7 +15,7 @@ Aby to zweryfikować, przeprowadziliśmy kilka testów:
   - Windows 10 Home
   - Visual Studio z dużą ilością zainstalowanych dodatków
   - Embarcadero RAD Studio
-  - łącznie 27GB danych w ~134000 plikach (już po zaaplikowaniu reguł wykluczeń rsync)
+  - łącznie 27GB danych w ~134000 plikach (już po zaaplikowaniu [reguł wykluczeń rsync](Reguły-wykluczające))
 
 Porównaliśmy ze sobą 2 warianty: w pierwszym oba dyski były nieszyfrowane. W drugim dysk docelowy (T5) był szyfrowany LUKS (`aes-xts-plain64` z [kluczem 512 bitów](https://wiki.archlinux.org/title/dm-crypt/Device_encryption#Encryption_options_for_LUKS_mode), algorytmem hashującym `sha512` i czasem przetwarzania hasła zwiększonym do 5 sekund - dokładnie takie ustawienia sugerujemy w [instrukcji instalacji](Instalacja#dobra-rada)).
 
