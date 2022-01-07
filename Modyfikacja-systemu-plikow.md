@@ -79,7 +79,7 @@ Injectory jak najbardziej obsługują zaszyfrowane dyski. Istnieje natomiast kil
 
 1. Partycji [Bitlocker](Szyfrowanie-dyskow-(Bitlocker)) i [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)) nie da się dopasować po UUID.
 2. Typy partycji `bitlocker`, `veracrypt` i `luks` nadpisują przy rozpoznawaniu faktyczny system plików:
-   - partycje `ext4` zaszyfrowane LUKS mogą być dopasowywane tylko typem `luks`, `ext4` nie zadziała
+   - partycje `ext4` zaszyfrowane [LUKS](Szyfrowanie-dyskow-(LUKS)) mogą być dopasowywane tylko typem `luks`, `ext4` nie zadziała
    - podobnie dla NTFS: `bitlocker` lub `veracrypt` zamiast `ntfs`
 
 ## Przykłady kodu
