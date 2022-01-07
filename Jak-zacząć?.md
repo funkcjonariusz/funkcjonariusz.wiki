@@ -32,6 +32,6 @@ Jesteś gotowy do działania. W każdym razie gotowy do testów:
 - system wystartuje i po kilku sekundach zapyta Cię o hasło do szyfrowanej partycji (jest ona szyfrowana [dla Twojego bezpieczeństwa](Procedura-awaryjna), więc nie rezygnuj z tego)
 - po chwili system uruchomi się i wyświetli konsolę tekstową, na której będziesz mógł normalnie pracować i uruchamiać jakieś programy (np. narzędzia do testowania sieci) - natomiast eksfiltracja danych będzie się robić w tle, aby postronne osoby nie zdawały sobie sprawy, co się naprawdę dzieje
 
-I to wszystko. Po średnio kilku minutach, na Twoim dysku będzie znajdować się kopia danych z tego komputera. Możesz wówczas zająć się kolejnym komputerem - a po wszystkim zająć się analizą tak pozyskanych danych.
+I to wszystko. Po średnio kilku minutach, na Twoim dysku będzie znajdować się kopia danych z tego komputera. Możesz wówczas zająć się kolejnym komputerem - a po wszystkim zająć się [analizą tak pozyskanych danych](https://github.com/funkcjonariusz/instrukcje/wiki/Czy-Funkcjonariusz-jest-w-stanie-zastapic-Pegasusa).
 
 Na komputerach różnych marek (np. niektórych laptopach [Lenovo](Problemy-ze-sprzetem-(Lenovo)) czy [MSI](Problemy-ze-sprzetem-(MSI))) powyższy proces może się minimalnie różnić - dlatego zanim zabierzesz się za prawdziwy atak, powinieneś zapoznać się co najmniej z [tą instrukcją](Proces-rozruchu-komputera).
