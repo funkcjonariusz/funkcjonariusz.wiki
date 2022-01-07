@@ -75,9 +75,9 @@ Przykładowe nazwy plików wraz z pełną ścieżką:
 ##### Funkcjonariusz Mobilny
 
 Funkcjonariusz Mobilny **nie wspiera szyfrowania dysku z danymi ani karty MicroSD z systemem**, więc dla Twojego bezpieczeństwa, obsługa kluczy w tym trybie działa nieco inaczej:
-   - [katalog z kluczami](https://github.com/drivebadger/drivebadger/blob/master/internal/mobile/get-keys-directory.sh) domyślnie nie istnieje i **musi być stworzony ręcznie** (jako podkatalog `.support/.keys`, `.files/.keys` lub `files/keys` na dysku docelowym)
-   - dopóki nie zostanie utworzony, klucze będą trzymane w katalogu `/etc/drivebadger/keys`
-   - jeśli używasz wielu dysków docelowych, dla każdego z nich możesz osobno zdecydować, gdzie mają być trzymane klucze
+- [katalog z kluczami](https://github.com/drivebadger/drivebadger/blob/master/internal/mobile/get-keys-directory.sh) domyślnie nie istnieje i **musi być stworzony ręcznie** (jako podkatalog `.support/.keys`, `.files/.keys` lub `files/keys` na dysku docelowym)
+- dopóki nie zostanie utworzony, klucze będą trzymane w katalogu `/etc/drivebadger/keys`
+- jeśli używasz wielu dysków docelowych, dla każdego z nich możesz osobno zdecydować, gdzie mają być trzymane klucze
 
 Takie podejście pozwala lepiej przygotować się na sytuacje awaryjne - zależnie od okoliczności, wystarczające może być wówczas zniszczenie samej karty pamięci.
 
