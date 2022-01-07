@@ -5,7 +5,7 @@ Funkcjonariusz jest konfigurowany za pomocą specjalnych repozytoriów konfigura
 
 Poszczególne typy plików konfiguracyjnych są rozpoznawane po nazwach:
 
-- `exclude.list` - reguły wykluczeń rsync, ograniczające ilość plików do eksfiltracji (niżej lista przykładowych repozytoriów)
+- `exclude.list` - [reguły wykluczające rsync](Reguły-wykluczające), ograniczające ilość plików do eksfiltracji (niżej lista przykładowych repozytoriów)
 - `bitlocker.keys` - [klucze odzyskiwania Bitlocker](Szyfrowanie-dyskow-(Bitlocker))
 - `filevault.keys` - [hasła i klucze odzyskiwania Apple FileVault](Szyfrowanie-dyskow-(FileVault))
 - `veracrypt.keys` - [hasła VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt))
