@@ -11,7 +11,9 @@ a więc niemal wszystko, co jest potrzebne do stworzenia takiego narzędzia. Zos
 
 ## Czym się różni Funkcjonariusz od Funkcjonariusza Mobilnego?
 
-Zobacz [tą stronę](Funkcjonariusz-Mobilny).
+Z powodu ograniczeń technicznych, **projekt** Funkcjonariusz jest podzielony na 2 osobne **produkty** - współdzielące ten sam [kod źródłowy](https://github.com/drivebadger/drivebadger), te same [mechanizmy konfiguracyjne](Konfiguracja) i [dodatki](Hooki), ale uruchamiane na 2 różne sposoby: Funkcjonariusz i Funkcjonariusz Mobilny.
+
+Szczegóły znajdziesz na [tej stronie](Funkcjonariusz-Mobilny).
 
 
 ## Powinienem wybrać 32-bitową czy 64-bitową wersję Kali Linuxa?
