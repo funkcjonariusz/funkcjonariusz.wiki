@@ -56,5 +56,5 @@ Jeśli wszystkie wewnętrzne porty USB nie działają, masz jeszcze kilka opcji:
 
 2. Wymontuj z tego komputera dyski twarde i podłącz je go innego komputera:
 
-- natywnie do złącza SATA
-- przez USB, za pośrednictwem mostka SATA-USB ([taniego](https://cablematic.com/en/products/sata-cable-usb-20-data-and-power-DL031/) lub [nieco droższego](https://www.x-kom.pl/p/518557-przejsciowka-i-tec-adapter-usb-sata-iii.html), ale lepszego i z własnym zasilaczem, obsługującego również dyski 3.5-calowe)
+   - natywnie do złącza SATA
+   - przez USB, za pośrednictwem mostka SATA-USB ([taniego](https://cablematic.com/en/products/sata-cable-usb-20-data-and-power-DL031/) lub [nieco droższego](https://www.x-kom.pl/p/518557-przejsciowka-i-tec-adapter-usb-sata-iii.html), ale lepszego i z własnym zasilaczem, obsługującego również dyski 3.5-calowe)
