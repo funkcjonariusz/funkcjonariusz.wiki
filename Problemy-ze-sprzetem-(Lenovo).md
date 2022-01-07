@@ -22,6 +22,6 @@ Laptopy Lenovo dzielą się na 2 kategorie, w zależności od sposobu uruchamian
 Przyciśnięcie F2 zbyt późno może doprowadzić do przypadkowego uruchomienia Windows - co może mieć 2 konsekwencje:
 
 - Windows zobaczy i ["zapamięta"](https://kapitanhack.pl/2019/08/30/inf-sled/jak-sprawdzic-w-systemie-podpinane-urzadzenia-np-pendrive-usb/) w rejestrze systemowym Twój dysk z Funkcjonariuszem (model wewnętrzny, nazwę, numer seryjny urządzenia), przez co będzie można potem próbować udowodnić, że Twój konkretny dysk był w jakimś celu podłączany do tego konkretnego komputera
-- ewentualne oprogramowanie zabezpieczające (wszelkiego rodzaju systemy EDR/SIEM) zauważy, policzy i zgłosi dalej informację o "nadprogramowych" restartach komputera, w tym tych wykonanych o potencjalnie nietypowych godzinach (np. w nocy czy w weekend)
+- ewentualne oprogramowanie zabezpieczające (wszelkiego rodzaju [systemy EDR/SIEM](https://github.com/funkcjonariusz/instrukcje/wiki/Systemy-DLP,-EDR,-SIEM-i-sposoby-ich-atakowania)) zauważy, policzy i zgłosi dalej informację o "nadprogramowych" restartach komputera, w tym tych wykonanych o potencjalnie nietypowych godzinach (np. w nocy czy w weekend)
 
 Aby temu zapobiec, powinieneś uważnie obserwować [rozruch komputera](Proces-rozruchu-komputera) tak, aby być gotowym do natychmiastowego odłączenia dysku USB z Funkcjonariuszem, gdy tylko zobaczysz oznaki uruchamiania Windows.
