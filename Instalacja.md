@@ -23,7 +23,7 @@ Zacznij od wyboru (i zakupu) urządzenia najlepiej spełniającego Twoje indywid
    - jeśli używasz Windows, uruchom komputer ze świeżo przygotowanego dysku w trybie Kali Linux Live (pierwsza opcja w menu)
    - jeśli używasz Linuxa, możesz to zrobić bezpośrednio ze swojego normalnego systemu
 
-[Dokładną instrukcję znajdziesz tutaj](https://www.kali.org/docs/usb/usb-persistence/) - szczegóły różnią się w zależności od tego, czy tworzysz partycję szyfrowaną, czy też nie.
+   [Dokładną instrukcję znajdziesz tutaj](https://www.kali.org/docs/usb/usb-persistence/) - szczegóły różnią się w zależności od tego, czy tworzysz partycję szyfrowaną, czy też nie.
 
 ### Dobra rada
 
