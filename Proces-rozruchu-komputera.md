@@ -97,7 +97,7 @@ Funkcjonariusz został napisany w Unix Shellu, możliwie wysokopoziomowo, stawia
    - zaszyfrowanych metodą, której nie potrafi rozpoznać `udevd` (głównie Bitlocker i VeraCrypt)
    - różnych partycji specjalnych, zarezerwowanych itp.
 
-Na tak znalezionych partycjach testowane są skonfigurowane klucze Bitlocker i VeraCrypt, a jeśli uda się dopasować klucz, dalsze przetwarzanie takiej partycji przebiega podobnie jak dla partycji z UUID.
+   Na tak znalezionych partycjach testowane są skonfigurowane klucze Bitlocker i VeraCrypt, a jeśli uda się dopasować klucz, dalsze przetwarzanie takiej partycji przebiega podobnie jak dla partycji z UUID.
 
 
 ### Różnice pomiędzy `rsync` i hookami:
