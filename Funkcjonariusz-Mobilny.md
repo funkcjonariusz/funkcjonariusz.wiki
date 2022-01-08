@@ -10,7 +10,23 @@ Jest [instalowany](Instalacja) na Twoim [dysku USB](Polecany-sprzet) i jest nak�
 
 ### Funkcjonariusz Mobilny
 
-Jest [instalowany](https://github.com/funkcjonariusz/mobilny/wiki/Instalacja) na Twoim [komputerze](https://github.com/funkcjonariusz/mobilny/wiki/Polecany-sprzet) (może to być komputer stacjonarny, laptop, albo nawet Raspberry Pi) i jest nakładką na Debiana, Ubuntu lub Raspbiana. Przygotowany w ten sposób komputer rozpoznaje podłączane [urządzenia mobilne](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy) (Android, iPhone i inne), aparaty cyfrowe, oraz dyski USB - po czym automatycznie zaczyna kopiować z nich dane [na Twój dysk USB albo na wewnętrzną kartę pamięci](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych).
+Jest [instalowany](https://github.com/funkcjonariusz/mobilny/wiki/Instalacja) na Twoim [komputerze](https://github.com/funkcjonariusz/mobilny/wiki/Polecany-sprzet) (może to być komputer stacjonarny, laptop, albo nawet Raspberry Pi) i jest nakładką na Debiana, Ubuntu lub Raspbiana. Przygotowany w ten sposób komputer rozpoznaje podłączane:
+
+1. [Urządzenia mobilne](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy) (wszystkich marek i modeli, które wymieniają dane z komputerem przez złącze USB, za pośrednictwem protokołów MTP lub PTP):
+   - Android - telefony, tablety i inne urządzenia
+   - iOS - iPhone, iPad
+   - Windows Phone 8/10 (telefony Lumia)
+   - Symbian
+
+2. Urządzenia USB klasy Mass Storage:
+   - urządzenia mobilne nie wspierające MTP/PTP (np. niektóre starsze telefony)
+   - urządzenia mobilne celowo skonfigurowane w trybie MSC (telefony, odtwarzacze MP3, aparaty cyfrowe, kamery itd.)
+   - pen drive'y
+   - dyski zewnętrzne USB
+   - dyski wyjęte z innego komputera (np. z [fizycznie uszkodzonymi lub odciętymi portami USB](Problemy-ze-sprzetem-(popsute-porty-USB))), podłączonych przez [mostek USB](https://www.x-kom.pl/p/518557-przejsciowka-i-tec-adapter-usb-sata-iii.html)
+   - w tym [dyski zaszyfrowane](Szyfrowanie-dyskow) przy użyciu [Bitlockera](Szyfrowanie-dyskow-(Bitlocker)), [LUKS](Szyfrowanie-dyskow-(LUKS)), [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)), czy [Apple FileVault](Szyfrowanie-dyskow-(FileVault))
+
+po czym automatycznie zaczyna kopiować z nich dane [na Twój dysk USB albo na wewnętrzną kartę pamięci](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych).
 
 Funkcjonariusz Mobilny w przeciwieństwie do Funkcjonariusza nie potrzebuje do uruchomienia ekranu ani klawiatury. Działa bowiem w trybie "headless", a o tym, co się aktualnie dzieje na komputerze, informuje za pomocą [zewnętrznego wyświetlacza](https://github.com/funkcjonariusz/mobilny/wiki/Sygnalizacja-zdarzen).
 
