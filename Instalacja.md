@@ -15,9 +15,9 @@ Zacznij od wyboru (i zakupu) urządzenia najlepiej spełniającego Twoje indywid
 
 2. Zapisz ściągnięty obraz ISO na urządzeniu USB. Możesz użyć do tego jednego z [wielu programów](https://pl.tipard.com/resource/burn-iso-to-usb.html) dla Windows - a na Linuksie musisz użyć mniej więcej takiego polecenia:
 
-`dd if=kali-linux-2021.1-live-amd64.iso of=/dev/sdb status=progress`
+   `dd if=kali-linux-2021.1-live-amd64.iso of=/dev/sdb status=progress`
 
-gdzie `/dev/sdb` to identyfikator dysku, na który nagrywasz obraz (pamiętaj, że przy **każdym starcie systemu** dyski w komputerze są rozpoznawane na nowo i dostają identyfikatory w losowej kolejności).
+   gdzie `/dev/sdb` to identyfikator dysku, na który nagrywasz obraz (pamiętaj, że przy **każdym starcie systemu** dyski w komputerze są rozpoznawane na nowo i dostają identyfikatory w losowej kolejności).
 
 3. Zapisany obraz zawiera dwie partycje. Teraz musisz ręcznie utworzyć trzecią (najlepiej [szyfrowaną](Wydajnosc-LUKS)):
    - jeśli używasz Windows, uruchom komputer ze świeżo przygotowanego dysku w trybie Kali Linux Live (pierwsza opcja w menu)
