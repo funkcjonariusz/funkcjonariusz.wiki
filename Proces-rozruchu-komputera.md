@@ -91,6 +91,9 @@ Funkcjonariusz został napisany w Unix Shellu, możliwie wysokopoziomowo, stawia
    - montowana
    - [przetwarzana przez kolejne hooki](Hooki)
    - eksfiltrowana (dane są kopiowane programem `rsync` z zestawem [reguł wykluczających](Konfiguracja))
+   - jeśli został dopasowany chociaż jeden [injector](Modyfikacja-systemu-plikow):
+      - przełączana w tryb do zapisu (o ile nośnik i system plików na to pozwalają)
+      - modyfikowana przez injector
 
 4. Po przetworzeniu wszystkich partycji z UUID, skrypt szuka partycji nie posiadających UUID:
    - niesformatowanych
