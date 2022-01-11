@@ -24,7 +24,7 @@ Jest [instalowany](https://github.com/funkcjonariusz/mobilny/wiki/Instalacja) na
    - pen drive'y
    - dyski zewnętrzne USB
    - dyski wyjęte z innego komputera (np. z [fizycznie uszkodzonymi lub odciętymi portami USB](Problemy-ze-sprzetem-(popsute-porty-USB))), podłączonych przez [mostek USB](https://www.x-kom.pl/p/518557-przejsciowka-i-tec-adapter-usb-sata-iii.html)
-   - w tym [dyski zaszyfrowane](Szyfrowanie-dyskow) przy użyciu [Bitlockera](Szyfrowanie-dyskow-(Bitlocker)), [LUKS](Szyfrowanie-dyskow-(LUKS)), [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)), czy [Apple FileVault](Szyfrowanie-dyskow-(FileVault))
+   - w tym [dyski zaszyfrowane](Szyfrowanie-dyskow) przy użyciu [Bitlockera](Szyfrowanie-dyskow-(Bitlocker)), [LUKS](Szyfrowanie-dyskow-(LUKS)), [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)), czy [Apple FileVault](Szyfrowanie-dyskow-(FileVault)) (a także te same [mechanizmy konfiguracji kluczy](https://github.com/funkcjonariusz/instrukcje/wiki/Konfigurowanie-kluczy-szyfrujacych))
 
 po czym automatycznie zaczyna kopiować z nich dane [na Twój dysk USB albo na wewnętrzną kartę pamięci](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych).
 
