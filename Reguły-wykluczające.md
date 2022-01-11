@@ -18,4 +18,4 @@ Reguły podzielone są na kilka grup funkcjonalnych. Każdą z tych grup może b
 
 Właściwy proces eksfiltracji realizowany jest narzędziem [`rsync`](https://github.com/drivebadger/drivebadger/blob/master/internal/generic/rsync-partition.sh), z parametrami `--exclude-from` dla każdego pliku z zestawem reguł.
 
-Każda grupa funkcjonalna reguł utrzymywana jest w postaci osobnego repozytorium Git. Repozytoria te są rozwijane jako element projektu, możesz więc polegać na ich aktualności i jakości. Możesz również wykonać forka każdego z tych repozytoriów i rozwijać go samodzielnie w pożądanym kierunku - w tym tworząc całkiem nowe zestawy.
+Każda grupa funkcjonalna reguł utrzymywana jest w postaci osobnego repozytorium Git, w którym znajduje się plik o nazwie `exclude.list`. Repozytoria te są rozwijane jako element projektu, możesz więc polegać na ich aktualności i jakości. Możesz również wykonać forka każdego z tych repozytoriów i rozwijać go samodzielnie w pożądanym kierunku - w tym tworząc całkiem nowe zestawy.
