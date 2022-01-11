@@ -10,7 +10,7 @@ Jest [instalowany](Instalacja) na Twoim [dysku USB](Polecany-sprzet) i jest nak�
 
 ### Funkcjonariusz Mobilny
 
-Jest [instalowany](https://github.com/funkcjonariusz/mobilny/wiki/Instalacja) na Twoim [komputerze](https://github.com/funkcjonariusz/mobilny/wiki/Polecany-sprzet) (może to być komputer stacjonarny, laptop, albo nawet Raspberry Pi) i jest nakładką na Debiana, Ubuntu lub Raspbiana. Przygotowany w ten sposób komputer rozpoznaje podłączane:
+Jest [instalowany](https://github.com/funkcjonariusz/mobilny/wiki/Instalacja) na Twoim [komputerze](https://github.com/funkcjonariusz/mobilny/wiki/Polecany-sprzet) (może to być komputer stacjonarny, laptop, albo nawet Raspberry Pi) i jest nakładką na Debiana, Ubuntu, Raspbiana lub Kali Linuxa. Przygotowany w ten sposób komputer rozpoznaje podłączane:
 
 1. [Urządzenia mobilne](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy) (wszystkich marek i modeli, które wymieniają dane z komputerem przez złącze USB, za pośrednictwem protokołów MTP lub PTP):
    - Android - telefony, tablety i inne urządzenia
