@@ -125,3 +125,11 @@ git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external
 
 cd /opt/drivebadger/setup/2020.3 && ./install.sh
 ```
+
+# Konfiguracja większej ilości urządzeń
+
+Jeśli chcesz za jednym podejściem skonfigurować większą ilość dysków z Funkcjonariuszem (np. pod kątem [jakiegoś większego ataku](https://github.com/funkcjonariusz/instrukcje/wiki/Planowanie-eksfiltracji-danych-z-wielkiej-firmy)), możesz to zrobić za pomocą skryptu `configure-new-device.sh` z osobnego repozytorium [`deployment-scripts`](https://github.com/drivebadger/deployment-scripts).
+
+Pamiętaj, że skrypt ten celowo **nie uzbraja** tworzonych dysków - każdy dysk nadal musi być ręcznie uzbrojony po pierwszym uruchomieniu. Dzięki temu jesteś w stanie dorzucić na każdym dysku indywidualne modyfikacje, czy np. [partie kluczy szyfrujących](https://github.com/funkcjonariusz/instrukcje/wiki/Konfigurowanie-kluczy-szyfrujacych) przydzielonych do konkretnego operatora.
+
+Zalecaną platformą sprzętową to jednoczesnej konfiguracji wielu dysków jest komputer Dell Optiplex 7040 Micro (ten sam, o którym piszemy [tutaj](https://github.com/funkcjonariusz/mobilny/wiki/Polecany-sprzet#do-dzia%C5%82ania-w-pe%C5%82ni-stacjonarnego-dell-optiplex-7040-micro)) - posiada on aż 6 portów USB 3.0 i na rok 2021 ma zdecydowanie najlepszy stosunek możliwości do kosztów.
