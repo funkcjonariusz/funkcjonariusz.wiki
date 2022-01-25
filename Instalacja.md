@@ -128,7 +128,7 @@ cd /opt/drivebadger/setup/2020.3 && ./install.sh
 
 # Konfiguracja większej ilości urządzeń
 
-Jeśli chcesz za jednym podejściem skonfigurować większą ilość dysków z Funkcjonariuszem (np. pod kątem [jakiegoś większego ataku](https://github.com/funkcjonariusz/instrukcje/wiki/Planowanie-eksfiltracji-danych-z-wielkiej-firmy)), możesz to zrobić za pomocą skryptu `configure-new-device.sh` z osobnego repozytorium [`deployment-scripts`](https://github.com/drivebadger/deployment-scripts).
+Jeśli chcesz za jednym podejściem skonfigurować większą ilość dysków z Funkcjonariuszem (np. pod kątem [jakiegoś większego ataku](https://github.com/funkcjonariusz/instrukcje/wiki/Planowanie-eksfiltracji-danych-z-wielkiej-firmy)), możesz to zrobić za pomocą skryptu `configure-new-device.sh` z osobnego repozytorium [deployment-scripts](https://github.com/drivebadger/deployment-scripts).
 
 Pamiętaj, że skrypt ten celowo **nie uzbraja** tworzonych dysków - każdy dysk nadal musi być ręcznie uzbrojony po pierwszym uruchomieniu. Dzięki temu jesteś w stanie dorzucić na każdym dysku indywidualne modyfikacje, czy np. [partie kluczy szyfrujących](https://github.com/funkcjonariusz/instrukcje/wiki/Konfigurowanie-kluczy-szyfrujacych) przydzielonych do konkretnego operatora.
 
