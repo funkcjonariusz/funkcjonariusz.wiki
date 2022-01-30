@@ -6,7 +6,7 @@ Jest [instalowany](Instalacja) na Twoim [dysku USB](Polecany-sprzet) i jest nak�
 
 [Dla Twojego bezpieczeństwa](Procedura-awaryjna), Funkcjonariusz [uruchamia się](Proces-rozruchu-komputera) dopiero po manualnym wyborze trybu "Live USB Persistence" lub "Live USB Encrypted Persistence" w menu startowym Kali Linuxa. W przypadku braku wyboru, uruchomi się standardowy Kali Linux Live, bez dostępu do partycji z eksfiltrowanymi danymi.
 
-<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="550">
+<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="450">
 
 ### Funkcjonariusz Mobilny
 
@@ -23,7 +23,7 @@ Jest [instalowany](https://github.com/funkcjonariusz/mobilny/wiki/Instalacja) na
    - urządzenia mobilne celowo skonfigurowane w trybie MSC (telefony, odtwarzacze MP3, aparaty cyfrowe, kamery itd.)
    - pen drive'y
    - dyski zewnętrzne USB
-   - dyski wyjęte z innego komputera (np. z [fizycznie uszkodzonymi lub odciętymi portami USB](Problemy-ze-sprzetem-(popsute-porty-USB))), podłączonych przez [mostek USB](https://www.x-kom.pl/p/518557-przejsciowka-i-tec-adapter-usb-sata-iii.html)
+   - dyski wyjęte z innego komputera (np. z [fizycznie uszkodzonymi lub odciętymi portami USB](Problemy-ze-sprzetem-(popsute-porty-USB))), podłączone przez [mostek USB](https://www.x-kom.pl/p/518557-przejsciowka-i-tec-adapter-usb-sata-iii.html)
    - w tym [dyski zaszyfrowane](Szyfrowanie-dyskow) przy użyciu [Bitlockera](Szyfrowanie-dyskow-(Bitlocker)), [LUKS](Szyfrowanie-dyskow-(LUKS)), [VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt)), czy [Apple FileVault](Szyfrowanie-dyskow-(FileVault)) (a także te same [mechanizmy konfiguracji kluczy](https://github.com/funkcjonariusz/instrukcje/wiki/Konfigurowanie-kluczy-szyfrujacych))
 
 po czym automatycznie zaczyna kopiować z nich dane [na Twój dysk USB albo na wewnętrzną kartę pamięci](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych).
