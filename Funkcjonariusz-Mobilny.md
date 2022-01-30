@@ -6,7 +6,7 @@ Jest [instalowany](Instalacja) na Twoim [dysku USB](Polecany-sprzet) i jest nak�
 
 [Dla Twojego bezpieczeństwa](Procedura-awaryjna), Funkcjonariusz [uruchamia się](Proces-rozruchu-komputera) dopiero po manualnym wyborze trybu "Live USB Persistence" lub "Live USB Encrypted Persistence" w menu startowym Kali Linuxa. W przypadku braku wyboru, uruchomi się standardowy Kali Linux Live, bez dostępu do partycji z eksfiltrowanymi danymi.
 
-<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="450">
+<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="400">
 
 ### Funkcjonariusz Mobilny
 
