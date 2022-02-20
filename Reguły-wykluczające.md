@@ -85,11 +85,31 @@ To repozytorium zawiera reguły wykluczające oprogramowanie związane z edycją
    - programów z serii Windows Live (wykluczanych przez reguły `exclude-windows`)
    - plików multimedialnych (wykluczanych przez reguły `exclude-user`)
 
+#### [`exclude-erp`](https://github.com/drivebadger/exclude-erp)
 
+Reguły wykluczające systemy ERP i inne służące do zarządzania firmą, przede wszystkim polskiej produkcji.
+
+#### [`exclude-gaming`](https://github.com/drivebadger/exclude-gaming)
+
+To repozytorium zawiera reguły wykluczające dane związane z grami komputerowymi:
+
+- gry właściwe (preinstalowane przez sprzedawców OEM, oraz instalowane indywidualnie przez użytkowników)
+- pliki związane z grami przeglądarkowymi
+- launchery do gier
+- inne narzędzia związane z grami (z wyjątkiem generycznych narzędzi do streamingu takich jak obs-studio, wykluczanych przez reguły `exclude-digital`)
 
 #### [`exclude-user`](https://github.com/drivebadger/exclude-user)
 
-- reguły wykluczające pliki multimedialne (z wyjątkiem zdjęć), gry i ich launchery, dane telemetryczne, pliki cache i inne związane z bieżącą aktywnością użytkownika
+To repozytorium zawiera reguły wykluczające pliki generowane (lub ściągane) przez użytkownika w ramach codziennej pracy:
+
+- filmy w formatach `avi`/`mkv`/`rmvb`
+- muzyka w formatach `mp3`/`flac`
+- obrazy zaszyfrowanych systemów plików (np. VeraCrypt)
+- katalogi cache programów Mozilla Firefox, Thunderbird, Google Chrome, Opera
+- pliki ze zrzutami pamięci z systemu Windows
+- pliki związane z telemetrią wyszukiwania
+- ściągnięte aplikacje Universal Windows Platform
+
 
 ## Szczegóły techniczne
 
