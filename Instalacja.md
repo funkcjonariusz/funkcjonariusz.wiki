@@ -111,11 +111,16 @@ git clone https://github.com/drivebadger/hook-fstab /opt/drivebadger/hooks/hook-
 git clone https://github.com/drivebadger/exclude-windows /opt/drivebadger/config/exclude-windows
 git clone https://github.com/drivebadger/exclude-macos /opt/drivebadger/config/exclude-macos
 git clone https://github.com/drivebadger/exclude-linux /opt/drivebadger/config/exclude-linux
+git clone https://github.com/drivebadger/exclude-oem /opt/drivebadger/config/exclude-oem
 git clone https://github.com/drivebadger/exclude-antivirus /opt/drivebadger/config/exclude-antivirus
 git clone https://github.com/drivebadger/exclude-software /opt/drivebadger/config/exclude-software
+git clone https://github.com/drivebadger/exclude-pdf /opt/drivebadger/config/exclude-pdf
+git clone https://github.com/drivebadger/exclude-messaging /opt/drivebadger/config/exclude-messaging
 git clone https://github.com/drivebadger/exclude-devel /opt/drivebadger/config/exclude-devel
-git clone https://github.com/drivebadger/exclude-user /opt/drivebadger/config/exclude-user
+git clone https://github.com/drivebadger/exclude-digital /opt/drivebadger/config/exclude-digital
 git clone https://github.com/drivebadger/exclude-erp /opt/drivebadger/config/exclude-erp
+git clone https://github.com/drivebadger/exclude-gaming /opt/drivebadger/config/exclude-gaming
+git clone https://github.com/drivebadger/exclude-user /opt/drivebadger/config/exclude-user
 git clone https://github.com/drivebadger/compat /opt/drivebadger/external/compat
 git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external/ext-veracrypt
 
