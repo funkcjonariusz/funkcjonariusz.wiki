@@ -24,7 +24,7 @@ Reguły wykluczające katalogi systemowe i domyślnie instalowane aplikacje w sy
 
 #### [`exclude-oem`](https://github.com/drivebadger/exclude-oem)
 
-To repozytorium zawiera reguły wykluczające oprogramowanie preinstalowane na nowych komputerach przez sprzedawców:
+To repozytorium zawiera reguły wykluczające oprogramowanie OEM, preinstalowane na nowych komputerach przez sprzedawców:
 
 - sterowniki sprzętu (np. grafiki, sieci), w tym typowych urządzeń peryferyjnych (np. karty dźwiękowe Creative, drukarki HP)
 - wersje trial Microsoft Office 2010/2013 (swego czasu niezwykle popularne np. na laptopach HP w polskiej dystrybucji)
@@ -38,8 +38,7 @@ To repozytorium zawiera reguły wykluczające oprogramowanie preinstalowane na n
 
 To repozytorium zawiera reguły wykluczające elementy oprogramowania antywirusowego, bądź związanego z bezpieczeństwem komputera:
 
-- bazy programów antywirusowych
-- aktualizacje
+- bazy wirusów i inne aktualizacje programów antywirusowych
 - pliki w kwarantannie (w przypadku tych programów, które szyfrują te pliki i nie da się z nich nic wartościowego wyciągnąć)
 
 #### [`exclude-software`](https://github.com/drivebadger/exclude-software)
@@ -68,13 +67,23 @@ To repozytorium zawiera reguły wykluczające oprogramowanie związane z pracą 
 
 - Android Studio
 - Microsoft Visual Studio
-- Microsoft SQL Server
+- Microsoft SQL Server (oczywiście z wyjątkiem właściwych baz danych, backupów i logów)
 - narzędzia do zarządzania bazami danych (PostgreSQL pgAdmin, SQL Server Management Studio)
 - hiperwizory (VirtualBox, VMware)
 - edytory kodu i inne narzędzia firmy Jetbrains
 - pakiety SDK i inne narzędzia związane z rozwojem oprogramowania
 
+#### [`exclude-digital`](https://github.com/drivebadger/exclude-digital)
 
+To repozytorium zawiera reguły wykluczające oprogramowanie związane z edycją (a nie tylko oglądaniem) materiałów multimedialnych:
+
+- narzędzia do obróbki grafiki komputerowej
+- narzędzia do nagrywania, obróbki i streamingu plików audio/video - z wyjątkiem:
+   - odtwarzaczy takich plików (np. IrfanView, VLC)
+   - kodeków (np. K-Lite)
+   - oprogramowania OEM (wykluczanego przez reguły `exclude-oem`)
+   - programów z serii Windows Live (wykluczanych przez reguły `exclude-windows`)
+   - plików multimedialnych (wykluczanych przez reguły `exclude-user`)
 
 
 
