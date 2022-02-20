@@ -5,7 +5,7 @@ Funkcjonariusz jest konfigurowany za pomocą specjalnych repozytoriów konfigura
 
 Poszczególne typy plików konfiguracyjnych są rozpoznawane po nazwach:
 
-- `exclude.list` - [reguły wykluczające rsync](Reguły-wykluczające), ograniczające ilość plików do eksfiltracji (niżej lista przykładowych repozytoriów)
+- `exclude.list` - [reguły wykluczające rsync](Reguły-wykluczające), ograniczające ilość plików do eksfiltracji
 - `bitlocker.keys` - [klucze odzyskiwania Bitlocker](Szyfrowanie-dyskow-(Bitlocker))
 - `filevault.keys` - [hasła i klucze odzyskiwania Apple FileVault](Szyfrowanie-dyskow-(FileVault))
 - `veracrypt.keys` - [hasła VeraCrypt](Szyfrowanie-dyskow-(VeraCrypt))
@@ -34,14 +34,7 @@ Każdy taki lokalny katalog `/opt/drivebadger/config/twojanazwa` tak naprawdę m
 
 Poniższe repozytoria są rozwijane jako element projektu, możesz więc polegać na ich aktualności i jakości. Możesz również wykonać forka każdego z tych repozytoriów i rozwijać go samodzielnie w pożądanym kierunku.
 
-- [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - reguły wykluczające pliki systemowe Windows, sterowniki, oprogramowanie OEM, czytniki PDF i biurowe aplikacje open source często instalowane standardowo (Firefox, Thunderbird, LibreOffice)
-- [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - reguły wykluczające katalogi systemowe w systemach Linux
-- [`exclude-macos`](https://github.com/drivebadger/exclude-macos) - reguły wykluczające katalogi systemowe w systemach Mac OS
-- [`exclude-antivirus`](https://github.com/drivebadger/exclude-antivirus) - reguły wykluczające bazy sygnatur wirusów i inne elementy programów antywirusowych
-- [`exclude-software`](https://github.com/drivebadger/exclude-software) - reguły wykluczające katalogi związane z popularnym oprogramowaniem, ale instalowanym już raczej indywidualnie
-- [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - reguły wykluczające różnego rodzaju pliki robocze, indeksy itp. związane z programowaniem
-- [`exclude-user`](https://github.com/drivebadger/exclude-user) - reguły wykluczające pliki multimedialne (z wyjątkiem zdjęć), gry i ich launchery, dane telemetryczne, pliki cache i inne związane z bieżącą aktywnością użytkownika
-- [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - reguły wykluczające pliki związane z systemami ERP
+- wszystkie repozytoria `exclude-*`, zawierające [reguły wykluczające rsync](Reguły-wykluczające) - np. [`exclude-windows`](https://github.com/drivebadger/exclude-windows)
 - [`ignore-known`](https://github.com/drivebadger/ignore-known) - lista dobrze znanych UUID-ów dla [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych)
 
 
