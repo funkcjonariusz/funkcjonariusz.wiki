@@ -1,18 +1,86 @@
-Głównym źródłem przewagi Funkcjonariusza nad rozwiązaniami ad-hoc jest ponad 400 unikalnych reguł wykluczających, które redukują ilość danych do skopiowania średnio o ok. 95%, poprzez pominięcie katalogów i plików o niskiej wartości (np. wewnętrznych podkatalogów systemowych Windows) - dzięki temu cała operacja trwa wielokrotnie krócej (na typowym komputerze biurowym poniżej 2 minut).
+Głównym źródłem przewagi Funkcjonariusza nad rozwiązaniami ad-hoc jest **ponad 400 unikalnych reguł wykluczających, które redukują ilość danych do skopiowania średnio o ok. 95%**, poprzez pominięcie katalogów i plików o niskiej wartości (np. wewnętrznych podkatalogów systemowych Windows) - dzięki temu cała operacja trwa wielokrotnie krócej (na typowym komputerze biurowym poniżej 2 minut).
 
 Zobacz też pozostałe [przewagi Funkcjonariusza](https://github.com/funkcjonariusz/projekt/wiki/Pytania#po-co-mi-funkcjonariusz-skoro-mog%C4%99-zrobi%C4%87-to-r%C4%99cznie-albo-prostym-skryptem).
 
 ## Podział funkcjonalny
 
-Reguły podzielone są na kilka grup funkcjonalnych. Każdą z tych grup może być [wgrywana](Konfiguracja) na urządzenia z Funkcjonariuszem lub [Funkcjonariuszem Mobilnym](Funkcjonariusz-Mobilny) niezależnie od pozostałych:
+Reguły podzielone są na 13 grup funkcjonalnych. Każdą z tych grup ma postać osobnego repozytorium i może być [wgrywana](Konfiguracja) na urządzenia z Funkcjonariuszem lub [Funkcjonariuszem Mobilnym](Funkcjonariusz-Mobilny) niezależnie od pozostałych:
 
-- [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - reguły wykluczające pliki systemowe Windows, sterowniki, oprogramowanie OEM, czytniki PDF i biurowe aplikacje open source często instalowane standardowo (Firefox, Thunderbird, LibreOffice)
-- [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - reguły wykluczające katalogi systemowe w systemach Linux
-- [`exclude-macos`](https://github.com/drivebadger/exclude-macos) - reguły wykluczające katalogi systemowe w systemach Mac OS
-- [`exclude-antivirus`](https://github.com/drivebadger/exclude-antivirus) - reguły wykluczające bazy sygnatur wirusów i inne elementy programów antywirusowych
-- [`exclude-software`](https://github.com/drivebadger/exclude-software) - reguły wykluczające katalogi związane z popularnym oprogramowaniem, ale instalowanym już raczej indywidualnie
-- [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - reguły wykluczające różnego rodzaju pliki robocze, indeksy itp. związane z programowaniem
-- [`exclude-user`](https://github.com/drivebadger/exclude-user) - reguły wykluczające pliki multimedialne (z wyjątkiem zdjęć), gry i ich launchery, dane telemetryczne, pliki cache i inne związane z bieżącą aktywnością użytkownika
+#### [`exclude-windows`](https://github.com/drivebadger/exclude-windows)
+
+To repozytorium zawiera reguły wykluczające podstawowe elementy Windows i innego typowego oprogramowania Microsoftu - a więc to, co znajdziemy na każdym komputerze z tym systemem:
+
+- pliki systemowe Windows
+- Microsoft Office (katalogi instalacyjne i cache - z wyjątkiem preinstalowanych wersji OEM Office 2010/2013, które są wykluczane przez reguły exclude-oem`)
+- podstawowe oprogramowanie Microsoftu: OneDrive, Edge, Windows Live itd. (z wyjątkiem komunikatorów Teams i Skype, które są wykluczane przez reguły `exclude-messaging`)
+
+#### [`exclude-linux`](https://github.com/drivebadger/exclude-linux)
+
+Reguły wykluczające katalogi systemowe w systemach Linux.
+
+#### [`exclude-macos`](https://github.com/drivebadger/exclude-macos)
+
+Reguły wykluczające katalogi systemowe i domyślnie instalowane aplikacje w systemach Mac OS.
+
+#### [`exclude-oem`](https://github.com/drivebadger/exclude-oem)
+
+To repozytorium zawiera reguły wykluczające oprogramowanie preinstalowane na nowych komputerach przez sprzedawców:
+
+- sterowniki sprzętu (np. grafiki, sieci), w tym typowych urządzeń peryferyjnych (np. karty dźwiękowe Creative, drukarki HP)
+- wersje trial Microsoft Office 2010/2013 (swego czasu niezwykle popularne np. na laptopach HP w polskiej dystrybucji)
+- różnego rodzaju oprogramowanie OEM dokładane przez producentów sprzętu (Acer, Dell, Fujitsu itd.) - z wyjątkiem:
+   - programów antywirusowych i podobnych (są wykluczane przez reguły `exclude-antivirus`)
+   - gier, launcherów i powiązanych narzędzi (są wykluczane przez reguły `exclude-gaming`)
+   - czytników i edytorów PDF (są wykluczane przez reguły `exclude-pdf`)
+   - narzędzi do nagrywania, obróbki i streamingu obrazu i dźwięku (są wykluczane przez reguły `exclude-digital`)
+
+#### [`exclude-antivirus`](https://github.com/drivebadger/exclude-antivirus)
+
+To repozytorium zawiera reguły wykluczające elementy oprogramowania antywirusowego, bądź związanego z bezpieczeństwem komputera:
+
+- bazy programów antywirusowych
+- aktualizacje
+- pliki w kwarantannie (w przypadku tych programów, które szyfrują te pliki i nie da się z nich nic wartościowego wyciągnąć)
+
+#### [`exclude-software`](https://github.com/drivebadger/exclude-software)
+
+To repozytorium zawiera reguły wykluczające popularne oprogramowanie, instalowane na komputerach już indywidualnie, przez samego użytkownika (bądź dział IT w firmie):
+
+- dodatkowe przeglądarki: Google Chrome, Opera, Firefox
+- oprogramowanie do pracy biurowej i poczty alternatywne do Microsoft Office: LibreOffice/OpenOffice, Mozilla Thunderbird
+- oprogramowanie do zdalnej kontroli komputera: TeamViewer
+- przeglądarki do obrazków: IrfanView
+- odtwarzacze filmów (np. VLC) i kodeki
+- narzędzia do pracy z tekstami: Evernote, Notepad++
+- Java
+
+#### [`exclude-pdf`](https://github.com/drivebadger/exclude-pdf)
+
+Reguły wykluczające czytniki PDF i wybrane narzędzia do edycji takich plików.
+
+#### [`exclude-messaging`](https://github.com/drivebadger/exclude-messaging)
+
+To repozytorium zawiera reguły wykluczające komunikatory i oprogramowanie do prowadzenia wideokonferencji: Teams, Slack, Skype, Zoom, WebEx itd.
+
+#### [`exclude-devel`](https://github.com/drivebadger/exclude-devel)
+
+To repozytorium zawiera reguły wykluczające oprogramowanie związane z pracą programistów:
+
+- Android Studio
+- Microsoft Visual Studio
+- Microsoft SQL Server
+- narzędzia do zarządzania bazami danych (PostgreSQL pgAdmin, SQL Server Management Studio)
+- hiperwizory (VirtualBox, VMware)
+- edytory kodu i inne narzędzia firmy Jetbrains
+- pakiety SDK i inne narzędzia związane z rozwojem oprogramowania
+
+
+
+
+
+#### [`exclude-user`](https://github.com/drivebadger/exclude-user)
+
+- reguły wykluczające pliki multimedialne (z wyjątkiem zdjęć), gry i ich launchery, dane telemetryczne, pliki cache i inne związane z bieżącą aktywnością użytkownika
 
 ## Szczegóły techniczne
 
