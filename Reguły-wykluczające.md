@@ -4,7 +4,7 @@ Zobacz też pozostałe [przewagi Funkcjonariusza](https://github.com/funkcjonari
 
 ## Podział funkcjonalny
 
-Reguły podzielone są na 13 grup funkcjonalnych. Każdą z tych grup ma postać osobnego repozytorium i może być [wgrywana](Konfiguracja) na urządzenia z Funkcjonariuszem lub [Funkcjonariuszem Mobilnym](Funkcjonariusz-Mobilny) niezależnie od pozostałych:
+Reguły podzielone są na 14 grup funkcjonalnych. Każdą z tych grup ma postać osobnego repozytorium i może być [wgrywana](Konfiguracja) na urządzenia z Funkcjonariuszem lub [Funkcjonariuszem Mobilnym](Funkcjonariusz-Mobilny) niezależnie od pozostałych:
 
 #### [`exclude-windows`](https://github.com/drivebadger/exclude-windows)
 
@@ -109,6 +109,15 @@ To repozytorium zawiera reguły wykluczające pliki generowane (lub ściągane) 
 - pliki ze zrzutami pamięci z systemu Windows
 - pliki związane z telemetrią wyszukiwania
 - ściągnięte aplikacje Universal Windows Platform
+
+#### [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual)
+
+To repozytorium powinno być instalowane tylko w parze z hookiem [`hook-virtual`](https://github.com/drivebadger/hook-virtual). Zawiera ono reguły przyspieszające eksfiltrację serwerów VMware i Hyper-V poprzez wykluczenie plików:
+
+- obrazów dysków VMDK (VMware), VHDX i innych związanych z Hyper-V
+- obrazów ISO (w założeniu płyt z obrazami instalacyjnymi różnych systemów)
+
+Powiązany z tym rozszerzeniem [hook](Hooki) montuje te obrazy dysków jako lokalne systemy plików, po czym rekurencyjnie te systemy eksfiltruje.
 
 
 ## Szczegóły techniczne
