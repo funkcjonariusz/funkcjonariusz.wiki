@@ -6,6 +6,7 @@ Hooki to mechanizm prostych rozszerzeń funkcjonalnych, których zadaniem jest d
 
 - [`hook-fstab`](https://github.com/drivebadger/hook-fstab) - szuka plików `/etc/fstab`, po czym wyciąga z nich wpisy dla udziałów `smbfs`/`cifs` i `nfs`, a następnie próbuje takie udziały eksfiltrować
 - [`hook-wcxftp`](https://github.com/drivebadger/hook-wcxftp) - szuka plików `wcx_ftp.ini` tworzonych przez Total Commandera, dekoduje hasła FTP w nich zawarte, po czym eksfiltruje dane z kont FTP
+- [`hook-virtual`](https://github.com/drivebadger/hook-virtual) - szuka obrazów maszyn wirtualnych VMware i Hyper-V, po czym próbuje je rekurencyjnie eksfiltrować
 
 ### Tworzenie nowych hooków
 
