@@ -114,7 +114,7 @@ To repozytorium zawiera reguły wykluczające pliki generowane (lub ściągane) 
 
 To repozytorium powinno być instalowane tylko w parze z hookiem [`hook-virtual`](https://github.com/drivebadger/hook-virtual). Zawiera ono reguły przyspieszające eksfiltrację serwerów VMware i Hyper-V poprzez wykluczenie plików:
 
-- obrazów dysków VMDK (VMware), VHDX i innych związanych z Hyper-V
+- obrazów dysków VMDK (VMware), VHD/VHDX i innych związanych z Hyper-V
 - obrazów ISO (w założeniu płyt z obrazami instalacyjnymi różnych systemów)
 
 Powiązany z tym rozszerzeniem [hook](Hooki) montuje te obrazy dysków jako lokalne systemy plików, po czym rekurencyjnie te systemy eksfiltruje.
