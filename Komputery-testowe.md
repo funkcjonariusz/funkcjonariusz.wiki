@@ -21,6 +21,7 @@ Funkcjonariusz został przetestowany na następującym sprzęcie:
 |  | HP Compaq 8510p | Core 2 Duo T7700 | [uruchamia się tylko wersja 32-bitowa](Problemy-ze-sprzetem-(HP-Compaq)) |
 |  | HP 14s-fq0xxx | AMD Ryzen 7 4700U | [potencjalny problem z Windows Home](Problemy-ze-sprzetem-(HP)) |
 |  | Intel Classmate PC | Atom N450 |  |
+|  | Lenovo ThinkPad W530 | Core i7-3740QM |  |
 |  | Lenovo V14-IIL | Core i5-1035G1 |  |
 |  | Lenovo Z50-70 | Core i5-4210U |  |
 |  | MSI Apache Pro GE62 | Core i7-6700HQ |  |
