@@ -112,7 +112,7 @@ To repozytorium zawiera reguły wykluczające pliki generowane (lub ściągane) 
 
 #### [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual)
 
-To repozytorium powinno być instalowane tylko w parze z hookiem [`hook-virtual`](https://github.com/drivebadger/hook-virtual). Zawiera ono reguły przyspieszające eksfiltrację serwerów VMware i Hyper-V poprzez wykluczenie plików:
+To repozytorium powinno być instalowane tylko w parze z hookiem [`hook-virtual`](https://github.com/drivebadger/hook-virtual). Zawiera ono reguły przyspieszające [eksfiltrację serwerów VMware i Hyper-V](Eksfiltracja-serwerów-wirtualnych) poprzez wykluczenie plików:
 
 - obrazów dysków VMDK (VMware), VHD/VHDX i innych związanych z Hyper-V
 - obrazów ISO (w założeniu płyt z obrazami instalacyjnymi różnych systemów)
