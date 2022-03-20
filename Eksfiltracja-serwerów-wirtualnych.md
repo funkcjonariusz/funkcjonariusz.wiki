@@ -20,56 +20,58 @@ Podczas eksfiltracji serwerów Windows, które poza klasycznymi usługami typu b
 
 ## Jak to działa?
 
+1. Po starcie komputera, Funkcjonariusz rozpoznaje podłączone dyski twarde i partycje na nich.
+2. Każda partycja po kolei jest montowana i eksfiltrowana - a przed samą eksfiltracją, przetwarzana przez [hooki](Hooki).
+3. [`hook-virtual`](https://github.com/drivebadger/hook-virtual) skanuje partycję w poszukiwaniu plików z obrazami dysków wirtualnych (`*.vmdk` dla VMware, `*.vhd` i `*.vhdx` dla Hyper-V).
+4. Wszystkie znalezione obrazy są rekurencyjnie montowane jako partycje i eksfiltrowane.
+5. Jeśli eksfiltracja danego dysku wirtualnego się nie powiedzie (bo np. system plików w środku jest uszkodzony i wymaga ręcznej naprawy), dysk taki jest kopiowany w całości (i kompresowany w tle), aby można było go na spokojnie obrobić ręcznie.
+6. Reguły wykluczające z zestawu [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual) wykluczają obrazy dysków wirtualnych z eksfiltracji w normalnym trybie.
 
 
-1. After start, Drive Badger enumerates physical drives and partitions.
-2. Each partition is mounted and exfiltrated - but before the actual exfiltration, processed by [hooks](Hook-repositories).
-3. [`hook-virtual`](https://github.com/drivebadger/hook-virtual) searches this partition for virtual drive image files (`*.vmdk` for VMware, `*.vhd` and `*.vhdx` for Hyper-V).
-4. All found files are recursively mounted as partitions, and exfiltrated.
-5. If the exfiltration process fails for any particular file, it is copied (and compressed on-the-fly) as raw drive image - so it can be processed manually later.
-6. Additional exclusion rules from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual) exclude these virtual drive image files from being exfiltrated as ordinary files.
+## Instalacja
 
-
-# Installing
-
-[Here](Installing#third-stage-installing-and-configuring-drive-badger) you will find instructions, how to install additional hooks, configuration repositories etc. All you need to do, is install these 2 repositories (either before of after arming the device), and then optionally proceed with some [fine tuning](#fine-tuning) (mostly when you have already seen the victim's servers and want to adjust the exact behavior of each Drive Badger device to each virtualization server).
+[Tutaj](Instalacja#faza-3-instalacja-funkcjonariusza) znajdziesz instrukcję, jak instalować dodatkowe [hooki](Hooki) i [repozytoria konfiguracyjne](Konfiguracja). Cała konfiguracja specjalnego trybu obsługi serwerów wirtualnych sprowadza się do doinstalowania 2 repozytoriów opcjonalnych, a następnie - również opcjonalnie - konfiguracji kilku opisanych niżej ustawień szczegółowych (głównie jeśli znasz już konfigurację serwerów ofiary i chcesz szczegółowo dostosować do nich zachowanie Funkcjonariusza).
 
 ```
 git clone https://github.com/drivebadger/exclude-virtual /opt/drivebadger/config/exclude-virtual
 git clone https://github.com/drivebadger/hook-virtual /opt/drivebadger/hooks/hook-virtual
 ```
 
-# Supported hypervisors
 
-## VMware
+## Obsługiwane hiperwizory
 
-- all products that use [VMFS version 6](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.storage.doc/GUID-7552DAD4-1809-4687-B46E-ED9BB42CE277.html) (ESXi version 6.5 or later)
-- all hosted-virtualization products (installed on host operating system, eg. Windows)
+#### VMware
 
-## Hyper-V
+- wszystkie produkty używające [VMFS w wersji 6](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.storage.doc/GUID-7552DAD4-1809-4687-B46E-ED9BB42CE277.html) (ESXi 6.5 lub nowszy)
+- wszystkie produkty typu "hosted virtualization" (działające na bazie normalnego systemu operacyjnego, głównie Windows)
 
-- all standalone Hyper-V servers using NTFS
-- all Windows-based Hyper-V instances
+#### Hyper-V
 
-# Limitations
+- wszystkie samodzielne wersje Hyper-V używające systemu plików NTFS
+- wszystkie instancje Hyper-V działające w pełnym Windows
 
-## Limitations related to VMware:
 
-- VMFS versions earlier than 6 are not supported
-- nested VMFS filesystems are not supported, even with enabled [nested virtualization](#nested-virtualization)
+## Ograniczenia
 
-## Limitations related to Hyper-V:
+#### Ograniczenia związane z VMware
 
-- [AVHD/AVHDX differencing images](https://www.vembu.com/blog/hyper-v-file-extensions/) are not supported
-- all changes contained in AVHD/AVHDX files (not yet merged into VHD/VHDX) will be skipped (and lost)
-- [ReFS filesystems](https://www.vembu.com/blog/windows-server-2016-hyper-v-refs-vs-ntfs/) are not supported
-- [Cluster Shared Volumes](https://docs.microsoft.com/en-us/windows-server/failover-clustering/failover-cluster-csvs) are not supported
-- Hyper-V Paravirtualization mode in VirtualBox (using VDI drive images) is not supported
+- system plików VMFS w wersji starszej niż 6 nie jest obsługiwany
+- zagnieżdżona wirtualizacja z użyciem VMFS nie jest obsługiwana
 
-## Drive encryption
+#### Ograniczenia związane z Hyper-V
 
-- at virtual machine level, [drive encryption](Encryption-support) is **not supported** in general (except for [pass-through on VMware](https://admirableadmin.de/314/pass-through-disks-into-esxi-vm), which in fact is seen as a separate drive with normal partitions etc.)
-- at hypervisor level, both [Bitlocker](Encryption-support-(Bitlocker)) and [VeraCrypt](Encryption-support-(VeraCrypt)) NTFS encryption is supported
+- [obrazy różnicowe AVHD/AVHDX](https://www.vembu.com/blog/hyper-v-file-extensions/) nie są obsługiwane
+- wszystkie zmiany od ostatniego snapshota, zawarte w obrazach różnicowych AVHD/AVHDX, będą pominięte (a dane utracone)
+- [system plików ReFS](https://www.vembu.com/blog/windows-server-2016-hyper-v-refs-vs-ntfs/) nie jest obsługiwany
+- [Cluster Shared Volumes](https://docs.microsoft.com/en-us/windows-server/failover-clustering/failover-cluster-csvs) nie są obsługiwane
+- tryb parawirtualizacji Hyper-V w VirtualBox z użyciem dysków VDI nie jest obsługiwany
+
+#### Szyfrowanie dysków twardych
+
+- na poziomie poszczególnych maszyn wirtualnych, [szyfrowanie dysków twardych](Szyfrowanie-dyskow) nie jest obsługiwane (z wyjątkiem trybu [pass-through w systemach VMware](https://admirableadmin.de/314/pass-through-disks-into-esxi-vm), gdzie tak naprawdę podpięty do maszyny wirtualnej dysk fizyczny zawiera normalną strukturę z partycjami itd.)
+- na poziomie serwerów fizycznych, wspierane są systemy plików NTFS zaszyfrowane [Bitlockerem](Szyfrowanie-dyskow-(Bitlocker)) lub [VeraCryptem](Szyfrowanie-dyskow-(VeraCrypt))
+
+
 
 
 # Fine tuning
