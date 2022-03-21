@@ -105,7 +105,7 @@ When VHD/VHDX/VMDK container cannot be fully exfiltrated for some reason:
 - listing internal filesystems fails
 - exfiltrating any of these filesystems fails or ends prematurely (eg. rsync or Qemu is killed)
 
-then such container is copied to your target drive as a file. Since it was already excluded by [rules](Exclusion-rules) from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual), it needs to be copied separately - this is done by [`copy-compress.sh`](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) script, which compresses copied images on-the-fly.
+then such container is copied to your target drive as a file. Since it was already excluded by [rules](Reguły-wykluczające) from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual), it needs to be copied separately - this is done by [`copy-compress.sh`](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) script, which compresses copied images on-the-fly.
 
 There are many possible compression methods and levels available:
 
