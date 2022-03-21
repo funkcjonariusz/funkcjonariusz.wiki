@@ -85,20 +85,23 @@ Jeśli jednak chcesz włączyć przeszukiwanie maszyn wirtualnych VMware/Hyper-V
 - `/opt/drivebadger/config/.allow-nested-vmdk`
 
 
+#### Task spooler i Qemu: wydajność czy niezawodność?
 
-#### Task spooler and Qemu: speed vs reliability
+[`hook-virtual`](https://github.com/drivebadger/hook-virtual) używa prostego mechanizmu kolejkowania zadań [task-spooler](https://github.com/justanhduc/task-spooler), aby kolejkować zadania eksfiltracji kolejnych kontenerów VHD/VHDX/VMDK. Domyślnie wykonywanie jest tylko 1 zadanie jednocześnie (nie licząc zadań kopiowania kontenerów w całości, które są realizowane w tle niezależnie).
 
-[`hook-virtual`](https://github.com/drivebadger/hook-virtual) hook uses [task-spooler](https://github.com/justanhduc/task-spooler) to queue exfiltration tasks for each VHD/VHDX/VMDK container. By default, it runs only 1 task at a time (except when container needs to be copied as raw file).
-
-To speed up the exfiltration process, you can set task spooler to execute 2 (or more) simultaneous tasks, by executing the following command on console:
+Aby przyspieszyć proces eksfiltracji, możesz włączyć w task spoolerze wykonywanie 2 (lub więcej) zadań jednocześnie, wykonując z konsoli następujące polecenie:
 
 `tsp -S 2`
 
-However, exfiltration of VHD/VHDX/VMDK container relies on Qemu, which is very susceptible to all sorts of problems with these containers, or filesystems inside them. And error handling of Qemu running in multiple instances is very unreliable, so running multiple tasks simultaneously can cause random rsync failures, and in the worst scenario can even lock the whole exfiltration process.
+Niestety eksfiltracja (i w ogóle montowanie) kontenerów VHD/VHDX/VMDK jest oparta na Qemu, który jest bardzo wrażliwy na wszelkiego rodzaju problemy dotyczące dysków wirtualnych i ich zawartości. Do tego obsługa błędów Qemu działającego w wielu instancjach działa nie do końca przewidywalnie, przez co uruchamianie wielu zadań jednocześnie może prowadzić do losowych problemów przerywających kopiowanie plików przez program `rsync`, a w najgorszym przypadku do trwałego zablokowania całego procesu eksfiltracji.
 
-Also, running more than 3 simultaneous tasks for Hyper-V, or more than 4 for VMware will almost certainly cause data loss.
+Uruchamianie więcej niż 3 jednoczesnych zadań na kontenerach Hyper-V (VHD/VHDX), albo więcej niż 4 na kontenerach VMware (VMDK), prawie zawsze prowadzi do utraty danych.
 
-#### Compression methods
+
+#### Metody kompresji
+
+
+
 
 When VHD/VHDX/VMDK container cannot be fully exfiltrated for some reason:
 
@@ -122,7 +125,7 @@ What you should choose and when:
 - `xz` might be better for big CPUs, lots of RAM and big number of virtual machines, having small virtual drives
 - `bzip2` is better than `xz` for big CPUs but small RAM
 
-### Performance
+##### Performance
 
 Performance comparison for fresh installed 80GB Solaris 11 drive image, compressed on Core i7-3770:
 
@@ -130,7 +133,7 @@ Performance comparison for fresh installed 80GB Solaris 11 drive image, compress
 - `gzip -6` - 31 minutes
 - size difference: ~0.8GB (1%)
 
-### Default settings
+##### Default settings
 
 The current default is `lz4 -1`. You can change it:
 
