@@ -72,21 +72,21 @@ git clone https://github.com/drivebadger/hook-virtual /opt/drivebadger/hooks/hoo
 - na poziomie serwerów fizycznych, wspierane są systemy plików NTFS zaszyfrowane [Bitlockerem](Szyfrowanie-dyskow-(Bitlocker)) lub [VeraCryptem](Szyfrowanie-dyskow-(VeraCrypt))
 
 
+## Konfiguracja szczegółowa
 
+#### Obsługa wirtualizacji zagnieżdżonej (nested virtualization)
 
-# Fine tuning
+Przeszukiwanie kontenerów VHD/VHDX/VMDK pod kątem kolejnych (zagnieżdżonych) kontenerów VHD/VHDX/VMDK działa bardzo, bardzo powoli - dlatego też standardowo jest wyłączone (co prowadzi do potencjalnej utraty danych, jeśli ofiara używa zagnieżdżonych maszyn wirtualnych VMware/Hyper-V - co na szczęście jest bardzo rzadkie, gdyż w takich przypadkach raczej używa się innego oprogramowania i innych rozszerzeń plików z obrazami dysków twardych).
 
-## Nested virtualization
-
-Searching for VHD/VHDX/VMDK containers inside another VHD/VHDX/VMDK container is very, very slow, and therefore disabled by default (which may lead to data loss, if victim uses nested VMware/Hyper-V virtualization - which fortunately is very unusual, at least using VHD/VHDX/VMDK containers).
-
-To avoid data loss on servers with nested VMware/Hyper-V virtualization, you need to create these 3 files (separately for each image type):
+Jeśli jednak chcesz włączyć przeszukiwanie maszyn wirtualnych VMware/Hyper-V pod kątem wirtualizacji zagnieżdżonej, musisz utworzyć na urządzeniu z Funkcjonariuszem 3 pliki (osobno dla każdego typu kontenera):
 
 - `/opt/drivebadger/config/.allow-nested-vhd`
 - `/opt/drivebadger/config/.allow-nested-vhdx`
 - `/opt/drivebadger/config/.allow-nested-vmdk`
 
-## Task spooler and Qemu: speed vs reliability
+
+
+#### Task spooler and Qemu: speed vs reliability
 
 [`hook-virtual`](https://github.com/drivebadger/hook-virtual) hook uses [task-spooler](https://github.com/justanhduc/task-spooler) to queue exfiltration tasks for each VHD/VHDX/VMDK container. By default, it runs only 1 task at a time (except when container needs to be copied as raw file).
 
@@ -98,7 +98,7 @@ However, exfiltration of VHD/VHDX/VMDK container relies on Qemu, which is very s
 
 Also, running more than 3 simultaneous tasks for Hyper-V, or more than 4 for VMware will almost certainly cause data loss.
 
-## Compression methods
+#### Compression methods
 
 When VHD/VHDX/VMDK container cannot be fully exfiltrated for some reason:
 
