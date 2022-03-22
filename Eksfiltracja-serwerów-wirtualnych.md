@@ -100,32 +100,32 @@ Uruchamianie więcej niż 3 jednoczesnych zadań na kontenerach Hyper-V (VHD/VHD
 
 #### Metody kompresji
 
+Gdy z jakiegoś powodu kontener VHD/VHDX/VMDK nie może zostać zamontowany i prawidłowo eksfiltrowany:
+
+- nie da się wylistować zawartych w nim partycji (nieobsługiwany układ partycji, uszkodzenie itp.)
+- eksfiltracja którejkolwiek partycji zakończy się niepowodzeniem (np. procesy rsync lub Qemu zostaną zabite)
+
+wówczas taki kontener jest traktowany jako zwykły plik i kopiowany w całości na dysk docelowy. Jako że został on już wyłączony ze standardowej eksfiltracji przez [reguły wykluczające](Reguły-wykluczające), jest on kopiowany osobno - robi to skrypt [`copy-compress.sh`](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh), który przy okazji w locie go kompresuje, aby zaoszczędzić miejsce na dysku.
+
+Dostępnych jest kilka różnych metod (i poziomów) kompresji:
+
+- `lz4` - najszybsza, najmniejszy narzut pamięci RAM, nadal bardzo dobry współczynnik kompresji
+- `gzip` - najbardziej kompatybilna i uniwersalna metoda kompresji, dość szybka
+- `pigz` - wersja `gzip` dla procesorów wielordzeniowych (najlepsza wydajność kompresji kilku obrazów dysków jednocześnie na dużych procesorach, poza tym raczej problematyczna)
+- `xz` - najlepszy możliwy współczynnik kompresji, za to bardzo powolna (w większości przypadków niepraktyczna)
+- `bzip2` - bardzo dobry współczynnik kompresji (gorszy niż `xz`/LZMA2), nadal bardzo powolna
+
+Dobór najwłaściwszej metody kompresji:
+
+- w większości przypadków, zwłaszcza jeśli nie znasz dokładnej charakterystyki danych na eksfiltrowanych dyskach wirtualnych, wybierz po prostu `lz4` lub `gzip`
+- `pigz` może się lepiej sprawdzić na dużych procesorach (np. Ryzen) i dość niewielkiej liczbie dysków wirtualnych, za to dużych
+- `xz` może się lepiej sprawdzić na dużych procesorach, dużej ilości RAM, przy wielu małych dyskach
+- `bzip2` będzie się dobrze sprawdzał w podobnych scenariuszach do `xz`, ale ale przy dużo mniejszych wymaganiach dot. RAM
+
+##### Wydajność
 
 
 
-When VHD/VHDX/VMDK container cannot be fully exfiltrated for some reason:
-
-- listing internal filesystems fails
-- exfiltrating any of these filesystems fails or ends prematurely (eg. rsync or Qemu is killed)
-
-then such container is copied to your target drive as a file. Since it was already excluded by [rules](Reguły-wykluczające) from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual), it needs to be copied separately - this is done by [`copy-compress.sh`](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) script, which compresses copied images on-the-fly.
-
-There are many possible compression methods and levels available:
-
-- `lz4` - the fastest one, minimal memory footprint, still achieves very good compression ratio
-- `gzip` - the most compatible and universal, quite fast
-- `pigz` - multi-core alternative to gzip (best performance when compressing small number of images on big CPUs, but problematic otherwise)
-- `xz` - the best compression, but very slow (impractical in most cases)
-- `bzip2` - very good compression (worse than `xz`/LZMA2), still very slow
-
-What you should choose and when:
-
-- in most cases, or **when you don't know the exact characteristics of exfiltrated server(s)**, you should use either `lz4` or `gzip`
-- `pigz` might be better for big CPUs and small number of virtual machines, but with large virtual drives
-- `xz` might be better for big CPUs, lots of RAM and big number of virtual machines, having small virtual drives
-- `bzip2` is better than `xz` for big CPUs but small RAM
-
-##### Performance
 
 Performance comparison for fresh installed 80GB Solaris 11 drive image, compressed on Core i7-3770:
 
