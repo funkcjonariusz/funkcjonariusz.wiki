@@ -124,16 +124,15 @@ Dobór najwłaściwszej metody kompresji:
 
 ##### Wydajność
 
+Porównanie wydajności kompresji dysku wirtualnego 80 GB ze świeżo zainstalowanym Solarisem 11, kopiowanego na Core i7-3770:
+
+- `lz4 -1` - 12 minut
+- `gzip -6` - 31 minut
+- różnica rozmiaru po kompresji: ~0.8GB (1%)
+
+##### Konfiguracja domyślna
 
 
-
-Performance comparison for fresh installed 80GB Solaris 11 drive image, compressed on Core i7-3770:
-
-- `lz4 -1` - 12 minutes
-- `gzip -6` - 31 minutes
-- size difference: ~0.8GB (1%)
-
-##### Default settings
 
 The current default is `lz4 -1`. You can change it:
 
