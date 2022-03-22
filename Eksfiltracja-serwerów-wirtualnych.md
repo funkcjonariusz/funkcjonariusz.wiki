@@ -132,9 +132,7 @@ Porównanie wydajności kompresji dysku wirtualnego 80 GB ze świeżo zainstalow
 
 ##### Konfiguracja domyślna
 
+Domyślnie metoda i poziom kompresji ustawione są na `lz4 -1`, czyli kompresję możliwie najlżejszą, działającą wydajnie również na bardzo starych procesorach. Możesz to zmienić na kilka sposobów:
 
-
-The current default is `lz4 -1`. You can change it:
-
-- by forking [this repository](https://github.com/drivebadger/hook-virtual) and adjusting [this script](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) - and then deploying your fork instead of the original repository to your devices
-- by changing this script locally on selected devices - **this is the preferred way, when you have already seen the victim's servers and want to adjust the exact behavior of each Drive Badger device to each virtualization server**
+- forkując [to repozytorium](https://github.com/drivebadger/hook-virtual) i modyfikując [ten skrypt](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) - a następnie instalując na urządzeniach z Funkcjonariuszem swoją wersję zamiast oryginalnej
+- modyfikując ten skrypt lokalnie na wybranych urządzeniach - to jest najlepsze podejście, gdy widziałeś już wstępnie serwery ofiary i wiesz, jak najlepiej dostosować zachowanie Funkcjonariusza do każdego z nich, aby maksymalnie przyspieszyć ich eksfiltrację
