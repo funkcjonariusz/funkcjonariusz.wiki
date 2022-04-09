@@ -118,8 +118,8 @@ Poniższe modele dysków są w standardzie NVMe, nie SATA.
 
 Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośnie dysków z mostkiem USB), natomiast jest z nimi kilka problemów:
 
-- wiele starszych płyt głównych (głównie sprzed lat 2014-15, w szczególności w architekturach [Sandy Bridge](https://en.wikipedia.org/wiki/Sandy_Bridge) i starszych) może nie rozpoznawać takich dysków, albo nie do końca prawidłowo z nimi współpracować (np. płyty z kontrolerem USB 3.0 Asmedia 104x)
-- same dyski NVMe nawet przy niewielkim obciążeniu są o wiele cieplejsze od swoich poprzedników - w przypadku dysków wewnętrznych coraz częściej stosuje się [dedykowane radiatory](https://www.x-kom.pl/g-5/c/232-chlodzenie-dyskow.html), a np. opisywany niżej model X5 ma radiator wmontowany do obudowy - natomiast część dysków zewnętrznych zamiast radiatora posiada raczej mechanizmy spowalniające pracę w przypadku przegrzania (np. Samsung Portable SSD T7 i T7 Touch)
+- wiele starszych płyt głównych (głównie sprzed lat 2014-15, w szczególności w architekturach [Sandy Bridge](https://en.wikipedia.org/wiki/Sandy_Bridge) i starszych) może nie rozpoznawać takich dysków, albo nie do końca prawidłowo z nimi współpracować (np. płyty z kontrolerami USB 3.0 Asmedia 104x i pokrewnymi)
+- same dyski NVMe nawet przy niewielkim obciążeniu są o wiele cieplejsze od swoich poprzedników - w przypadku dysków wewnętrznych coraz częściej stosuje się [dedykowane radiatory](https://www.x-kom.pl/g-5/c/232-chlodzenie-dyskow.html), a np. opisywany niżej [model X5 ma radiator wmontowany do obudowy](https://9to5mac.com/2018/09/05/review-samsung-x5-thunderbolt-3-portable-ssd-video/) - natomiast część dysków zewnętrznych zamiast radiatora posiada raczej [mechanizmy spowalniające pracę](https://eclecticlight.co/2021/02/26/how-fast-ssds-slow-to-a-crawl-thermal-throttling/) w przypadku przegrzania (np. Samsung Portable SSD T7 i T7 Touch)
 
 Z tego powodu dyski NVMe są polecane jako uzupełnienie przy atakach na większe firmy, z wieloma komputerami do eksfiltracji, wśród których z pewnością znajdziesz wiele komputerów nowych, obsługujących NVMe.
 
