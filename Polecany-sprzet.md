@@ -87,7 +87,7 @@ Dyski SSD są nieco większe i droższe od pen drive'ów, za to są wielokrotnie
 - obsługa UASP
 - dostępny w różnych kolorach
 - linki do sklepu: [500 GB](https://www.x-kom.pl/p/383634-dysk-zewnetrzny-ssd-samsung-portable-ssd-t5-500gb-usb-32-gen-2-niebieski.html), [1 TB](https://www.x-kom.pl/p/383637-dysk-zewnetrzny-ssd-samsung-portable-ssd-t5-1tb-usb-32-gen-2-czarny.html), [2 TB](https://www.x-kom.pl/p/383639-dysk-zewnetrzny-ssd-samsung-portable-ssd-t5-2tb-usb-32-gen-2-czarny.html)
-- **uwaga:** dostępne są też nieco nowsze modele [T7](https://www.x-kom.pl/p/562884-dysk-zewnetrzny-ssd-samsung-portable-ssd-t7-2tb-usb-32-gen-2-szary.html) i [T7 Touch](https://www.x-kom.pl/p/541048-dysk-zewnetrzny-ssd-samsung-portable-ssd-t7-touch-2tb-usb-32-gen-2-czarny.html), w standardzie NVMe - niestety mają one poważny problem z przegrzewaniem się i nie nadają się do użytku z Funkcjonariuszem
+- **uwaga:** dostępne są też nieco nowsze modele [T7](https://www.x-kom.pl/p/562884-dysk-zewnetrzny-ssd-samsung-portable-ssd-t7-2tb-usb-32-gen-2-szary.html) i [T7 Touch](https://www.x-kom.pl/p/541048-dysk-zewnetrzny-ssd-samsung-portable-ssd-t7-touch-2tb-usb-32-gen-2-czarny.html), w standardzie NVMe - niestety mają one poważny problem z przegrzewaniem się i [nie nadają się](https://macperformanceguide.com/SamsungT7-2TB.html) do użytku z Funkcjonariuszem
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$" width="300">
 
