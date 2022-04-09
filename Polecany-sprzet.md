@@ -122,12 +122,15 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 - wiele starszych płyt głównych (głównie sprzed lat 2014-15, w szczególności w architekturach [Sandy Bridge](https://en.wikipedia.org/wiki/Sandy_Bridge) i starszych) może nie rozpoznawać takich dysków, albo nie do końca prawidłowo z nimi współpracować (np. płyty z kontrolerami USB 3.0 Asmedia 104x i pokrewnymi)
 - same dyski NVMe nawet przy niewielkim obciążeniu są o wiele cieplejsze od swoich poprzedników - w przypadku dysków wewnętrznych coraz częściej stosuje się [dedykowane radiatory](https://www.x-kom.pl/g-5/c/232-chlodzenie-dyskow.html), a np. opisywany niżej [model X5 ma radiator wmontowany do obudowy](https://9to5mac.com/2018/09/05/review-samsung-x5-thunderbolt-3-portable-ssd-video/) - natomiast część dysków zewnętrznych zamiast radiatora posiada raczej [mechanizmy spowalniające pracę](https://eclecticlight.co/2021/02/26/how-fast-ssds-slow-to-a-crawl-thermal-throttling/) w przypadku przegrzania (np. Samsung Portable SSD T7 i T7 Touch)
 
-Z tego powodu dyski NVMe są polecane jako uzupełnienie przy atakach na większe firmy, z wieloma komputerami do eksfiltracji, wśród których z pewnością znajdziesz wiele komputerów nowych, obsługujących NVMe.
+Z tego powodu:
+- dyski NVMe są polecane jako uzupełnienie przy atakach na większe firmy, z wieloma komputerami do eksfiltracji, wśród których z pewnością znajdziesz wiele komputerów nowych, w pełni obsługujących standard NVMe
+- planując zakup dysku NVMe (nie tylko do użytku z Funkcjonariuszem, ale generalnie do pracy ciągłej) należy zwrócić uwagę, w jaki sposób dany model radzi sobie z problemem temperatury pracy (radiator jak w Samsung X5, droższy typ pamięci jak w SanDisk Extreme PRO Portable SSD V2 - czy po prostu spowalnianie pracy jak w Samsung T7/T7 Touch)
 
 #### SanDisk Extreme PRO Portable SSD V2:
 
 - dostępne pojemności do 4 TB
 - najwydajniejszy i zarazem najtrwalszy ze wszystkich dysków (z wyjątkiem modeli Thunderbolt), ale też najdroższy
+- dużo lepiej radzi sobie z zapisem ciągłym od poniższego modelu ([szczegóły techniczne](https://www.tomshardware.com/reviews/sandisk-extreme-pro-portable-ssd/2))
 - lekko wzmocniona obudowa (mocniejsza od dysków Samsung)
 - obudowa odrobinę większa od modeli "nie-PRO" (nie pasuje do starszych futerałów dostępnych na Aliexpress)
 - linki do sklepu: [1 TB](https://www.x-kom.pl/p/624979-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-1tb-usb-32-gen-2x2.html), [2 TB](https://www.x-kom.pl/p/624982-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-2tb-usb-32-gen-2x2.html), [4 TB](https://www.x-kom.pl/p/624984-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-4tb-usb-32-gen-2x2.html)
