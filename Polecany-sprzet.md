@@ -116,16 +116,12 @@ Dyski SSD są nieco większe i droższe od pen drive'ów, za to są wielokrotnie
 
 Poniższe modele dysków są w standardzie NVMe, nie SATA.
 
-Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośnie dysków z mostkiem USB), natomiast wiele starszych płyt głównych (głównie sprzed lat 2014-15) może nie rozpoznawać takich dysków. Z tego powodu dyski NVMe są polecane jako uzupełnienie przy atakach na większe firmy, z wieloma komputerami do eksfiltracji, wśród których z pewnością znajdziesz wiele komputerów nowych, obsługujących NVMe.
+Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośnie dysków z mostkiem USB), natomiast jest z nimi kilka problemów:
 
-#### Samsung Portable SSD T7 (oraz T7 Touch):
+- wiele starszych płyt głównych (głównie sprzed lat 2014-15, w szczególności w architekturach [Sandy Bridge](https://en.wikipedia.org/wiki/Sandy_Bridge) i starszych) może nie rozpoznawać takich dysków, albo nie do końca prawidłowo z nimi współpracować (np. płyty z kontrolerem USB 3.0 Asmedia 104x)
+- same dyski NVMe nawet przy niewielkim obciążeniu są o wiele cieplejsze od swoich poprzedników - w przypadku dysków wewnętrznych coraz częściej stosuje się [dedykowane radiatory](https://www.x-kom.pl/g-5/c/232-chlodzenie-dyskow.html), a np. opisywany niżej model X5 ma radiator wmontowany do obudowy - natomiast część dysków zewnętrznych zamiast radiatora posiada raczej mechanizmy spowalniające pracę w przypadku przegrzania (np. Samsung Portable SSD T7 i T7 Touch)
 
-- dostępne pojemności do 2 TB
-- dostępny w różnych kolorach
-- podobny wygląd do T5, jednak modele T5, T7 i T7 Touch różnią się rozmiarami (nie pasują do futerałów dla T5 dostępnych na Aliexpress)
-- przykładowe linki do sklepu: [T7 2 TB szary](https://www.x-kom.pl/p/562884-dysk-zewnetrzny-ssd-samsung-portable-ssd-t7-2tb-usb-32-gen-2-szary.html), [T7 Touch 2 TB czarny](https://www.x-kom.pl/p/541048-dysk-zewnetrzny-ssd-samsung-portable-ssd-t7-touch-2tb-usb-32-gen-2-czarny.html), 
-
-<img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2020/1/pr_2020_1_22_8_17_18_459_02.jpg" width="250">
+Z tego powodu dyski NVMe są polecane jako uzupełnienie przy atakach na większe firmy, z wieloma komputerami do eksfiltracji, wśród których z pewnością znajdziesz wiele komputerów nowych, obsługujących NVMe.
 
 #### SanDisk Extreme PRO Portable SSD V2:
 
