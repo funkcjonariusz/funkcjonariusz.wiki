@@ -124,7 +124,7 @@ Teoretycznie standard NVMe jest kompatybilny wstecz z SATA (przynajmniej odnośn
 
 Z tego powodu:
 - dyski NVMe są polecane jako uzupełnienie przy [atakach na większe firmy](https://github.com/funkcjonariusz/instrukcje/wiki/Planowanie-eksfiltracji-danych-z-wielkiej-firmy), z wieloma komputerami do eksfiltracji, wśród których z pewnością znajdziesz wiele komputerów nowych, w pełni obsługujących standard NVMe
-- planując zakup dysku NVMe (nie tylko do użytku z Funkcjonariuszem, ale generalnie do pracy ciągłej) należy zwrócić uwagę, w jaki sposób dany model radzi sobie z problemem temperatury pracy (radiator jak w Samsung X5, droższy typ pamięci jak w SanDisk Extreme PRO Portable SSD V2 - czy po prostu spowalnianie pracy jak w Samsung T7/T7 Touch)
+- planując zakup dysku NVMe (nie tylko do użytku z Funkcjonariuszem, ale generalnie do pracy ciągłej) należy zwrócić uwagę, w jaki sposób dany model radzi sobie z problemem temperatury pracy (radiator jak w Samsung X5, droższy typ pamięci jak w SanDisk Extreme PRO Portable SSD V2 - czy po prostu spowalnianie pracy jak w [Samsung T7/T7 Touch](https://macperformanceguide.com/SamsungT7-2TB.html))
 
 #### SanDisk Extreme PRO Portable SSD V2:
 
