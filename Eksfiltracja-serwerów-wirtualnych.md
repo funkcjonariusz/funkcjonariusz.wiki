@@ -47,8 +47,8 @@ git clone https://github.com/drivebadger/hook-virtual /opt/drivebadger/hooks/hoo
 
 #### Hyper-V
 
-- wszystkie [samodzielne wersje Hyper-V](https://www.jakubkulikowski.pl/2022/02/09/hyper-v/) używające systemu plików NTFS
-- wszystkie instancje Hyper-V działające w pełnym Windows
+- wszystkie samodzielne wersje Hyper-V używające systemu plików NTFS
+- wszystkie [instancje Hyper-V działające w pełnym Windows](https://www.jakubkulikowski.pl/2022/02/09/hyper-v/)
 
 
 ## Ograniczenia
