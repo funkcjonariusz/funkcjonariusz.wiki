@@ -136,3 +136,59 @@ Domyślnie metoda i poziom kompresji ustawione są na `lz4 -1`, czyli kompresję
 
 - forkując [to repozytorium](https://github.com/drivebadger/hook-virtual) i modyfikując [ten skrypt](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) - a następnie instalując na urządzeniach z Funkcjonariuszem swoją wersję zamiast oryginalnej
 - modyfikując ten skrypt lokalnie na wybranych urządzeniach - to jest najlepsze podejście, gdy widziałeś już wstępnie serwery ofiary i wiesz, jak najlepiej dostosować zachowanie Funkcjonariusza do każdego z nich, aby maksymalnie przyspieszyć ich eksfiltrację
+
+## Rozwiązywanie problemów z obrazami dysków
+
+#### Hyper-V i nieprawidłowo zamknięte systemy
+
+Najczęstszym (przynajmniej dla systemów Windows) powodem, dla którego obraz dysku nie daje się otworzyć i eksfiltrować, jest nieprawidłowe zamknięcie systemu operacyjnego (albo po prostu brak zamknięcia). System plików NTFS jest wówczas oznaczony jako "unclean" i wymaga sprawdzenia (a najczęściej także naprawy, sprowadzającej się do ponowienia zmian z [journala](https://www.ntfs.com/transaction.htm)) przed otwarciem.
+
+Jeśli masz taki uszkodzony obraz, który został eksfiltrowany jako osobny plik, rozpakuj go (ale trzymaj kopię zapasową!) i wykonaj na nim następującą operację:
+
+```
+LIBGUESTFS_BACKEND=direct LIBGUESTFS_DEBUG=1 LIBGUESTFS_TRACE=1 virt-filesystems -a CN-FS01_C.vhdx
+```
+
+Najprawdopodobniej zobaczysz mniej więcej taki komunikat:
+
+```
+qemu-img: Could not open '/test/CN-FS01_C.vhdx': VHDX image file '/test/CN-FS01_C.vhdx' opened read-only, but contains a log that needs to be replayed
+To replay the log, run:
+qemu-img check -r all '/test/CN-FS01_C.vhdx'
+```
+
+Wykonaj to ostatnie polecenie - powinieneś zobaczyć coś takiego:
+
+```
+# qemu-img check -r all '/test/CN-FS01_C.vhdx'
+The following inconsistencies were found and repaired:
+
+    0 leaked clusters
+    1 corruptions
+
+Double checking the fixed image now...
+No errors were found on the image.
+```
+
+Ale uwaga: w pewnych (na szczęście bardzo rzadkich) przypadkach, próba ponowienia journala przez QEMU może jeszcze bardziej uszkodzić system plików - dlatego zawsze trzymaj oryginalny plik ze skompresowaną kopią zapasową, aby móc go w razie potrzeby rozpakować kolejny raz i spróbować innego podejścia. To jest również powód, dla którego Funkcjonariusz nigdy nie próbuje naprawiać takich obrazów bezpośrednio w eksfiltrowanym systemie, tylko po prostu kopiuje je osobno do ręcznej obróbki.
+
+#### podejście generyczne
+
+Jeśli `qemu-img check` nie jest w stanie naprawić systemu plików, a jesteś pewien, że problem dotyczy właśnie systemu plików, a nie samego kontenera, możesz spróbować skonwertować ten kontener na obraz dysku RAW:
+
+```
+qemu-img convert -f vhdx -O raw broken.vhdx broken.raw
+qemu-img convert -f vmdk -O raw broken.vmdk broken.raw
+```
+
+Obraz w takim formacie będziesz mógł dalej analizować w dowolnym narzędziu do odzyskiwania danych, a nie tylko w [QEMU](https://www.qemu.org/).
+
+#### jeszcze bardziej generyczne podejście
+
+Popularny archiwizator [7-Zip](https://www.7-zip.org/) potrafi [rozpakowywać obrazy dysków jak archiwa](https://www.ghacks.net/2021/12/28/7-zip-21-07-final-released-with-vhdx-disk-image-encryption-support/), wypakowując z nich pliki z pojedynczymi partycjami. Jeśli `qemu-img convert` nie zadziała, możesz spróbować właśnie tego podejścia:
+
+```
+7z x -o/destination/directory CN-FS01_C.vhdx
+```
+
+7-Zip jest mniej wrażliwy na różne problemy z kontenerem od QEMU. Większość kontenerów VHDX może być rozpakowana przez standardowy p7zip 16.02 (wersja zawarta w [Kali Linux](Kali-Linux)) - natomiast niektóre rodzaje problemów mogą być prawidłowo obsłużone dopiero przez wersję 7-Zip 21.07 lub nowszą (którą musisz sobie [zainstalować osobno](https://www.7-zip.org/download.html) - są dostępne dla Linuxa i Windows).
