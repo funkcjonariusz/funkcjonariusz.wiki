@@ -28,6 +28,11 @@ Podczas eksfiltracji serwerów Windows, które poza klasycznymi usługami typu b
 6. Reguły wykluczające z zestawu [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual) wykluczają obrazy dysków wirtualnych z eksfiltracji w normalnym trybie.
 
 
+## Jakie oszczędności to daje w praktyce?
+
+Artykuł [Cayman National: studium przypadku eksfiltracji infrastruktury Hyper-V](https://github.com/funkcjonariusz/instrukcje/wiki/Cayman-National-%E2%80%93-studium-przypadku-eksfiltracji-infrastruktury-Hyper%E2%80%93V) przedstawia szczegółową analizę wydajności procesu eksfiltracji danych z dużej części realnej infrastruktury bankowej, opartej na Hyper-V.
+
+
 ## Instalacja
 
 [Tutaj](Instalacja#faza-3-instalacja-funkcjonariusza) znajdziesz instrukcję, jak instalować dodatkowe [hooki](Hooki) i [repozytoria konfiguracyjne](Konfiguracja). Cała konfiguracja specjalnego trybu obsługi serwerów wirtualnych sprowadza się do doinstalowania 2 repozytoriów opcjonalnych, a następnie - również opcjonalnie - konfiguracji kilku opisanych niżej ustawień szczegółowych (głównie jeśli znasz już konfigurację serwerów ofiary i chcesz szczegółowo dostosować do nich zachowanie Funkcjonariusza).
