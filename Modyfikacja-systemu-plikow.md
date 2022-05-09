@@ -5,7 +5,7 @@ Funkcjonalność ta w oryginalnym projekcie [Drive Badger](https://github.com/fu
 
 ## Kwestie prawne
 
-Ta funkcjonalność może być potencjalnie nadużywana, np. do podkładania dowodów. Dlatego też jej użycie w trakcie [przeszukania w trybie art. 220 § 3 Kodeksu postępowania karnego](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne) **jest niedozwolone**.
+Ta funkcjonalność może być potencjalnie nadużywana, np. do podkładania dowodów. Dlatego też jej użycie w trakcie [przeszukania w trybie art. 220 § 3 Kodeksu postępowania karnego](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne) (a tym bardziej art. 44 § 4 Kodeksu postępowania w sprawach o wykroczenia) **jest niedozwolone**.
 
 W Polsce funkcjonalności też można legalnie używać jedynie w celach naukowych i testowych, oraz można ją instalować i konfigurować w ramach prowadzenia przygotowań technicznych (np. jako outsourcing usług IT) do działań, które prowadzone będą w krajach, w których nie łamią one lokalnego prawa (np. Brazylia, Wietnam, Korea, Wenezuela itd.).
 
