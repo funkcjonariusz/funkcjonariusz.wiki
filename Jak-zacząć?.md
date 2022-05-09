@@ -12,7 +12,7 @@ Funkcjonariusz [obsługuje 4 najpopularniejsze metody szyfrowania dysków twardy
 - LUKS (Linux)
 - Apple FileVault (Mac OS)
 
-Twoją rolą jest [pozyskanie kluczy szyfrujących](https://github.com/funkcjonariusz/instrukcje/wiki/Konfigurowanie-kluczy-szyfrujacych) i ich [konfiguracja na dysku z Funkcjonariuszem](Instalacja) - bez tego dostęp do zaszyfrowanych dysków nie będzie możliwy. Natomiast **nie musisz tych kluczy przypisywać do konkretnych komputerów i dysków**, jeśli takich danych nie posiadasz - Funkcjonariusz dopasuje te klucze samodzielnie.
+Twoją rolą jest [pozyskanie kluczy szyfrujących](https://github.com/funkcjonariusz/instrukcje/wiki/Konfigurowanie-kluczy-szyfrujacych) i ich [konfiguracja na dysku z Funkcjonariuszem](Instalacja) - bez tego dostęp do zaszyfrowanych dysków nie będzie możliwy. Natomiast **nie musisz tych kluczy przypisywać do konkretnych komputerów i dysków**, jeśli takich danych nie posiadasz - Funkcjonariusz dopasuje je samodzielnie.
 
 
 ## Instalacja i konfiguracja
