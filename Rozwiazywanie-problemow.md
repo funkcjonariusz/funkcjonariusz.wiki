@@ -1,7 +1,7 @@
 Masz problem z działaniem Funkcjonariusza? Zacznij diagnozę od przejrzenia poniższych stron:
 
 - [Pytania techniczne](Pytania-techniczne)
-- [Proces rozruchu komputera](Proces-rozruchu-komputera)
+- [Proces rozruchu komputera](Proces-rozruchu-komputera) (jak działa i co się dzieje na poszczególnych etapach)
 - [Problemy ze sprzętem (uniwersalne)](Problemy-ze-sprzetem-(uniwersalne))
 - [Problemy ze sprzętem (popsute porty USB)](Problemy-ze-sprzetem-(popsute-porty-USB))
 - [Problemy ze sprzętem (Apple)](Problemy-ze-sprzetem-(Apple))
