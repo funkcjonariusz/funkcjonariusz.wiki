@@ -2,7 +2,9 @@
 
 Dla pewności: czy masz tytuł prawny do używania Funkcjonariusza? Zerknij na [tą stronę](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **zanim** możesz potrzebować poniższej procedury.
 
-Czasami, nawet jeśli operacja, którą akurat prowadzisz, jest w pełni legalna, istnieją takie lub inne przesłanki, aby ukryć jej szczegóły. Nie wnikamy w to. Za pomocą Funkcjonariusza jest to możliwe, o ile przestrzegasz poniższej procedury i metod zapobiegania.
+Nawet jeśli wszystkie Twoje działania są w pełni legalne, nie oznacza to, że możesz ujawnić swoje plany, a w szczególności to, co dotychczas udało Ci się zrealizować. Przykładem może być dział zajmujący się bezpieczeństwem IT w korporacji, [podzielony na zespoły Red (ofensywny) i Blue (defensywny)](https://beitadmin.pl/blue-team-vs-red-team/), próbujące nawzajem sabotować swoje działania, aby możliwie najbardziej efektywnie znajdować luki w systemie bezpieczeństwa firmy.
+
+Dlatego też, abstrahując od samej legalności Twoich planów i działań, mogą zajść okoliczności, w których będziesz chciał ukryć, lub nawet zniszczyć wyniki swoich dotychczasowych osiągnięć. Za pomocą Funkcjonariusza jest to możliwe, o ile przestrzegasz poniższej procedury i metod zapobiegania.
 
 ## Co jeśli zostanę złapany na gorącym uczynku?
 
