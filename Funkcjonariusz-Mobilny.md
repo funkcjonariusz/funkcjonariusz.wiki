@@ -6,9 +6,9 @@ Z przyczyn technicznych, **projekt** Funkcjonariusz jest podzielony na 2 osobne 
 
 Jest [instalowany](Instalacja) na Twoim [dysku USB](Polecany-sprzet) i jest nakładką na [Kali Linuxa](Kali-Linux) (tj. dystrybucję Linuxa służącą do testów bezpieczeństwa IT). Narzędzie to, **po uruchomieniu na komputerze ofiary**, wykrywa [dyski twarde](Komputery-testowe) i inne potencjalne źródła danych, po czym automatycznie zaczyna kopiować z nich dane na Twój dysk USB.
 
-[Dla Twojego bezpieczeństwa](Procedura-awaryjna), Funkcjonariusz [uruchamia się](Proces-rozruchu-komputera) dopiero po manualnym wyborze trybu "Live USB Persistence" lub "Live USB Encrypted Persistence" w menu startowym Kali Linuxa. W przypadku braku wyboru, uruchomi się standardowy Kali Linux Live, bez dostępu do partycji z eksfiltrowanymi danymi.
-
 <img src="https://allegro.stati.pl/AllegroIMG/PRODUCENCI/SANDISK/ExtremePortableSSD/3-akcesoria.jpg" width="500">
+
+[Dla Twojego bezpieczeństwa](Procedura-awaryjna), Funkcjonariusz [uruchamia się](Proces-rozruchu-komputera) dopiero po manualnym wyborze trybu "Live USB Persistence" lub "Live USB Encrypted Persistence" w menu startowym Kali Linuxa. W przypadku braku wyboru, uruchomi się standardowy Kali Linux Live, bez dostępu do partycji z eksfiltrowanymi danymi.
 
 <img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="400">
 
