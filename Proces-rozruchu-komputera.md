@@ -133,7 +133,7 @@ W przypadku większych ataków (np. na firmy z setkami lub więcej komputerów),
 ## Fazy wymagające interakcji operatora
 
 - uruchomienie menu rozruchowego (H4)
-- wybór właściwego trybu startu Kali Linuxa (B2, opcja "Live USB Encrypted Persistence")
+- wybór właściwego trybu startu [Kali Linuxa](Kali-Linux) (B2, opcja "Live USB Encrypted Persistence")
 - podanie hasła do zaszyfrowanej partycji z danymi (B4)
 
 ### Menu GRUB
