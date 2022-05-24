@@ -16,7 +16,7 @@ Jest [instalowany](Instalacja) na Twoim [dysku USB](Polecany-sprzet) i jest nak�
 
 Jest [instalowany](https://github.com/funkcjonariusz/mobilny/wiki/Instalacja) na Twoim [komputerze](https://github.com/funkcjonariusz/mobilny/wiki/Polecany-sprzet) (może to być komputer stacjonarny, laptop, albo nawet Raspberry Pi) i jest nakładką na Debiana, Ubuntu, Raspbiana lub Kali Linuxa. Przygotowany w ten sposób komputer rozpoznaje podłączane:
 
-<img src="https://cdn3.botland.com.pl/49392-pdt_540/obudowa-raspberry-pi-model-3b3b2b-oficjalna-grafitowa.jpg" width="400">
+<img src="https://cdn3.botland.com.pl/49392-pdt_540/obudowa-raspberry-pi-model-3b3b2b-oficjalna-grafitowa.jpg" width="300">
 
 1. [Urządzenia mobilne](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy) (wszystkich marek i modeli, które wymieniają dane z komputerem przez złącze USB, za pośrednictwem protokołów MTP lub PTP):
    - Android - telefony, tablety i inne urządzenia
