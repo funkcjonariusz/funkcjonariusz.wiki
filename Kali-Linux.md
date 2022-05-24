@@ -11,3 +11,9 @@ Kali Linux [dostarcza gotowe obrazy ISO Live Boot](https://www.kali.org/download
 
 - 32-bitowych i 64-bitowych architektur Intela
 - ARM64 - dla komputerów Apple z [procesorem M1](https://support.apple.com/en-us/HT211814) (modele 2020+)
+
+Tak wygląda [menu uruchomieniowe](Proces-rozruchu-komputera) wersji Live:
+
+<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="400">
+
+
