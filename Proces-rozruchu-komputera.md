@@ -135,3 +135,9 @@ W przypadku większych ataków (np. na firmy z setkami lub więcej komputerów),
 - uruchomienie menu rozruchowego (H4)
 - wybór właściwego trybu startu Kali Linuxa (B2, opcja "Live USB Encrypted Persistence")
 - podanie hasła do zaszyfrowanej partycji z danymi (B4)
+
+### Menu GRUB
+
+Tak wygląda menu GRUB (etap B2) systemu Kali Linux Live:
+
+<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="550">
