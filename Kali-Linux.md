@@ -14,6 +14,6 @@ Kali Linux [dostarcza gotowe obrazy ISO Live Boot](https://www.kali.org/download
 
 Tak wygląda [menu uruchomieniowe](Proces-rozruchu-komputera) wersji Live:
 
-<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="400">
+<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png">
 
 
