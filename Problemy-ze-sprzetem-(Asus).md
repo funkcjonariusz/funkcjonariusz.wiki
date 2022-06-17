@@ -33,7 +33,7 @@ Teraz w zakładce Save & Exit możesz zapisać zmiany.
 
 #### Faza 3: uruchomienie Funkcjonariusza
 
-Uruchom ponownie laptopa, trzymając wciśnięty przycisk Esc. Następnie z menu wybierz swój dysk z Funkcjonariuszem - teraz już prawidłowo powinien wystartować ekran rozruchowy [Kali Linuxa](Kali-Linux).
+Uruchom ponownie laptopa, trzymając wciśnięty przycisk Esc. Następnie z menu wybierz swój dysk z Funkcjonariuszem - teraz już prawidłowo powinien wystartować niebieski ekran rozruchowy [Kali Linuxa](Kali-Linux).
 
 #### Faza 4: cofnięcie zmian
 
