@@ -37,17 +37,13 @@ Uruchom ponownie laptopa, trzymając wciśnięty przycisk Esc. Następnie z menu
 
 #### Faza 4: cofnięcie zmian
 
+Gdy już skończysz pracę z Funkcjonariuszem, pamiętaj o przywróceniu poprzednich ustawień, co najmniej tych w UEFI - inaczej Windows nie będzie w stanie się uruchomić, a użytkownik zobaczy tylko ekran odzyskiwania z [Bitlockera](Szyfrowanie-dyskow-(Bitlocker)).
 
 
+## Na laptopie Asus 11. generacji, preinstalowany Windows 10/11 uruchamia się bez żadnych haseł, ale wg Funkcjonariusza dysk jest zaszyfrowany Bitlockerem
 
+Problem jest bardzo podobny, jak w przypadku [laptopów HP](Problemy-ze-sprzetem-(HP)) produkowanych co najmniej od 2019, z tym tylko, że w przypadku sprzętu Asusa nie musisz po drodze usuwać oprogramowania McAfee.
 
-After you finished with data exfiltration, you need to revert your changes, at least these in UEFI - otherwise Windows won't start, and will show [Bitlocker](Encryption-support-(Bitlocker)) recovery screen.
-
-
-## On Asus 11th gen laptop, pre-installed Windows 10/11 boots without any passwords, but Drive Badger sees the drive as Bitlocker-encrypted
-
-This is very similar to problem with post-2019 [HP laptops](Hardware-problems-(HP)), except you don't have to uninstall any McAfee software.
-
-Also, Windows 11 Home in "S" mode delays synchronizing Bitlocker keys with Microsoft account - so if you can't find your recovery key [here](https://account.microsoft.com/devices/recoverykey), then the easiest method of getting it, is to print it, using "Microsoft Print to PDF" printer:
+Dodatkowo, Windows 11 Home w trybie "S" synchronizuje klucz odzyskiwania Bitlocker z kontem Microsoft z opóźnieniem. Jest więc bardzo prawdopodobne, że na [stronie z kluczami odzyskiwania](https://account.microsoft.com/devices/recoverykey) nie znajdziesz tego laptopa, jeśli został uruchomiony dość niedawno. Jeśli tak się stanie, musisz pozyskać klucz odzyskiwania bezpośrednio z Windows, z Panelu sterowania - najprościej jest go wydrukować na pseudo-drukarkę "Microsoft Print to PDF":
 
 <img src="https://payload.pl/wp-content/uploads/2022/06/windows-11-print-recovery-key.png" width="550">
