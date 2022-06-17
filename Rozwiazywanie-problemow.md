@@ -5,6 +5,7 @@ Masz problem z działaniem Funkcjonariusza? Zacznij diagnozę od przejrzenia pon
 - [Problemy ze sprzętem (uniwersalne)](Problemy-ze-sprzetem-(uniwersalne))
 - [Problemy ze sprzętem (popsute porty USB)](Problemy-ze-sprzetem-(popsute-porty-USB))
 - [Problemy ze sprzętem (Apple)](Problemy-ze-sprzetem-(Apple))
+- [Problemy ze sprzętem (Asus)](Problemy-ze-sprzetem-(Asus))
 - [Problemy ze sprzętem (Dell)](Problemy-ze-sprzetem-(Dell))
 - [Problemy ze sprzętem (HP)](Problemy-ze-sprzetem-(HP))
 - [Problemy ze sprzętem (HP Compaq)](Problemy-ze-sprzetem-(HP-Compaq))
