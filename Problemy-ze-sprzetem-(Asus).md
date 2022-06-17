@@ -8,37 +8,38 @@ Musisz zalogować się do Windows i przejść do Panelu sterowania (na tym etapi
 
 <img src="https://www.partitionwizard.com/images/uploads/articles/2020/07/asus-boot-menu/asus-boot-menu-4.png" width="550">
 
+#### Faza 2: wyłączenie "Fast Boot" i "Secure Boot Control" w UEFI
 
+Uruchom ponownie laptopa, trzymając wciśnięty przycisk Esc. Następnie z menu wybierz ostatnią opcję, aby przejść do ustawień UEFI. Od tego momentu możesz skorzystać z [tej instrukcji](https://www.asus.com/support/FAQ/1013017/), od punktu 3.
 
-
-#### Stage 2: disabling Fast Boot and Secure Boot Control in UEFI
-
-Reboot your laptop, while pressing Esc during start. You will get into UEFI - from this point, you need to follow [this manual](https://www.asus.com/support/FAQ/1013017/) from point 3:
-
-Press F7 to switch to Advanced mode:
+Wciśnij F7, aby przejść do trybu Advanced:
 
 <img src="https://payload.pl/wp-content/uploads/2022/06/asus-cd1113a8-c703-4628-805c-3cffb1307654.png" width="550">
 
-Go to Boot tab and disable Fast Boot option:
+Przejdź do zakładki Boot i wyłącz opcję "Fast Boot":
 
 <img src="https://payload.pl/wp-content/uploads/2022/06/asus-68292645-b92d-41eb-a234-12048d00f7a5.png" width="550">
 
-Go to Security tab, find Secure Boot options group at the bottom, click it:
+Przejdź do zakładki Security, a następnie na liście grup ustawień kliknij w "Secure Boot":
 
 <img src="https://payload.pl/wp-content/uploads/2022/06/asus-2eab4bc0-b9f9-4a1a-b102-2ffd445c5516.png" width="550">
 
-and disable Secure Boot Control option:
+i wyłącz opcję "Secure Boot Control":
 
 <img src="https://payload.pl/wp-content/uploads/2022/06/asus-6bff42c6-efdc-49e7-82d7-3f8fbcc01e51.png" width="550">
 
-Now go to Save & Exit tab and confirm saving changes.
+Teraz w zakładce Save & Exit możesz zapisać zmiany.
 
 
-#### Stage 3: booting Drive Badger
+#### Faza 3: uruchomienie Funkcjonariusza
 
-Reboot your laptop, while pressing Esc during start. Now, in the startup screen, you can choose your Drive Badger USB drive and it should boot properly.
+Uruchom ponownie laptopa, trzymając wciśnięty przycisk Esc. Następnie z menu wybierz swój dysk z Funkcjonariuszem - teraz już prawidłowo powinien wystartować ekran rozruchowy [Kali Linuxa](Kali-Linux).
 
-#### Stage 4: reverting changes
+#### Faza 4: cofnięcie zmian
+
+
+
+
 
 After you finished with data exfiltration, you need to revert your changes, at least these in UEFI - otherwise Windows won't start, and will show [Bitlocker](Encryption-support-(Bitlocker)) recovery screen.
 
