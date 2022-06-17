@@ -20,6 +20,7 @@ Funkcjonariusz został przetestowany na następujących systemach operacyjnych:
     - Windows 10 Home (wersje od 20H2)
     - Windows 10 Pro (wersje od 1903)
     - Windows 10 Enterprise (wersje od 20H2)
+    - Windows 11 Home (wersja 21H2, 22000.318, w tym tryb "S")
     - Windows 11 Pro (wersja deweloperska 21996.1)
 - Windows Server
     - Windows Server 2003
