@@ -7,7 +7,7 @@ Funkcjonalność ta w oryginalnym projekcie [Drive Badger](https://github.com/fu
 
 Ta funkcjonalność może być potencjalnie nadużywana, np. do podkładania dowodów. Dlatego też jej użycie w trakcie [przeszukania w trybie art. 220 § 3 Kodeksu postępowania karnego](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne) (a tym bardziej w trybie art. 44 § 4 Kodeksu postępowania w sprawach o wykroczenia) **jest niedozwolone**.
 
-W Polsce funkcjonalności też można legalnie używać jedynie w celach naukowych i testowych, oraz można ją instalować i konfigurować w ramach prowadzenia przygotowań technicznych (np. jako outsourcing usług IT) do działań, które prowadzone będą w krajach, w których nie łamią one lokalnego prawa (np. Brazylia, Wietnam, Korea, Wenezuela itd.).
+W Polsce funkcjonalności tej można legalnie używać jedynie w celach naukowych i testowych, oraz można ją instalować i konfigurować w ramach prowadzenia przygotowań technicznych (np. jako outsourcing usług IT) do działań, które prowadzone będą w krajach, w których nie łamią one lokalnego prawa (np. Brazylia, Wietnam, Korea, Wenezuela itd.).
 
 
 ## Injectory
