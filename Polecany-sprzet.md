@@ -135,7 +135,7 @@ Z tego powodu:
 - obudowa odrobinę większa od modeli "nie-PRO" (nie pasuje do starszych futerałów dostępnych na Aliexpress)
 - linki do sklepu: [1 TB](https://www.x-kom.pl/p/624979-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-1tb-usb-32-gen-2x2.html), [2 TB](https://www.x-kom.pl/p/624982-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-2tb-usb-32-gen-2x2.html), [4 TB](https://www.x-kom.pl/p/624984-dysk-zewnetrzny-ssd-sandisk-extreme-pro-portable-ssd-v2-4tb-usb-32-gen-2x2.html)
 
-<img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/2/pr_2021_2_8_13_54_33_269_01.jpg" width="250">
+<img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2022/8/pr_2022_8_1_11_12_30_143_01.jpg" width="250">
 
 #### SanDisk Extreme Portable SSD, Gen.2:
 
