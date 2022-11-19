@@ -7,7 +7,7 @@ Jeśli masz problem i nie możesz znaleźć tu jego opisu, zajrzyj też do [tego
 
 Przejdź do konfiguracji UEFI i sprawdź, czy z tego poziomu Twój dysk jest wykrywany. Jeśli nie, sprawdź dysk i kabel (np. z innym komputerem).
 
-W przeciwieństwie do większości komputerów, komputery MSI w [menu rozruchowym](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Proces-rozruchu-komputera) wyświetlają tylko urządzenia kompatybilne z UEFI, oraz posiadające rekord rozruchowy (a więc takie, z których najprawdopodobniej da się uruchomić system po ich wybraniu).
+W przeciwieństwie do większości komputerów, komputery MSI w [menu rozruchowym](Proces-rozruchu-komputera) wyświetlają tylko urządzenia kompatybilne z UEFI, oraz posiadające rekord rozruchowy (a więc takie, z których najprawdopodobniej da się uruchomić system po ich wybraniu).
 
 **Rozwiązanie:** spróbuj w konfiguracji UEFI wyłączyć Secure Boot i przełączyć się na tryb Legacy. Pamiętaj, aby po zakończeniu eksfiltracji przywrócić na komputerze poprzednie ustawienia UEFI.
 
