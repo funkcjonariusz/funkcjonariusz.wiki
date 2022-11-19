@@ -18,6 +18,6 @@ W przeciwieństwie do większości komputerów, komputery MSI w [menu rozruchowy
 - setkach błędów `uas_eb_abort_handler` przy próbie uruchomienia jądra Linuxa
 - wielu różnych błędach podczas startu, sygnalizujących problem z dyskiem twardym
 
-Niektóre modele laptopów MSI, np. MSI GL75, mają problem z działaniem portów USB po prawej stronie obudowy (po stronie złącza zasilania). Porty te w systemie Linux nie działają poprawnie z urządzeniami klasy USB Mass Storage w trybie [UASP](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet#obs%C5%82uga-protoko%C5%82u-uasp).
+Niektóre modele laptopów MSI, np. MSI GL75, mają problem z działaniem portów USB po prawej stronie obudowy (po stronie złącza zasilania). Porty te w systemie Linux nie działają poprawnie z urządzeniami klasy USB Mass Storage w trybie [UASP](Polecany-sprzet#obs%C5%82uga-protoko%C5%82u-uasp).
 
 **Rozwiązanie:** przełącz dysk z Funkcjonariuszem do jednego z portów po lewej stronie obudowy (MSI GL75 powinien mieć po lewej stronie 1 port USB 3.0 i 1 port USB-C).
